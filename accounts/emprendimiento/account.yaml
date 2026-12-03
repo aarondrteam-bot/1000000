@@ -1,0 +1,88 @@
+# Configuración de UNA cuenta. Para montar otra cuenta: copia esta carpeta,
+# renómbrala (p. ej. accounts/fitness) y cambia estos valores.
+
+id: emprendimiento
+instagram_username: "novaprompt.emprende"
+display_name: "NovaPrompt | Emprende con IA"
+language: es-ES
+timezone: Europe/Madrid
+
+niche: >
+  Emprendimiento e inteligencia artificial. Público hispanohablante de 18-40 años
+  que quiere ganar dinero online, montar un negocio o mejorar el suyo.
+
+# Producto que se vende en el enlace de la biografía
+offer:
+  name: "VideoIA Academy - Crea vídeos con IA"
+  url: "https://videoia-academy.netlify.app/?utm_source=instagram&utm_medium=reel&utm_campaign=emprendimiento"
+  price: "47 € pago único"
+  promise: >
+    Curso de 10 módulos para crear vídeos con IA desde cero (guion, imágenes,
+    voz, música y montaje) sin cámara ni experiencia, y aprender a cobrar por ello.
+  # Mensaje que todos los vídeos deben empujar
+  core_message: "Necesitas aprender a usar la IA y que alguien te enseñe, o te quedas atrás."
+
+# Llamadas a la acción (se elige una por vídeo)
+cta:
+  comment_keyword: "IA"
+  variants:
+    - "El enlace para aprender está en mi perfil."
+    - "Entra al enlace de mi bio antes de que sea tarde."
+    - "Comenta IA y entra al enlace de mi perfil."
+    - "Si quieres que te enseñen paso a paso, el enlace está en la bio."
+
+# Líneas de contenido y peso relativo (se ajustan solas con el aprendizaje)
+content_pillars:
+  zona_gris: {weight: 2, desc: "Ideas de negocio polémicas o de zona gris pero 100% legales (arbitraje, reventa, servicios con IA que la gente no sabe que existen). Nunca estafas, nada ilegal, nada que engañe a clientes."}
+  ideas_negocio: {weight: 2, desc: "Ideas de emprendimiento concretas y realistas, con números orientativos."}
+  debe_saber: {weight: 1, desc: "Lo que todo emprendedor debe saber (errores, mentalidad, finanzas, ventas)."}
+  ia_en_negocio: {weight: 2, desc: "Cómo aplicar la IA en un negocio con ejemplos concretos (herramienta + tarea + resultado)."}
+  urgencia: {weight: 1, desc: "Urgencia/FOMO: quien no usa IA se queda atrás, cambios que ya están pasando."}
+
+# Formato de los Reels (se completa con el análisis de la cuenta de referencia)
+reference_account: proyecto_atom
+format:
+  renderer: remotion                  # remotion = animación 2D por código | ffmpeg = imágenes/stock
+  duration_seconds: [50, 75]
+  content_style: >
+    Como @lodijointernet y @proyecto_atom: historias curiosas contadas sin rodeos, con un dato o una
+    pregunta que engancha, un giro inesperado y una explicación clara. Del mundo del dinero, los negocios,
+    las empresas famosas, la psicología del consumidor y la IA. Primero nutrir y sorprender; vender, al final y poco.
+  face: false
+  hook_seconds: 2
+  hook_style: "Pregunta-mito o polémica del mundo del negocio/IA, dicha y escrita desde el primer frame, seguida de una respuesta corta y contraintuitiva. Sin saludos."
+  caption_structure: "1) pregunta + respuesta corta con emoji; 2) párrafo breve de explicación; 3) 'Envíaselo a ese amigo que…'; 4) pregunta polar '¿Tú…, sí o no?'; 5) CTA: 'Comenta IA y entra al enlace de mi perfil para aprender a crear vídeos con IA'."
+  words_per_caption: 3
+  scene_seconds: [2.0, 3.5]          # ritmo de cortes
+  visuals: pexels                     # pexels | fallback
+  caption_hashtags: 5
+
+style:
+  voice: es-ES-AlvaroNeural           # Edge TTS (gratis). Alternativas: es-ES-ElviraNeural, es-MX-JorgeNeural
+  voice_rate: "+22%"
+  # Subtítulos como @proyecto_atom: tercio superior, minúsculas, palabra activa en negrita
+  font: "Poppins SemiBold"            # fuentes libres (OFL) en assets/fonts
+  highlight_font: "Poppins ExtraBold"
+  hook_font: "Anton"
+  caption_size: 100
+  caption_y: 660
+  caption_uppercase: false
+  caption_color: "&H00FFFFFF"         # ASS BGR: blanco
+  highlight_color: "&H00FF8A1E"       # azul eléctrico (#1E8AFF)
+  hook_box_color: "&H00FF8A1E"
+  music_dir: assets/music             # pon aquí mp3 libres de derechos (opcional)
+  music_volume: 0.10
+
+schedule:
+  slots: ["13:00", "15:00", "17:00", "19:00"]   # hora local (timezone)
+  enabled: false                                  # se activa tras aprobar los vídeos de prueba
+
+instagram:
+  # "instagram" = API con inicio de sesión de Instagram (graph.instagram.com, sin página de Facebook)
+  # "facebook"  = API con inicio de sesión de Facebook (graph.facebook.com, requiere página vinculada)
+  # Usamos "facebook" porque permite comparar a diario con @proyecto_atom (Business Discovery).
+  login: facebook
+  api_version: v23.0
+  # Nombres de los GitHub Secrets de esta cuenta (cada cuenta usa los suyos)
+  token_secret: IG_TOKEN_EMPRENDIMIENTO
+  user_id_secret: IG_USER_ID_EMPRENDIMIENTO

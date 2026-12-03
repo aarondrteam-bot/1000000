@@ -1,0 +1,82 @@
+name: Publicar Reels
+
+on:
+  schedule:
+    # El cron va en UTC. Corre cada 20 min de 11:00 a 18:40 UTC y el script decide si toca
+    # alguna franja (13/15/17/19 h de España), así funciona con horario de verano e invierno.
+    - cron: "0,20,40 11-18 * * *"
+  workflow_dispatch:
+    inputs:
+      command:
+        description: "slot = publicar si toca | make = generar vídeo sin publicar | publish-now = generar y publicar ya | script = solo guiones"
+        default: make
+        type: choice
+        options: [make, publish-now, slot, script]
+      account:
+        description: "ID de la cuenta (carpeta en accounts/) o all"
+        default: all
+      count:
+        description: "Cuántos vídeos/guiones"
+        default: "1"
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      SECRETS_JSON: ${{ toJSON(secrets) }}
+      LLM_PROVIDER: ${{ vars.LLM_PROVIDER || 'gemini' }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: animator/package-lock.json
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg libnss3 libdbus-1-3 libatk1.0-0 libgbm-dev libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libatk-bridge2.0-0 libpango-1.0-0 libcairo2 libcups2
+      - run: pip install -r requirements.txt
+      - name: Motor de animación
+        working-directory: animator
+        run: npm ci && npx remotion browser ensure
+
+      - name: Ejecutar
+        run: |
+          CMD="${{ inputs.command || 'slot' }}"
+          ACC="${{ inputs.account || 'all' }}"
+          N="${{ inputs.count || '1' }}"
+          case "$CMD" in
+            slot)        python -m reelbot slot --account "$ACC" ;;
+            make)        python -m reelbot make --account "$ACC" --count "$N" ;;
+            publish-now) python -m reelbot make --account "$ACC" --count "$N" --publish ;;
+            script)      python -m reelbot script --account "$ACC" --count "$N" ;;
+          esac
+
+      - name: Guardar vídeos como artefacto (7 días)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reels-${{ github.run_id }}
+          path: output/**/*.mp4
+          retention-days: 7
+          if-no-files-found: ignore
+
+      - name: Guardar registro en el repo
+        if: always()
+        run: |
+          git config user.name "reelbot"
+          git config user.email "reelbot@users.noreply.github.com"
+          git add accounts/
+          git diff --cached --quiet && exit 0
+          git commit -m "reelbot: publicación $(date -u +%F_%H%M)"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && break; sleep 5; done

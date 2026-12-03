@@ -1,0 +1,8 @@
+.env
+output/
+.cache/
+animator/node_modules/
+animator/out/
+__pycache__/
+*.pyc
+.claude/settings.local.json
