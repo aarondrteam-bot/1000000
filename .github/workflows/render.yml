@@ -1,7 +1,7 @@
 name: Render en la nube
 
 # Renderiza en paralelo cada guion de jobs/queue/ (nombre: <cuenta>__<nombre>.json)
-# y sube los MP4 comprimidos a la rama "renders" (renders/<nombre>_web.mp4).
+# y sube cada MP4 comprimido a su rama render/<nombre> (renders/<nombre>_web.mp4).
 on:
   push:
     paths: ["jobs/queue/**"]
@@ -56,14 +56,14 @@ jobs:
           mkdir -p renders
           ffmpeg -y -loglevel error -i "$OUT" -c:v libx264 -crf 23 -maxrate 1800k -bufsize 3600k -c:a aac -b:a 128k -movflags +faststart "renders/${N}_web.mp4"
           echo "N=$N" >> "$GITHUB_ENV"
-      - name: Subir a la rama renders
+      - name: Subir a su rama (render/<nombre>)
         run: |
           git config user.name "reelbot"
           git config user.email "reelbot@users.noreply.github.com"
           mv renders /tmp/renders
-          git fetch -q origin renders && git checkout -q renders || git checkout -q --orphan renders
+          git checkout -q --orphan "render/$N"
           git rm -rq --cached . >/dev/null 2>&1 || true
           mkdir -p renders && cp /tmp/renders/* renders/
-          git add renders/
+          git add -f renders/
           git commit -qm "render: $N"
-          for i in 1 2 3 4 5 6; do git pull -q --rebase origin renders 2>/dev/null; git push -q origin HEAD:renders && break; sleep $((RANDOM % 10 + 3)); done
+          git push -f -q origin "HEAD:refs/heads/render/$N"
