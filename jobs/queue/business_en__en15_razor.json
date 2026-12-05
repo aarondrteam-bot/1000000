@@ -1,0 +1,234 @@
+{
+ "pillar": "business_model",
+ "topic": "Razor and blades model: cheap handle, profit on refills",
+ "hook_type": "curiosity",
+ "hook_text": "The razor is cheap. *The blades aren't.*",
+ "scenes": [
+  {
+   "say": "Why is the razor so cheap?",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "thought": {
+       "emoji": "money-bag"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "razor",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Because the blades aren't.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-with-wings",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Sell the handle cheap, or even at a loss.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "prop": {
+       "emoji": "razor",
+       "size": 160
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "label",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then sell refills for years.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 420,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "repeat-button",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's called the razor and blades model.",
+   "visual": {
+    "type": "steps",
+    "background": "classroom",
+    "steps": [
+     {
+      "emoji": "razor",
+      "text": "Cheap handle"
+     },
+     {
+      "emoji": "repeat-button",
+      "text": "Refills forever"
+     },
+     {
+      "emoji": "money-bag",
+      "text": "Real profit"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Printers and ink work the same way.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 420,
+      "mood": "angry"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "printer",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So do coffee capsules.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "mood": "happy",
+      "prop": {
+       "emoji": "hot-beverage",
+       "size": 160
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "My take? Find what your customer buys again.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 380,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "repeat-button",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "AI videos like this: link on my channel.",
+   "visual": {
+    "type": "cta",
+    "background": "office"
+   }
+  },
+  {
+   "say": "Which refill costs you the most?",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "printer"
+      }
+     },
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "The razor is cheap. The blades aren't 🪒\n\nThe razor and blades model sells the base product cheap, sometimes at a loss, and earns on refills bought again and again. Printers and ink, or coffee machines and capsules, use the same idea.\n\nWhich refill costs you the most? 👇\n\n💬 Check the link on my channel to learn to make videos like this with AI.",
+ "hashtags": [
+  "#business",
+  "#marketing",
+  "#entrepreneur"
+ ]
+}

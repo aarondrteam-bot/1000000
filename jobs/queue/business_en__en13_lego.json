@@ -1,0 +1,239 @@
+{
+ "pillar": "comeback",
+ "topic": "LEGO nearly went bankrupt in 2003-2004 and recovered by refocusing on the brick",
+ "hook_type": "story",
+ "hook_text": "LEGO almost *went bankrupt*",
+ "scenes": [
+  {
+   "say": "LEGO almost went bankrupt.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-with-wings",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "In 2003, it was losing money fast.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 420,
+      "mood": "sad"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-decreasing",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "drop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It made theme parks, clothes, video games...",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "roller-coaster",
+      "x": 760,
+      "y": 950,
+      "size": 200,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "t-shirt",
+      "x": 900,
+      "y": 1200,
+      "size": 180,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Too many things. Too many pieces.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 420,
+      "mood": "angry"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "puzzle-piece",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The new boss cut almost everything.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "mood": "angry"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "scissors",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Back to the brick.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "mood": "happy",
+      "prop": {
+       "emoji": "brick",
+       "size": 170
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "A few years later, it was the world's biggest toy maker.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 420,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "trophy",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Do less, but better.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 380,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "brick",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "AI videos like this: link on my channel.",
+   "visual": {
+    "type": "cta",
+    "background": "office"
+   }
+  },
+  {
+   "say": "What would you cut in your business?",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "scissors"
+      }
+     },
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "LEGO almost went bankrupt 🧱\n\nIn 2003-2004 LEGO was losing money after expanding into parks, clothing and games. New CEO Jørgen Vig Knudstorp cut back and refocused on the core brick, and LEGO grew into the world's biggest toy maker by revenue. Source: Wikipedia, The Lego Group.\n\nWhat would you cut? 👇\n\n💬 Check the link on my channel to learn to make videos like this with AI.",
+ "hashtags": [
+  "#business",
+  "#lego",
+  "#entrepreneur"
+ ]
+}

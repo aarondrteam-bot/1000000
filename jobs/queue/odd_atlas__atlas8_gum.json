@@ -1,0 +1,256 @@
+{
+ "pillar": "laws",
+ "topic": "Singapore's chewing gum ban since 1992",
+ "hook_type": "dato chocante",
+ "hook_text": "This country *banned chewing gum*",
+ "scenes": [
+  {
+   "say": "This country banned chewing gum.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     103.8,
+     1.4
+    ],
+    "zoom": 120,
+    "countries": [
+     {
+      "name": "Malaysia",
+      "color": "#ffd23f"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       103.82,
+       1.35
+      ],
+      "emoji": "no-entry",
+      "label": "Singapore",
+      "size": 180
+     }
+    ],
+    "from": {
+     "center": [
+      105,
+      5
+     ],
+     "zoom": 15
+    },
+    "instant": true
+   }
+  },
+  {
+   "say": "Selling it can get you a fine.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-with-wings",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Why? Since 1992, Singapore said gum was a mess.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     103.82,
+     1.35
+    ],
+    "zoom": 250,
+    "countries": [],
+    "markers": [
+     {
+      "at": [
+       103.82,
+       1.35
+      ],
+      "emoji": "round-pushpin"
+     }
+    ],
+    "presenter": true
+   }
+  },
+  {
+   "say": "Stuck on streets, buses, elevator buttons.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 400,
+      "mood": "angry"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bus",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And then, on train doors.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "metro",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "right",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Doors jammed, trains stopped.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "stop-sign",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "drop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So they banned importing and selling it.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "no-entry",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "drop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Today, only medical gum is allowed.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "mood": "happy",
+      "prop": {
+       "emoji": "pill",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hospital",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? The cleanest streets I've ever mapped.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "celebrate",
+      "x": 540,
+      "mood": "happy"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Could you live without gum?",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "no-entry"
+      }
+     },
+     {
+      "char": "atlas",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "This country banned chewing gum 🚫\n\nSince 1992, Singapore has banned importing and selling chewing gum, after gum stuck on train doors disrupted the new MRT. Since 2004, only therapeutic gum is allowed, sold by pharmacists. Source: Wikipedia, Chewing gum sales ban in Singapore.\n\nCould you live without gum? 👇",
+ "hashtags": [
+  "#geography",
+  "#laws",
+  "#singapore"
+ ]
+}

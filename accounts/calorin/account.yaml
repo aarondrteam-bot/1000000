@@ -1,0 +1,65 @@
+# Canal de producto (YouTube Shorts, español): chaleco calefactable Calorín (tienda up8pkp-1t.myshopify.com).
+# Canal creado por el usuario el 4-dic-2026 en el navegador 84594c3e (el de Instagram).
+
+id: calorin
+platform: youtube
+youtube_channel: "@Calorin-x6h"
+youtube_channel_id: "UCZO21L9wcssNkbgVr9WUNeQ"
+handle: "Calorín 🔥"
+display_name: "Calorin"
+language: es-ES
+timezone: Europe/Madrid
+
+niche: >
+  Frío en invierno en España: gente que pasa frío en la grada, en la moto, trabajando en la calle, en casa sin
+  calefacción o en la oficina. Público 18-55, España.
+
+offer:
+  name: "Calorín · chaleco calefactable 9 zonas"
+  url: "https://up8pkp-1t.myshopify.com/products/chaleco-calefactable-calorin"
+  price: "44,95 €"
+  promise: "Calor en espalda, pecho y riñones en 10 segundos con cualquier power bank."
+  core_message: "Menos capas, más calor. 3x2 y envío gratis."
+
+cta:
+  comment_keyword: ""
+  variants:
+    - "¿Con quién lo compartirías? Etiquétalo."
+    - "Enlace en el perfil. 3x2 y envío gratis."
+    - "¿Tú también eres friolero? Comenta 🥶"
+
+content_pillars:
+  situaciones: {weight: 3, desc: "Una situación de frío reconocible (grada, moto, obra, casa, oficina) y el chaleco como solución."}
+  demo: {weight: 2, desc: "Cómo funciona: botón, 10 s, 9 zonas, power bank, lavable."}
+  comparativa: {weight: 2, desc: "Chaleco vs abrigo gordo, vs calefacción (gasto de luz), vs 5 capas."}
+  regalo: {weight: 1, desc: "Idea de regalo de Navidad para el friolero de la familia."}
+
+format:
+  renderer: remotion
+  duration_seconds: [15, 25]
+  content_style: "Muñecos animados que pasan frío y el chaleco real que se enciende. Gancho de identificación ('si eres friolero...')."
+  face: false
+  hook_seconds: 2
+  words_per_caption: 4
+  scene_seconds: [1.2, 2.0]
+  caption_hashtags: 3
+
+style:
+  voice: es-ES-AlvaroNeural
+  voice_rate: "+18%"
+  font: "Poppins SemiBold"
+  highlight_font: "Poppins ExtraBold"
+  hook_font: "Anton"
+  caption_size: 64
+  caption_y: 330
+  caption_uppercase: false
+  cta_button: "ENLACE EN EL PERFIL"
+  cta_text: "3x2 · Envío gratis"
+  cta_char: nova
+  theme: {bg1: "#1a0b1f", bg2: "#6b2a4a", accent: "#e8457c", warm: "#ff4a1c"}
+  music_dir: assets/music
+  music_volume: 0.10
+
+schedule:
+  slots: ["13:00", "20:00"]
+  enabled: false

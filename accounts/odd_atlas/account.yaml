@@ -1,0 +1,72 @@
+# Segundo canal (YouTube Shorts, inglés): rarezas del mundo en mapa. Mismo motor, mascota propia "Atlas" (explorador).
+# Canal creado 4-dic-2026 (antes "Calorin"); @OddAtlas estaba cogido.
+
+id: odd_atlas
+platform: youtube
+youtube_channel: "@OddAtlas-x1z"
+youtube_channel_id: "UCZO21L9wcssNkbgVr9WUNeQ"   # navegador 84594c3e (el de Instagram)
+handle: "@OddAtlas-x1z"
+display_name: "Odd Atlas"
+language: en-US
+timezone: America/New_York
+
+niche: >
+  Weird geography and odd places: absurd borders, enclaves, places no country wants, strange laws and
+  customs by country, and weird history behind maps. English-speaking audience 13-45, curious, global.
+
+offer:
+  name: "Odd Atlas"
+  url: "https://videoia-academy.netlify.app/?utm_source=youtube&utm_medium=channel&utm_campaign=odd_atlas"
+  price: ""
+  promise: "Monetization through YouTube views (YPP); no product."
+  core_message: "The world is weirder than the map you learned at school."
+
+cta:
+  comment_keyword: ""
+  variants:
+    - "Would you live there? Tell me in the comments."
+    - "Which country should I map next?"
+    - "Follow for one weird place every day."
+
+content_pillars:
+  borders: {weight: 3, desc: "Absurd borders, enclaves, exclaves, islands that change country, places no one claims."}
+  laws: {weight: 2, desc: "Strange laws and bans by country, with the real reason behind them."}
+  weird_history: {weight: 2, desc: "Odd history events tied to a place on the map (Emu War, etc.). No graphic violence."}
+  comparisons: {weight: 1, desc: "Surprising size/population/distance comparisons on the map."}
+
+reference_account: globally46
+format:
+  renderer: remotion
+  duration_seconds: [20, 35]
+  content_style: >
+    Like @globally46, @DrowsyAtlasMaps and Zack D. Films: one weird place or fact, shown on an animated map from
+    the first frame, with a question that is only answered at the end and a twist. Every video cites a verifiable source.
+  face: false
+  hook_seconds: 2
+  hook_style: "A weird claim about a real place, said and shown on the map from the first frame. No greetings."
+  caption_structure: "1) hook line with emoji; 2) short explanation with the source; 3) question to comment."
+  words_per_caption: 6
+  scene_seconds: [1.2, 2.0]
+  caption_hashtags: 3
+
+style:
+  voice: en-US-BrianNeural             # voz distinta a la de NovaPrompt
+  voice_rate: "+12%"
+  font: "Poppins SemiBold"
+  highlight_font: "Poppins ExtraBold"
+  hook_font: "Anton"
+  caption_size: 64
+  caption_y: 330
+  caption_uppercase: false
+  cta_button: "FOLLOW FOR MORE"
+  cta_text: "One weird place every day"
+  cta_char: atlas
+  theme: {bg1: "#123a5c", bg2: "#2b6f9e", accent: "#f28c28", warm: "#ff2e4d"}
+  phone_typing: "typing..."
+  phone_now: "now"
+  music_dir: assets/music
+  music_volume: 0.10
+
+schedule:
+  slots: ["14:00", "18:00"]
+  enabled: false

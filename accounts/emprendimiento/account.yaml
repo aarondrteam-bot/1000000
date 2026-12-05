@@ -52,8 +52,8 @@ format:
   hook_seconds: 2
   hook_style: "Pregunta-mito o polémica del mundo del negocio/IA, dicha y escrita desde el primer frame, seguida de una respuesta corta y contraintuitiva. Sin saludos."
   caption_structure: "1) pregunta + respuesta corta con emoji; 2) párrafo breve de explicación; 3) 'Envíaselo a ese amigo que…'; 4) pregunta polar '¿Tú…, sí o no?'; 5) CTA: 'Comenta IA y entra al enlace de mi perfil para aprender a crear vídeos con IA'."
-  words_per_caption: 3
-  scene_seconds: [2.0, 3.5]          # ritmo de cortes
+  words_per_caption: 6                # frase corta completa, como las referencias
+  scene_seconds: [1.2, 2.0]          # cada plano dura como mucho 2 s
   visuals: pexels                     # pexels | fallback
   caption_hashtags: 5
 
@@ -64,8 +64,8 @@ style:
   font: "Poppins SemiBold"            # fuentes libres (OFL) en assets/fonts
   highlight_font: "Poppins ExtraBold"
   hook_font: "Anton"
-  caption_size: 100
-  caption_y: 660
+  caption_size: 64                    # pequeño y arriba, sin contorno (estilo @lodijointernet / @proyecto_atom)
+  caption_y: 330
   caption_uppercase: false
   caption_color: "&H00FFFFFF"         # ASS BGR: blanco
   highlight_color: "&H00FF8A1E"       # azul eléctrico (#1E8AFF)

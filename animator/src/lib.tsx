@@ -1,5 +1,6 @@
 import React from "react";
 import { Img, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig, Easing } from "remotion";
+import { PLACES, Place } from "./places";
 
 export type Theme = { bg1: string; bg2: string; accent: string; text: string; warm: string };
 export const ThemeCtx = React.createContext<Theme>({ bg1: "#050a1a", bg2: "#0b2a6b", accent: "#1e8aff", text: "#fff", warm: "#ffb020" });
@@ -41,8 +42,8 @@ export function useActorTransform(enter: Enter = "pop", motion: Motion = "float"
   switch (motion) {
     case "float": ty += Math.sin(t * 2 + ph) * 18; rot += Math.sin(t * 1.3 + ph) * 3; break;
     case "bounce": ty -= Math.abs(Math.sin(t * 4 + ph)) * 50; break;
-    case "shake": tx += Math.sin(t * 40) * 8 * (t < 3 ? 1 : 0.3); rot += Math.sin(t * 35) * 3; break;
-    case "spin": rot += t * 120; break;
+    case "shake": tx += Math.sin(t * 30) * 5 * (t < 0.5 ? 1 : 0); rot += Math.sin(t * 30) * 2 * (t < 0.5 ? 1 : 0); break;
+    case "spin": rot += Math.sin(t * 2 + ph) * 10; break;
     case "pulse": sc *= 1 + Math.sin(t * 5 + ph) * 0.06; break;
     case "walk": tx += interpolate(t, [0, 4], [-120, 120], clamp); ty -= Math.abs(Math.sin(t * 8)) * 22; break;
     case "swing": rot += Math.sin(t * 3 + ph) * 12; break;
@@ -66,8 +67,20 @@ export const Background: React.FC<{ kind?: string; seed?: number }> = ({ kind = 
     kind === "nature" ? `linear-gradient(180deg, #0a2440 0%, #123d5c 50%, #0f5a4a 100%)` :
     kind === "warm" ? `linear-gradient(180deg, #1a0b1f 0%, #3a1430 55%, #6b2a1a 120%)` :
     `radial-gradient(circle at 50% 35%, ${th.bg2} 0%, ${th.bg1} 70%)`;
+  if (PLACES.includes(kind)) return <Place kind={kind} />;
+  if (kind === "bokeh" || kind === "wood" || kind === "sunset" || kind === "water") {
+    return (
+      <div style={{ position: "absolute", inset: -80, overflow: "hidden" }}>
+        {kind === "bokeh" && <div style={{ position: "absolute", inset: 0, background: `radial-gradient(circle at 50% 40%, #3f86c9 0%, #123a6b 60%, #071a33 100%)` }} />}
+        {kind === "wood" && <Wood />}
+        {kind === "sunset" && <Sunset />}
+        {kind === "water" && <Water />}
+        <Bokeh tint={kind === "wood" ? "#ffd59a" : "#ffffff"} seed={seed} />
+      </div>
+    );
+  }
   return (
-    <div style={{ position: "absolute", inset: 0, background: sky, overflow: "hidden" }}>
+    <div style={{ position: "absolute", inset: -80, background: sky, overflow: "hidden" }}>
       <div style={{ position: "absolute", inset: 0, transform: `scale(${z})` }}>
         <div style={{ position: "absolute", width: 900, height: 900, borderRadius: "50%", left: -200 + Math.sin(f / 60) * 60, top: 200,
           background: `radial-gradient(circle, ${th.accent}55 0%, transparent 65%)`, filter: "blur(20px)" }} />
@@ -113,16 +126,70 @@ const Hills: React.FC = () => (
   </svg>
 );
 
-/** Rótulo grande dentro de la escena (palabra o cifra clave). */
-export const Label: React.FC<{ text?: string; y?: number; delay?: number; color?: string; size?: number }> = ({ text, y = 1520, delay = 6, color, size = 96 }) => {
+/** Rótulo tipo "callout" de las referencias: pastilla oscura con borde y texto amarillos. */
+export const Label: React.FC<{ text?: string; y?: number; delay?: number; color?: string; size?: number; x?: number }> = ({ text, y = 1560, delay = 6, color, size = 64, x }) => {
   const th = useTheme();
-  const s = useSpring(delay, 13, 160);
+  const s = useSpring(delay, 13, 170);
   if (!text) return null;
+  const c = color || th.warm;
+  // ancho máximo ~760 px para que el zoom de cámara no lo corte
+  const sz = Math.min(size, Math.max(34, 760 / (Math.max(8, String(text).length) * 0.68)));
   return (
-    <div style={{ position: "absolute", top: y, width: "100%", textAlign: "center", transform: `scale(${s})` }}>
-      <span style={{ fontFamily: "Hook", fontSize: size, color: "#fff", background: color || th.accent, padding: "10px 34px",
-        borderRadius: 22, boxShadow: `0 12px 40px ${(color || th.accent)}66`, letterSpacing: 2 }}>{text}</span>
+    <div style={{ position: "absolute", top: y, left: x !== undefined ? x : 0, width: x !== undefined ? undefined : "100%", textAlign: "center",
+      transform: `scale(${s})`, transformOrigin: "center" }}>
+      <span style={{ fontFamily: "CaptionBold", fontSize: sz, color: c, background: "rgba(10,14,30,.88)", padding: "8px 30px",
+        border: `5px solid ${c}`, borderRadius: 18, boxShadow: "0 10px 30px rgba(0,0,0,.45)", textTransform: "uppercase", whiteSpace: "nowrap" }}>{text}</span>
     </div>
+  );
+};
+
+/** Fondos "fotográficos" ilustrados (desenfocados) inspirados en las referencias. */
+const Bokeh: React.FC<{ tint: string; seed: number }> = ({ tint, seed }) => {
+  const f = useCurrentFrame();
+  const dots = React.useMemo(() => Array.from({ length: 18 }, (_, i) => {
+    const r = (k: number) => { const v = Math.sin(i * 91.7 + seed * 13 + k) * 10000; return v - Math.floor(v); };
+    return { x: r(1) * 1080, y: r(2) * 1920, s: 120 + r(3) * 260, o: 0.12 + r(4) * 0.3, sp: 0.2 + r(5) * 0.5 };
+  }), [seed]);
+  return (
+    <>
+      {dots.map((d, i) => (
+        <div key={i} style={{ position: "absolute", left: d.x - d.s / 2, top: ((d.y - f * d.sp + 2200) % 2200) - 140, width: d.s, height: d.s,
+          borderRadius: "50%", background: `radial-gradient(circle, ${tint} 0%, ${tint}00 70%)`, opacity: d.o, filter: "blur(6px)" }} />
+      ))}
+    </>
+  );
+};
+const Wood: React.FC = () => (
+  <div style={{ position: "absolute", inset: 0, background: "repeating-linear-gradient(90deg, #5a3a22 0px, #6b4529 40px, #5d3c23 90px, #4e321d 140px)" }}>
+    <div style={{ position: "absolute", inset: 0, background: "radial-gradient(circle at 50% 45%, transparent 30%, rgba(0,0,0,.65) 100%)" }} />
+  </div>
+);
+const Sunset: React.FC = () => {
+  const f = useCurrentFrame();
+  return (
+    <>
+      <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, #2b1a4a 0%, #a8436b 38%, #f08a5d 52%, #1b2440 53%, #0c1226 100%)" }} />
+      <div style={{ position: "absolute", left: 340, top: 820, width: 400, height: 400, borderRadius: "50%", background: "radial-gradient(circle, #ffe2a8 0%, #ffb36b55 45%, transparent 70%)" }} />
+      <svg style={{ position: "absolute", left: 0, top: 1010 }} width={1080} height={910}>
+        <path d="M480 0 L600 0 L1080 910 L0 910 Z" fill="#232a3f" />
+        {Array.from({ length: 8 }, (_, i) => { const t = ((i / 8 + f / 90) % 1); const yy = t * t * 910; const w = 4 + t * 18; return (
+          <rect key={i} x={540 - w / 2} y={yy} width={w} height={20 + t * 90} fill="#ffd36b" opacity={0.9} />); })}
+      </svg>
+    </>
+  );
+};
+const Water: React.FC = () => {
+  const f = useCurrentFrame();
+  return (
+    <>
+      <div style={{ position: "absolute", inset: 0, background: "linear-gradient(180deg, #7fd3f7 0%, #1d8fd6 40%, #0a4f99 100%)" }} />
+      {Array.from({ length: 14 }, (_, i) => (
+        <div key={i} style={{ position: "absolute", left: (i * 167) % 1080, top: ((1920 - ((f * (3 + (i % 4)) + i * 211) % 2100))), width: 26 + (i % 3) * 14,
+          height: 26 + (i % 3) * 14, borderRadius: "50%", border: "3px solid rgba(255,255,255,.75)", background: "rgba(255,255,255,.15)" }} />
+      ))}
+      <div style={{ position: "absolute", inset: 0, background: "repeating-linear-gradient(115deg, rgba(255,255,255,.07) 0 30px, transparent 30px 110px)",
+        transform: `translateX(${Math.sin(f / 25) * 40}px)` }} />
+    </>
   );
 };
 

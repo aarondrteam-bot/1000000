@@ -132,27 +132,44 @@ def render_animated(acc: Account, script: dict, name: str) -> Path:
     total = scenes[-1]["end"]
     shutil.copy(voice_wav, work / "voice.wav")
     shutil.copytree(ROOT / "assets" / "fonts", work / "fonts")
+    prod = acc.dir / "brand" / "product" if hasattr(acc, "dir") else None
+    if prod and prod.exists():  # fotos reales del producto (cuentas de tienda): visual.img = "product/<archivo>"
+        shutil.copytree(prod, work / "product")
     music = _pick_music(acc)
     if music:
         shutil.copy(music, work / "music.mp3")
+    sfx = {}
+    for k in ("hit", "whoosh"):
+        src = ROOT / "assets" / "sfx" / f"{k}.wav"
+        if src.exists() and style.get("sfx", True):
+            shutil.copy(src, work / f"{k}.wav")
+            sfx[k] = f"{k}.wav"
 
     theme = {"bg1": "#050a1a", "bg2": "#0b2a6b", "accent": "#1e8aff", "text": "#ffffff", "warm": "#ffb020", **style.get("theme", {})}
     props = {
         "fps": 30, "duration": round(total, 3), "hook": script.get("hook_text", ""), "theme": theme,
         "captions": {"y": int(style.get("caption_y", 640)), "size": int(style.get("caption_size", 92))},
         "audio": "voice.wav", "music": "music.mp3" if music else None, "musicVolume": float(style.get("music_volume", 0.1)),
-        "handle": "@" + acc.get("instagram_username", ""),
+        "handle": acc.get("handle") or "@" + acc.get("instagram_username", ""), "sfx": sfx,
         "scenes": [{"start": s["start"], "end": s["end"],
                     "visual": s.get("visual") or {"type": "actors", "actors": [{"emoji": "sparkles", "enter": "pop", "motion": "pulse"}]}}
                    for s in scenes],
         "groups": caption_groups(scenes, int(fmt.get("words_per_caption", 3))),
     }
+    for sc in props["scenes"]:  # textos por defecto de la CTA en el idioma de la cuenta
+        if sc["visual"].get("type") == "phone":
+            chat = sc["visual"].get("mode") != "notifications"
+            sc["visual"].setdefault("status", style.get("phone_typing" if chat else "phone_now", "escribiendo..." if chat else "ahora"))
+        if sc["visual"].get("type") == "cta":
+            sc["visual"].setdefault("button", style.get("cta_button", "ENLACE EN EL PERFIL"))
+            sc["visual"].setdefault("text", style.get("cta_text", "Aprende a crear vídeos con IA"))
+            sc["visual"].setdefault("char", style.get("cta_char", "nova"))
     (work / "props.json").write_text(json.dumps(props, ensure_ascii=False), encoding="utf-8")
     npx = "npx.cmd" if os.name == "nt" else "npx"
     subprocess.run(["node", "scripts/prepare.cjs", str(work / "props.json"), str(work)], cwd=ANIMATOR, check=True)
     out = work / f"{name}.mp4"
     res = subprocess.run([npx, "remotion", "render", "src/index.ts", "Reel", str(out), f"--props={work / 'props.json'}",
-                          f"--public-dir={work}", "--codec=h264", "--crf=20", "--audio-codec=aac", "--log=error"],
+                          f"--public-dir={work}", "--codec=h264", "--crf=20", "--audio-codec=aac", "--log=error"] + ([f"--concurrency={os.environ['REELBOT_CONCURRENCY']}"] if os.environ.get("REELBOT_CONCURRENCY") else []),
                          cwd=ANIMATOR, capture_output=True, text=True)
     if res.returncode != 0:
         raise RuntimeError(f"Remotion falló:\n{res.stdout[-1500:]}\n{res.stderr[-1500:]}")

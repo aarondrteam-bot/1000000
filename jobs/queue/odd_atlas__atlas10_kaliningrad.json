@@ -1,0 +1,313 @@
+{
+ "pillar": "exclaves",
+ "topic": "Kaliningrad: Russian exclave between Poland and Lithuania",
+ "hook_type": "dato chocante",
+ "hook_text": "This part of Russia *isn't in Russia*",
+ "scenes": [
+  {
+   "say": "This part of Russia isn't connected to Russia.",
+   "visual": {
+    "center": [
+     21.0,
+     54.7
+    ],
+    "zoom": 40,
+    "from": {
+     "center": [
+      30,
+      57
+     ],
+     "zoom": 8
+    },
+    "instant": true,
+    "countries": [
+     {
+      "name": "Russia",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Poland",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Lithuania",
+      "color": "#3ecf8e"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       20.51,
+       54.71
+      ],
+      "emoji": "round-pushpin",
+      "label": "Kaliningrad",
+      "size": 170
+     }
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "It's called Kaliningrad.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "point",
+      "x": 380,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "classical-building",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "drop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Poland on one side.",
+   "visual": {
+    "center": [
+     19.5,
+     54.0
+    ],
+    "zoom": 60,
+    "countries": [
+     {
+      "name": "Poland",
+      "color": "#ffd23f",
+      "label": "POLAND"
+     },
+     {
+      "name": "Russia",
+      "color": "#ff6b4a"
+     }
+    ],
+    "border": [
+     "Russia",
+     "Poland"
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "Lithuania on the other.",
+   "visual": {
+    "center": [
+     22.5,
+     55.0
+    ],
+    "zoom": 60,
+    "countries": [
+     {
+      "name": "Lithuania",
+      "color": "#3ecf8e",
+      "label": "LITHUANIA"
+     },
+     {
+      "name": "Russia",
+      "color": "#ff6b4a"
+     }
+    ],
+    "border": [
+     "Russia",
+     "Lithuania"
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "It was a German city called Königsberg.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "prop": {
+       "emoji": "scroll",
+       "size": 160
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "castle",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "After World War Two, the Soviets took it.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 330,
+      "mood": "angry"
+     },
+     {
+      "pose": "shrug",
+      "x": 760,
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "crossed-swords",
+      "x": 545,
+      "y": 850,
+      "size": 180,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "When the USSR broke up in 1991...",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "collision",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "...Lithuania became independent and cut it off.",
+   "visual": {
+    "center": [
+     22.0,
+     55.2
+    ],
+    "zoom": 35,
+    "countries": [
+     {
+      "name": "Russia",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Lithuania",
+      "color": "#3ecf8e"
+     },
+     {
+      "name": "Belarus",
+      "color": "#b07cff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       20.51,
+       54.71
+      ],
+      "emoji": "desert-island",
+      "label": "Cut off"
+     }
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "To drive home, Russians cross other countries.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 120,
+      "walk_to": 480
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "automobile",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? The world's most awkward commute.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "celebrate",
+      "x": 540,
+      "mood": "happy"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Did you know this place existed?",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "world-map"
+      }
+     },
+     {
+      "char": "atlas",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "This part of Russia isn't connected to Russia 🗺️\n\nKaliningrad, once the German city of Königsberg, became Soviet after World War II. When Lithuania became independent in 1991, it was left as an exclave between Poland and Lithuania. Source: Wikipedia, Kaliningrad Oblast.\n\nDid you know it existed? 👇",
+ "hashtags": [
+  "#geography",
+  "#maps",
+  "#history"
+ ]
+}

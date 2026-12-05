@@ -23,3 +23,12 @@
 - Publicación con la misma estructura de 5 bloques, con «Comenta IA» + «enlace en mi perfil».
 - Subtítulos en el tercio superior, en minúsculas, con la palabra activa en azul eléctrico y negrita.
 - Imágenes: stock de Pexels (gratis). Mejora futura: clips de animación IA hechos en Google Flow.
+
+## Revisión visual fotograma a fotograma (dic 2026: @lodijointernet «Tu madre miente», 41 mil vistas; @proyecto_atom «quinta a 30», 473 mil vistas)
+- **Subtítulos:** pequeños (~60 px en 1080), en la parte alta (~17 % del alto), frases cortas de 3-6 palabras en minúscula normal. Lo ya dicho en blanco y negrita, lo que falta atenuado en gris; la palabra actual a veces va en una cajita de color. Sin contorno negro ni mayúsculas.
+- **Sin cartel de gancho:** el gancho es la primera frase hablada y subtitulada; no hay banner enorme ni barra de progreso.
+- **Marca:** @usuario pequeño en blanco a media altura.
+- **Imagen = ilustración literal de cada frase**, a pantalla completa y con detalle (estilo 3D/vectorial): el libro original de 1908 sobre una mesa de madera, la página con la frase subrayada en amarillo, un móvil con el chat «Mamá, ¿me baño ya?», un cartel «PROHIBIDO bañarse…» con un sello rojo «MITO», un montón de estudios con una lupa, cuentakilómetros y el despiece de un motor. Son pruebas y objetos reales, no iconos sueltos.
+- **Cámara siempre en movimiento:** empujes lentos, paneos e inclinaciones; corte cada 2-3 s.
+- **Rótulos tipo callout:** pastilla oscura con borde y texto amarillos señalando lo clave («ACELERADOR A FONDO»).
+- **Fondos:** desenfoque con bokeh, agua, atardecer o carretera; nada de degradado plano.

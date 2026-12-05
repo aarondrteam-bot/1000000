@@ -6,3 +6,11 @@ animator/out/
 __pycache__/
 *.pyc
 .claude/settings.local.json
+
+# Formación de pago: transcripciones y audio solo en local
+research/organic-ecom/transcripts/
+research/organic-ecom/audio/
+research/organic-ecom/pdfs/
+research/organic-ecom/raw/
+research/organic-ecom/chrome_profile/
+research/organic-ecom/chrome_cdp/

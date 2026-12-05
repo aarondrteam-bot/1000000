@@ -1,0 +1,246 @@
+{
+ "pillar": "retail",
+ "topic": "Why candy is at the checkout: impulse buys while waiting",
+ "hook_type": "curiosity",
+ "hook_text": "Why candy is *at the checkout*",
+ "scenes": [
+  {
+   "say": "Why is candy always at the checkout?",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "thought": {
+       "emoji": "candy"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "candy",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Because you're stuck waiting.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 420,
+      "mood": "sad",
+      "prop": {
+       "emoji": "shopping-cart",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Bored, tired, and already in buying mode.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "credit-card",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Kids are at eye level with it.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 420,
+      "mood": "happy",
+      "scale": 0.8
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "lollipop",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's cheap, so you don't think twice.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "prop": {
+       "emoji": "chocolate-bar",
+       "size": 160
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "coin",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "That's an impulse buy.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "zap",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "drop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "In England, it's now restricted by law.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "no-entry",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Put a small add-on next to your buy button.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 380,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "shopping-cart",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "AI videos like this: link on my channel.",
+   "visual": {
+    "type": "cta",
+    "background": "office"
+   }
+  },
+  {
+   "say": "What do you always grab at the checkout?",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "candy"
+      }
+     },
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "Why candy is always at the checkout 🍬\n\nWaiting in line, shoppers are bored and already in buying mode, so small cheap items sell on impulse. Since 2022 England restricts placing less healthy foods at checkouts in larger stores. Online, the same idea is the small add-on next to the buy button.\n\nWhat do you always grab? 👇\n\n💬 Check the link on my channel to learn to make videos like this with AI.",
+ "hashtags": [
+  "#marketing",
+  "#retail",
+  "#psychology"
+ ]
+}

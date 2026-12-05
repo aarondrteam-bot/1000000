@@ -12,7 +12,10 @@ import edge_tts
 from .ffmpeg import FFMPEG
 
 SR = 44100
-GAP = 0.06  # silencio entre escenas (s)
+GAP = 0.05  # micropausa entre frases (s)
+QUESTION_PAUSE = 0.15  # pausa extra tras una pregunta, para que respire
+LEAD = 0.03  # margen antes de la primera palabra
+TAIL_PAD = 0.12  # margen tras la última palabra (para que no se corte la sílaba final)
 
 
 async def _synth(text: str, voice: str, rate: str, mp3: Path) -> list[dict]:
@@ -59,16 +62,23 @@ def synthesize(scenes: list[dict], voice: str, rate: str, workdir: Path) -> tupl
         _to_wav(mp3, wav)
         with wave.open(str(wav)) as w:
             frames = w.readframes(w.getnframes())
-            dur = w.getnframes() / SR
-        gap = b"\x00\x00" * int(SR * GAP)
+            full = w.getnframes() / SR
+        # Edge TTS deja ~0,3-0,5 s de silencio al principio y al final: se recorta para que la voz
+        # no tenga huecos muertos entre frases (el primer análisis mostró un 30 % del vídeo en silencio).
+        a = max(0.0, words[0]["start"] - LEAD)
+        b = min(full, words[-1]["end"] + TAIL_PAD)
+        frames = frames[int(a * SR) * 2:int(b * SR) * 2]
+        dur = len(frames) / 2 / SR
+        pause = GAP + (QUESTION_PAUSE if sc["say"].rstrip().endswith("?") else 0)
+        gap = b"\x00\x00" * int(SR * pause)
         frames_all += frames + gap
         out_scenes.append({
             **sc,
             "start": t,
-            "end": t + dur + GAP,
-            "words": [{**wd, "start": wd["start"] + t, "end": wd["end"] + t} for wd in words],
+            "end": t + dur + pause,
+            "words": [{**wd, "start": wd["start"] - a + t, "end": wd["end"] - a + t} for wd in words],
         })
-        t += dur + GAP
+        t += dur + pause
     final = workdir / "voice.wav"
     with wave.open(str(final), "wb") as w:
         w.setnchannels(1)

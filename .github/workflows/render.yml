@@ -1,0 +1,69 @@
+name: Render en la nube
+
+# Renderiza en paralelo cada guion de jobs/queue/ (nombre: <cuenta>__<nombre>.json)
+# y sube los MP4 comprimidos a la rama "renders" (renders/<nombre>_web.mp4).
+on:
+  push:
+    paths: ["jobs/queue/**"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    outputs:
+      jobs: ${{ steps.l.outputs.jobs }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: l
+        run: echo "jobs=$(ls jobs/queue/*.json 2>/dev/null | xargs -n1 basename | jq -R . | jq -sc .)" >> "$GITHUB_OUTPUT"
+
+  render:
+    needs: list
+    if: needs.list.outputs.jobs != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 20
+      matrix:
+        job: ${{ fromJSON(needs.list.outputs.jobs) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: animator/package-lock.json
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji libnss3 libdbus-1-3 libatk1.0-0 libgbm-dev libasound2t64 libxrandr2 libxkbcommon-dev libxfixes3 libxcomposite1 libxdamage1 libatk-bridge2.0-0 libpango-1.0-0 libcairo2 libcups2
+      - run: pip install -r requirements.txt
+      - name: Motor de animación
+        working-directory: animator
+        run: npm ci && npx remotion browser ensure
+      - name: Render
+        env:
+          REELBOT_CONCURRENCY: "4"
+        run: |
+          F="${{ matrix.job }}"; ACC="${F%%__*}"; N="${F#*__}"; N="${N%.json}"
+          for i in 1 2 3; do python -m reelbot make --account "$ACC" --file "jobs/queue/$F" && break; sleep 10; done
+          OUT=$(ls -t output/$ACC/*/*.mp4 | head -1)
+          mkdir -p renders
+          ffmpeg -y -loglevel error -i "$OUT" -c:v libx264 -crf 23 -maxrate 1800k -bufsize 3600k -c:a aac -b:a 128k -movflags +faststart "renders/${N}_web.mp4"
+          echo "N=$N" >> "$GITHUB_ENV"
+      - name: Subir a la rama renders
+        run: |
+          git config user.name "reelbot"
+          git config user.email "reelbot@users.noreply.github.com"
+          mv renders /tmp/renders
+          git fetch -q origin renders && git checkout -q renders || git checkout -q --orphan renders
+          git rm -rq --cached . >/dev/null 2>&1 || true
+          mkdir -p renders && cp /tmp/renders/* renders/
+          git add renders/
+          git commit -qm "render: $N"
+          for i in 1 2 3 4 5 6; do git pull -q --rebase origin renders 2>/dev/null; git push -q origin HEAD:renders && break; sleep $((RANDOM % 10 + 3)); done

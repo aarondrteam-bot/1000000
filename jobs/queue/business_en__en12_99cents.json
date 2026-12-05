@@ -1,0 +1,228 @@
+{
+ "pillar": "pricing",
+ "topic": "Prices ending in .99: left-digit effect",
+ "hook_type": "curiosity",
+ "hook_text": "Why prices end in *.99*",
+ "scenes": [
+  {
+   "say": "Why do prices end in 99?",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "thought": {
+       "emoji": "label"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-bag",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Your brain reads the first digit.",
+   "visual": {
+    "type": "compare",
+    "background": "shop",
+    "left": {
+     "emoji": "label",
+     "label": "$3.99"
+    },
+    "right": {
+     "emoji": "label",
+     "label": "$4.00"
+    }
+   }
+  },
+  {
+   "say": "So 3.99 feels like three, not four.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "brain",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Researchers call it the left-digit effect.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "books",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "drop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "One cent less. A whole dollar cheaper in your head.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 420,
+      "mood": "happy",
+      "prop": {
+       "emoji": "shopping-cart",
+       "size": 170
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "But luxury brands do the opposite.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 400
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "gem-stone",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Round prices feel premium.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "prop": {
+       "emoji": "gem-stone",
+       "size": 160
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "sparkles",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Cheap product, 99. Premium, round.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 380,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "label",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "AI videos like this: link on my channel.",
+   "visual": {
+    "type": "cta",
+    "background": "office"
+   }
+  },
+  {
+   "say": "Do you fall for the 99?",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "label"
+      }
+     },
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "Why prices end in .99 🏷️\n\nShoppers tend to judge a price by its first digit, so $3.99 feels closer to $3 than to $4. Researchers call it the left-digit effect. Premium brands often use round prices instead.\n\nDo you fall for the 99? 👇\n\n💬 Check the link on my channel to learn to make videos like this with AI.",
+ "hashtags": [
+  "#marketing",
+  "#pricing",
+  "#business"
+ ]
+}

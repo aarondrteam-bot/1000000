@@ -1,0 +1,80 @@
+# Cuenta en inglés (YouTube Shorts). Misma marca y motor que "emprendimiento", todo el contenido en inglés.
+
+id: business_en
+platform: youtube                      # se publica en YouTube Shorts
+youtube_channel: "@novaprompt.business"
+youtube_channel_id: UCSMmVZ5lKhwWsg7vXC8sk5g
+instagram_username: "novaprompt.business"
+handle: "@novaprompt.business"         # marca de agua en el vídeo
+display_name: "NovaPrompt | AI Business"
+language: en-US
+timezone: America/New_York
+
+niche: >
+  Entrepreneurship and artificial intelligence for an English-speaking audience aged 18-40
+  (US, UK, Canada, Australia) who want to make money online, start a business or grow theirs.
+
+offer:
+  name: "VideoIA Academy - Create videos with AI"
+  url: "https://videoia-academy.netlify.app/?utm_source=youtube&utm_medium=shorts&utm_campaign=business_en"
+  price: "47 € one-time"
+  promise: >
+    A 10-module course to create videos with AI from scratch (script, images, voice, music and editing),
+    no camera or experience needed, and learn to get paid for it.
+  core_message: "You need to learn to use AI, and have someone teach you, or you'll get left behind."
+
+cta:
+  comment_keyword: "AI"
+  variants:
+    - "The link to learn is on my channel."
+    - "Check the link on my channel before it's too late."
+    - "Comment AI and check the link on my channel."
+    - "If you want someone to teach you step by step, the link is on my channel."
+
+content_pillars:
+  grey_zone: {weight: 2, desc: "Controversial or little-known but 100% legal business ideas (arbitrage, reselling, AI services people don't know exist). Never scams, nothing illegal, nothing that deceives customers."}
+  business_ideas: {weight: 2, desc: "Concrete, realistic business ideas with ballpark numbers."}
+  must_know: {weight: 2, desc: "What every entrepreneur must know (mistakes, money, margins, sales, mindset)."}
+  ai_in_business: {weight: 2, desc: "How to apply AI in a business with concrete examples (tool + task + result)."}
+  urgency: {weight: 1, desc: "Urgency/FOMO: people who don't use AI get left behind; changes already happening."}
+
+reference_account: proyecto_atom
+format:
+  renderer: remotion
+  duration_seconds: [18, 32]
+  content_style: >
+    Like @lodijointernet and @proyecto_atom: curious business stories told straight, with a fact or a question
+    that hooks, an unexpected twist and a clear explanation. Money, business, famous companies, consumer
+    psychology and AI. Nurture and surprise first; sell at the end, briefly.
+  face: false
+  hook_seconds: 2
+  hook_style: "A situation the entrepreneur instantly identifies with, or a myth/claim that clashes, said and written from the first frame, opening a question that is only answered later. No greetings."
+  caption_structure: "1) hook line with emoji; 2) short explanation paragraph; 3) 'Send this to a friend who…'; 4) polar question 'Would you…, yes or no?'; 5) CTA: 'Comment AI and check the link on my channel to learn to create videos with AI'."
+  words_per_caption: 6
+  scene_seconds: [1.2, 2.0]
+  caption_hashtags: 3
+
+style:
+  voice: en-US-AndrewNeural            # Edge TTS (gratis). Alternativas: en-US-GuyNeural, en-US-BrianNeural
+  voice_rate: "+15%"
+  font: "Poppins SemiBold"
+  highlight_font: "Poppins ExtraBold"
+  hook_font: "Anton"
+  caption_size: 64
+  caption_y: 330
+  caption_uppercase: false
+  cta_button: "LINK ON MY CHANNEL"
+  cta_text: "Learn to create videos with AI from scratch"
+  phone_typing: "typing..."
+  phone_now: "now"
+  music_dir: assets/music
+  music_volume: 0.10
+
+schedule:
+  slots: ["13:00", "15:00", "17:00", "19:00"]
+  enabled: false
+
+youtube:
+  # Secretos de la API de YouTube (OAuth). Ver docs/SETUP_YOUTUBE.md cuando se active la subida automática.
+  client_secret_secret: YT_CLIENT_SECRET_BUSINESS_EN
+  refresh_token_secret: YT_REFRESH_TOKEN_BUSINESS_EN

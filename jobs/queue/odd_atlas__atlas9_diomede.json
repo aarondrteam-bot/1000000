@@ -1,0 +1,310 @@
+{
+ "pillar": "borders",
+ "topic": "Big and Little Diomede: Russia and the US, 3.8 km apart, 21 h time difference",
+ "hook_type": "dato chocante",
+ "hook_text": "You can *see tomorrow* from here",
+ "scenes": [
+  {
+   "say": "From this island, you can see tomorrow.",
+   "visual": {
+    "center": [
+     -169.0,
+     65.78
+    ],
+    "zoom": 300,
+    "from": {
+     "center": [
+      -169,
+      62
+     ],
+     "zoom": 8
+    },
+    "instant": true,
+    "countries": [
+     {
+      "name": "Russia",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "United States of America",
+      "color": "#3ecf8e"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -168.93,
+       65.78
+      ],
+      "emoji": "desert-island",
+      "label": "Diomede Islands",
+      "size": 180
+     }
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "Two islands. Two countries.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "shock",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "desert-island",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "drop",
+      "motion": "float"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Big Diomede is Russian.",
+   "visual": {
+    "center": [
+     -169.05,
+     65.78
+    ],
+    "zoom": 900,
+    "countries": [
+     {
+      "name": "Russia",
+      "color": "#ff6b4a",
+      "label": "RUSSIA"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -169.06,
+       65.78
+      ],
+      "emoji": "round-pushpin"
+     }
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "Little Diomede is American.",
+   "visual": {
+    "center": [
+     -168.93,
+     65.76
+    ],
+    "zoom": 900,
+    "countries": [
+     {
+      "name": "United States of America",
+      "color": "#3ecf8e",
+      "label": "USA"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -168.93,
+       65.76
+      ],
+      "emoji": "round-pushpin"
+     }
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "They're less than 4 kilometers apart.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "hold",
+      "x": 400,
+      "mood": "happy",
+      "prop": {
+       "emoji": "straight-ruler",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "desert-island",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But the date line runs between them.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "calendar",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "drop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So Russia is almost a full day ahead.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "People call them Tomorrow Island and Yesterday Isle.",
+   "visual": {
+    "type": "compare",
+    "background": "street",
+    "left": {
+     "emoji": "desert-island",
+     "label": "Yesterday"
+    },
+    "right": {
+     "emoji": "desert-island",
+     "label": "Tomorrow"
+    }
+   }
+  },
+  {
+   "say": "In winter, the sea between them can freeze.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 120,
+      "walk_to": 460
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "snowflake",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But crossing is forbidden.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 420,
+      "mood": "sad"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "no-entry",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "drop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? The world's shortest time travel.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "celebrate",
+      "x": 540,
+      "mood": "happy"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Which island would you pick?",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "desert-island"
+      }
+     },
+     {
+      "char": "atlas",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "You can see tomorrow from this island 🏝️\n\nBig Diomede (Russia) and Little Diomede (USA) sit about 3.8 km apart in the Bering Strait, with the International Date Line between them, so Big Diomede is nearly a day ahead. Source: Wikipedia, Diomede Islands.\n\nWhich island would you pick? 👇",
+ "hashtags": [
+  "#geography",
+  "#maps",
+  "#travel"
+ ]
+}

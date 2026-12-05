@@ -1,0 +1,249 @@
+{
+ "pillar": "deals",
+ "topic": "Russia sold Alaska to the US in 1867 for $7.2 million, about 2 cents an acre",
+ "hook_type": "dato chocante",
+ "hook_text": "Russia sold this for *2 cents an acre*",
+ "scenes": [
+  {
+   "say": "Russia sold this for 2 cents an acre.",
+   "visual": {
+    "center": [
+     -152,
+     63
+    ],
+    "zoom": 6,
+    "from": {
+     "center": [
+      -150,
+      60
+     ],
+     "zoom": 2
+    },
+    "instant": true,
+    "countries": [
+     {
+      "name": "United States of America",
+      "color": "#3ecf8e"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -150,
+       64
+      ],
+      "emoji": "money-bag",
+      "label": "Alaska",
+      "size": 180
+     }
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "Yes, Alaska.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "shock",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "snowflake",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "drop",
+      "motion": "spin"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "In 1867, Russia needed money.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 420,
+      "mood": "sad"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-with-wings",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And Alaska was hard to defend.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 420,
+      "thought": {
+       "emoji": "crossed-swords"
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "So the US paid 7.2 million dollars.",
+   "visual": {
+    "type": "counter",
+    "background": "classroom",
+    "from": 0,
+    "to": 7200000,
+    "prefix": "$",
+    "suffix": "",
+    "label": "Price of Alaska, 1867",
+    "emoji": "money-bag"
+   }
+  },
+  {
+   "say": "People called it Seward's Folly.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 330,
+      "mood": "angry"
+     },
+     {
+      "pose": "shrug",
+      "x": 760,
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "clown-face",
+      "x": 545,
+      "y": 850,
+      "size": 180,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then they found gold.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 420,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "gem-stone",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And later, oil.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "mood": "happy",
+      "prop": {
+       "emoji": "oil-drum",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "fuel-pump",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? The best deal in history.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "celebrate",
+      "x": 540,
+      "mood": "happy"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Would you have bought it?",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "money-bag"
+      }
+     },
+     {
+      "char": "atlas",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "Russia sold Alaska for about 2 cents an acre ❄️\n\nIn 1867 the US bought Alaska from Russia for $7.2 million. Critics called it 'Seward's Folly', until gold and later oil were found. Source: Wikipedia, Alaska Purchase.\n\nWould you have bought it? 👇",
+ "hashtags": [
+  "#geography",
+  "#history",
+  "#maps"
+ ]
+}
