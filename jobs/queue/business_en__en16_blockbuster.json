@@ -1,0 +1,225 @@
+{
+ "pillar": "story",
+ "topic": "Blockbuster passed on buying Netflix for $50M in 2000",
+ "hook_type": "story",
+ "hook_text": "They could've bought Netflix for *$50M*",
+ "scenes": [
+  {
+   "say": "Blockbuster could have bought Netflix for 50 million.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "movie-camera",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "In 2000, Netflix offered itself for sale.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "prop": {
+       "emoji": "envelope",
+       "size": 150
+      }
+     },
+     {
+      "pose": "think",
+      "x": 760,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Blockbuster said no. They laughed.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "face-with-tears-of-joy",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They had thousands of stores.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "department-store",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then streaming happened.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 400
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "television",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Blockbuster went bankrupt in 2010.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 420,
+      "mood": "sad"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-decreasing",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "drop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Netflix is now worth hundreds of billions.",
+   "visual": {
+    "type": "compare",
+    "background": "office",
+    "left": {
+     "emoji": "money-with-wings",
+     "label": "Blockbuster"
+    },
+    "right": {
+     "emoji": "money-bag",
+     "label": "Netflix"
+    }
+   }
+  },
+  {
+   "say": "My take? Never laugh at the small guy.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 380,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "television",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "AI videos like this: link on my channel.",
+   "visual": {
+    "type": "cta",
+    "background": "office"
+   }
+  },
+  {
+   "say": "Would you have bought it?",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "movie-camera"
+      }
+     },
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "Blockbuster could have bought Netflix for $50 million 🎬\n\nIn 2000 Netflix's founders offered the company to Blockbuster for about $50 million and were turned down. Blockbuster filed for bankruptcy in 2010, while Netflix grew into a streaming giant.\n\nWould you have bought it? 👇\n\n💬 Check the link on my channel to learn to make videos like this with AI.",
+ "hashtags": [
+  "#business",
+  "#marketing",
+  "#entrepreneur"
+ ]
+}

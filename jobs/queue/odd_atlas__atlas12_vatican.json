@@ -1,0 +1,246 @@
+{
+ "pillar": "tiny",
+ "topic": "Vatican City: smallest country, about 0.44 km2, inside Rome",
+ "hook_type": "dato chocante",
+ "hook_text": "You can *walk across this country*",
+ "scenes": [
+  {
+   "say": "You can walk across this country in 20 minutes.",
+   "visual": {
+    "center": [
+     12.453,
+     41.903
+    ],
+    "zoom": 2500,
+    "from": {
+     "center": [
+      12.5,
+      42
+     ],
+     "zoom": 30
+    },
+    "instant": true,
+    "countries": [
+     {
+      "name": "Italy",
+      "color": "#3ecf8e"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       12.453,
+       41.903
+      ],
+      "emoji": "church",
+      "label": "Vatican City",
+      "size": 180
+     }
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "It's the Vatican.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "point",
+      "x": 380,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "church",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "drop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The smallest country on Earth.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "shock",
+      "x": 420,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "magnifying-glass-tilted-left",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "About 0.44 square kilometers.",
+   "visual": {
+    "type": "counter",
+    "background": "classroom",
+    "from": 0,
+    "to": 0.44,
+    "prefix": "",
+    "suffix": " km²",
+    "label": "Vatican City",
+    "emoji": "straight-ruler"
+   }
+  },
+  {
+   "say": "Smaller than many city parks.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 120,
+      "walk_to": 460
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "deciduous-tree",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And it sits entirely inside Rome.",
+   "visual": {
+    "center": [
+     12.48,
+     41.9
+    ],
+    "zoom": 600,
+    "countries": [
+     {
+      "name": "Italy",
+      "color": "#3ecf8e",
+      "label": "ROME, ITALY"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       12.453,
+       41.903
+      ],
+      "emoji": "round-pushpin"
+     }
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "It has its own post office and stamps.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "mood": "happy",
+      "prop": {
+       "emoji": "envelope",
+       "size": 160
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "And its own army: the Swiss Guard.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "shield",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Big power, tiny map.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "celebrate",
+      "x": 540,
+      "mood": "happy"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Would you visit the smallest country?",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "church"
+      }
+     },
+     {
+      "char": "atlas",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "You can walk across this country in about 20 minutes ⛪\n\nVatican City covers roughly 0.44 km², making it the smallest country in the world. It lies entirely inside Rome, with its own post office and the Swiss Guard. Source: Wikipedia, Vatican City.\n\nWould you visit? 👇",
+ "hashtags": [
+  "#geography",
+  "#maps",
+  "#history"
+ ]
+}

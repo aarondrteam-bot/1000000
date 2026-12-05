@@ -1,0 +1,276 @@
+{
+ "pillar": "weird",
+ "topic": "Bolivia has no coast but has a navy, on Lake Titicaca, after losing its coast to Chile",
+ "hook_type": "dato chocante",
+ "hook_text": "No sea. *Still has a navy.*",
+ "scenes": [
+  {
+   "say": "This country has no sea, but it has a navy.",
+   "visual": {
+    "center": [
+     -65,
+     -17
+    ],
+    "zoom": 6,
+    "from": {
+     "center": [
+      -60,
+      -15
+     ],
+     "zoom": 2
+    },
+    "instant": true,
+    "countries": [
+     {
+      "name": "Bolivia",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Chile",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -65,
+       -17
+      ],
+      "emoji": "anchor",
+      "label": "Bolivia",
+      "size": 170
+     }
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "Bolivia once had a coast.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "water-wave",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then came a war with Chile.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 330,
+      "mood": "angry"
+     },
+     {
+      "pose": "angry",
+      "x": 760,
+      "face": "left",
+      "mood": "angry"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "crossed-swords",
+      "x": 545,
+      "y": 850,
+      "size": 180,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Bolivia lost its whole coast.",
+   "visual": {
+    "center": [
+     -69.5,
+     -22
+    ],
+    "zoom": 12,
+    "countries": [
+     {
+      "name": "Chile",
+      "color": "#ff6b4a",
+      "label": "CHILE"
+     },
+     {
+      "name": "Bolivia",
+      "color": "#ffd23f"
+     }
+    ],
+    "border": [
+     "Bolivia",
+     "Chile"
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "But it kept its navy.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "shock",
+      "x": 420,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "ship",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Today it sails on Lake Titicaca.",
+   "visual": {
+    "center": [
+     -69.3,
+     -15.9
+    ],
+    "zoom": 60,
+    "countries": [
+     {
+      "name": "Bolivia",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Peru",
+      "color": "#3ecf8e"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -69.3,
+       -15.9
+      ],
+      "emoji": "sailboat",
+      "label": "Lake Titicaca"
+     }
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "And on its rivers.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 120,
+      "walk_to": 460
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "canoe",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Every year, Bolivia celebrates a Day of the Sea.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "water-wave",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Never give up on the beach.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "celebrate",
+      "x": 540,
+      "mood": "happy"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Should Bolivia get its coast back?",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "anchor"
+      }
+     },
+     {
+      "char": "atlas",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "This country has no sea, but it has a navy ⚓\n\nBolivia lost its coastline to Chile in the War of the Pacific (1879-1884). It still keeps a navy that patrols Lake Titicaca and its rivers, and marks a Day of the Sea every year. Source: Wikipedia, Bolivian Navy.\n\nWhat do you think? 👇",
+ "hashtags": [
+  "#geography",
+  "#maps",
+  "#history"
+ ]
+}

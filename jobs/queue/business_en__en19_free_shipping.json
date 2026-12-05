@@ -1,0 +1,224 @@
+{
+ "pillar": "pricing",
+ "topic": "Free shipping thresholds make people add items to the cart",
+ "hook_type": "curiosity",
+ "hook_text": "'Free shipping over $35' is *a trap*",
+ "scenes": [
+  {
+   "say": "Free shipping over 35 dollars is a trap.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 420,
+      "prop": {
+       "emoji": "shopping-cart",
+       "size": 160
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "package",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Your cart is at 29 dollars.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "label",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Shipping costs 6.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 420,
+      "mood": "angry"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "delivery-truck",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So you add something you didn't need.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "prop": {
+       "emoji": "socks",
+       "size": 150
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Now you spend more, to save less.",
+   "visual": {
+    "type": "compare",
+    "background": "shop",
+    "left": {
+     "emoji": "delivery-truck",
+     "label": "Pay $6"
+    },
+    "right": {
+     "emoji": "socks",
+     "label": "Buy $10 more"
+    }
+   }
+  },
+  {
+   "say": "Stores set the line just above the average order.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-increasing",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "drop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "That raises the average order value.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-bag",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Set your free shipping just above your average order.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 380,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "package",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "AI videos like this: link on my channel.",
+   "visual": {
+    "type": "cta",
+    "background": "office"
+   }
+  },
+  {
+   "say": "Do you add items for free shipping?",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "package"
+      }
+     },
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "'Free shipping over $35' is a trap 📦\n\nShoppers often add items they didn't plan to buy just to reach a free shipping threshold. Stores usually set it a bit above their average order, so the average basket grows.\n\nDo you add items for free shipping? 👇\n\n💬 Check the link on my channel to learn to make videos like this with AI.",
+ "hashtags": [
+  "#business",
+  "#marketing",
+  "#entrepreneur"
+ ]
+}

@@ -1,0 +1,225 @@
+{
+ "pillar": "story",
+ "topic": "James Dyson made 5,127 prototypes of his bagless vacuum",
+ "hook_type": "story",
+ "hook_text": "He failed *5,126 times*",
+ "scenes": [
+  {
+   "say": "He failed 5,126 times.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 420,
+      "mood": "sad"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "wastebasket",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "James Dyson hated his vacuum cleaner.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 420,
+      "mood": "angry"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "broom",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It lost suction as the bag filled.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-decreasing",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So he built prototype after prototype.",
+   "visual": {
+    "type": "counter",
+    "background": "office",
+    "from": 0,
+    "to": 5127,
+    "prefix": "",
+    "suffix": "",
+    "label": "Prototypes",
+    "emoji": "hammer-and-wrench"
+   }
+  },
+  {
+   "say": "It took him about five years.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Number 5,127 finally worked.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 420,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "trophy",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Today Dyson is a global brand.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 400
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "globe-showing-europe-africa",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Your first version won't be the one.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 380,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hammer-and-wrench",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "AI videos like this: link on my channel.",
+   "visual": {
+    "type": "cta",
+    "background": "office"
+   }
+  },
+  {
+   "say": "How many tries would you give it?",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "hammer-and-wrench"
+      }
+     },
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "He failed 5,126 times 🛠️\n\nJames Dyson built 5,127 prototypes over about five years before his bagless cyclone vacuum worked. It became the start of a global brand.\n\nHow many tries would you give it? 👇\n\n💬 Check the link on my channel to learn to make videos like this with AI.",
+ "hashtags": [
+  "#business",
+  "#marketing",
+  "#entrepreneur"
+ ]
+}

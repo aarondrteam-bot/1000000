@@ -1,0 +1,232 @@
+{
+ "pillar": "size",
+ "topic": "Russia spans 11 time zones",
+ "hook_type": "dato chocante",
+ "hook_text": "Breakfast here, *dinner there*",
+ "scenes": [
+  {
+   "say": "When it's breakfast here, it's dinner there.",
+   "visual": {
+    "center": [
+     95,
+     62
+    ],
+    "zoom": 1.6,
+    "from": {
+     "center": [
+      40,
+      55
+     ],
+     "zoom": 3
+    },
+    "instant": true,
+    "countries": [
+     {
+      "name": "Russia",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       37.6,
+       55.75
+      ],
+      "emoji": "sunrise",
+      "label": "Moscow"
+     },
+     {
+      "at": [
+       158.6,
+       53.0
+      ],
+      "emoji": "crescent-moon",
+      "label": "Kamchatka"
+     }
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "And it's the same country.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "shock",
+      "x": 420,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "world-map",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Russia covers 11 time zones.",
+   "visual": {
+    "type": "counter",
+    "background": "classroom",
+    "from": 0,
+    "to": 11,
+    "prefix": "",
+    "suffix": "",
+    "label": "Time zones in Russia",
+    "emoji": "alarm-clock"
+   }
+  },
+  {
+   "say": "Moscow is waking up.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 420,
+      "prop": {
+       "emoji": "hot-beverage",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "sunrise",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Kamchatka is going to bed.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bed",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A train across it takes about a week.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 120,
+      "walk_to": 480
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "train",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's bigger than Pluto's surface.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "ringed-planet",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Happy New Year, eleven times.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "celebrate",
+      "x": 540,
+      "mood": "happy"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "How many time zones does your country have?",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "alarm-clock"
+      }
+     },
+     {
+      "char": "atlas",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "Breakfast in Moscow, dinner in Kamchatka 🕰️\n\nRussia spans 11 time zones, more than any other country's mainland. The Trans-Siberian train from Moscow to Vladivostok takes about a week. Its area is even larger than the surface of Pluto. Source: Wikipedia, Time in Russia.\n\nHow many does your country have? 👇",
+ "hashtags": [
+  "#geography",
+  "#maps",
+  "#history"
+ ]
+}

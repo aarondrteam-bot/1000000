@@ -1,0 +1,281 @@
+{
+ "pillar": "must_know",
+ "topic": "Share a Coke: names on bottles",
+ "hook_type": "curiosity",
+ "hook_text": "Coca-Cola put *your name* on it",
+ "scenes": [
+  {
+   "say": "Coca-Cola sold more by printing your name.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "mood": "happy",
+      "prop": {
+       "emoji": "cup-with-straw",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "label",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "drop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Young people were drinking less Coke.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-decreasing",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "So in 2011, in Australia, they tried something.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "kangaroo",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They swapped the logo for 150 popular names.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "mood": "happy",
+      "prop": {
+       "emoji": "cup-with-straw",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "name-badge",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "People hunted for their own name.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 120,
+      "walk_to": 480,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "magnifying-glass-tilted-left",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And for their friends' names.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "mood": "happy",
+      "prop": {
+       "emoji": "wrapped-gift",
+       "size": 150
+      }
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "face": "left",
+      "mood": "happy"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Then they posted photos online.",
+   "visual": {
+    "type": "phone",
+    "background": "cafe",
+    "mode": "notifications",
+    "notifications": [
+     {
+      "emoji": "camera",
+      "title": "New post",
+      "text": "Found my name on a Coke!"
+     },
+     {
+      "emoji": "red-heart",
+      "title": "128 likes",
+      "text": "Look what I got you"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It spread to more than 80 countries.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 380,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "globe-showing-europe-africa",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Why does it work?",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "char": "nova",
+      "pose": "think",
+      "x": 460,
+      "thought": {
+       "emoji": "name-badge"
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "People buy what feels made for them.",
+   "visual": {
+    "type": "steps",
+    "background": "shop",
+    "steps": [
+     {
+      "emoji": "name-badge",
+      "text": "Personal"
+     },
+     {
+      "emoji": "camera",
+      "text": "Shareable"
+     },
+     {
+      "emoji": "money-bag",
+      "text": "Sells"
+     }
+    ]
+   }
+  },
+  {
+   "say": "AI videos like this: link on my channel.",
+   "visual": {
+    "type": "cta",
+    "background": "shop"
+   }
+  },
+  {
+   "say": "Did you ever find your name?",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "cup-with-straw"
+      }
+     },
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "Coca-Cola sold more by printing your name 🥤\n\nShare a Coke started in Australia in 2011, replacing the logo with 150 popular first names. People hunted for their name, bought bottles for friends and posted photos. The campaign rolled out to more than 80 countries.\n\nDid you ever find your name? 👇\n\n💬 Check the link on my channel to learn to make videos like this with AI.",
+ "hashtags": [
+  "#marketing",
+  "#cocacola",
+  "#business"
+ ]
+}

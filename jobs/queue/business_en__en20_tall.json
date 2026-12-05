@@ -1,0 +1,197 @@
+{
+ "pillar": "pricing",
+ "topic": "Starbucks Tall is the smallest size on the menu; the Short exists but is not listed",
+ "hook_type": "curiosity",
+ "hook_text": "'Tall' is the *small* coffee",
+ "scenes": [
+  {
+   "say": "At Starbucks, tall means small.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 420,
+      "prop": {
+       "emoji": "hot-beverage",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Tall, Grande, Venti.",
+   "visual": {
+    "type": "steps",
+    "background": "shop",
+    "steps": [
+     {
+      "emoji": "hot-beverage",
+      "text": "Tall"
+     },
+     {
+      "emoji": "hot-beverage",
+      "text": "Grande"
+     },
+     {
+      "emoji": "hot-beverage",
+      "text": "Venti"
+     }
+    ]
+   }
+  },
+  {
+   "say": "There's an even smaller size: Short.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "magnifying-glass-tilted-left",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But it's usually not on the menu board.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "eyes",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Words like tall make small feel bigger.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "brain",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And most people pick the middle.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "prop": {
+       "emoji": "hot-beverage",
+       "size": 170
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "My take? Name your sizes. Make the middle the star.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 380,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "star",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "AI videos like this: link on my channel.",
+   "visual": {
+    "type": "cta",
+    "background": "office"
+   }
+  },
+  {
+   "say": "What size do you order?",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "hot-beverage"
+      }
+     },
+     {
+      "char": "nova",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "At Starbucks, 'Tall' is the small coffee ☕\n\nThe menu board usually shows Tall, Grande and Venti, while the even smaller Short size is often left off. Size names make options feel bigger, and many shoppers default to the middle choice.\n\nWhat size do you order? 👇\n\n💬 Check the link on my channel to learn to make videos like this with AI.",
+ "hashtags": [
+  "#business",
+  "#marketing",
+  "#entrepreneur"
+ ]
+}

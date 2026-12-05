@@ -1,0 +1,258 @@
+{
+ "pillar": "borders",
+ "topic": "Lesotho: completely surrounded by South Africa; highest lowest point of any country",
+ "hook_type": "dato chocante",
+ "hook_text": "This country is *inside another country*",
+ "scenes": [
+  {
+   "say": "This country is completely inside another country.",
+   "visual": {
+    "center": [
+     28.2,
+     -29.6
+    ],
+    "zoom": 25,
+    "from": {
+     "center": [
+      25,
+      -28
+     ],
+     "zoom": 5
+    },
+    "instant": true,
+    "countries": [
+     {
+      "name": "Lesotho",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "South Africa",
+      "color": "#3ecf8e"
+     }
+    ],
+    "border": [
+     "Lesotho",
+     "South Africa"
+    ],
+    "markers": [
+     {
+      "at": [
+       28.2,
+       -29.6
+      ],
+      "emoji": "mountain",
+      "label": "Lesotho",
+      "size": 170
+     }
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "It's called Lesotho.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "point",
+      "x": 380,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "mountain",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "drop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Surrounded on every side by South Africa.",
+   "visual": {
+    "center": [
+     25,
+     -29
+    ],
+    "zoom": 8,
+    "countries": [
+     {
+      "name": "South Africa",
+      "color": "#3ecf8e",
+      "label": "SOUTH AFRICA"
+     },
+     {
+      "name": "Lesotho",
+      "color": "#ffd23f"
+     }
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "And it's high. Really high.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "shock",
+      "x": 420,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "mountain-snow",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Its lowest point is about 1,400 meters up.",
+   "visual": {
+    "type": "counter",
+    "background": "classroom",
+    "from": 0,
+    "to": 1400,
+    "prefix": "",
+    "suffix": " m",
+    "label": "Lowest point of Lesotho",
+    "emoji": "mountain"
+   }
+  },
+  {
+   "say": "No other country has a higher lowest point.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "trophy",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They call it the Kingdom in the Sky.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cloud",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It even has ski slopes in Africa.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "mood": "happy",
+      "prop": {
+       "emoji": "skis",
+       "size": 160
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "snowflake",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? The world's most surrounded country.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "celebrate",
+      "x": 540,
+      "mood": "happy"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Did you know Lesotho existed?",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "mountain"
+      }
+     },
+     {
+      "char": "atlas",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "This country is completely inside another country 🏔️\n\nLesotho is entirely surrounded by South Africa. Its lowest point is about 1,400 m above sea level, the highest lowest point of any country, which is why it's called the Kingdom in the Sky. Source: Wikipedia, Lesotho.\n\nDid you know it existed? 👇",
+ "hashtags": [
+  "#geography",
+  "#maps",
+  "#history"
+ ]
+}

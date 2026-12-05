@@ -1,0 +1,228 @@
+{
+ "pillar": "weird",
+ "topic": "Baikonur: Russian-rented city and spaceport inside Kazakhstan",
+ "hook_type": "dato chocante",
+ "hook_text": "Russia *rents* this city",
+ "scenes": [
+  {
+   "say": "Russia rents this city from another country.",
+   "visual": {
+    "center": [
+     63.3,
+     45.9
+    ],
+    "zoom": 20,
+    "from": {
+     "center": [
+      67,
+      48
+     ],
+     "zoom": 4
+    },
+    "instant": true,
+    "countries": [
+     {
+      "name": "Kazakhstan",
+      "color": "#3ecf8e"
+     },
+     {
+      "name": "Russia",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       63.3,
+       45.9
+      ],
+      "emoji": "rocket",
+      "label": "Baikonur",
+      "size": 180
+     }
+    ],
+    "type": "geomap"
+   }
+  },
+  {
+   "say": "It's Baikonur, in Kazakhstan.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "point",
+      "x": 380,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "rocket",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "drop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's the world's first spaceport.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "satellite",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Gagarin flew to space from here in 1961.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "astronaut",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "When the USSR fell, it ended up in Kazakhstan.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "collision",
+      "x": 820,
+      "y": 1000,
+      "size": 250,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So Russia pays rent. Until 2050.",
+   "visual": {
+    "type": "steps",
+    "background": "classroom",
+    "steps": [
+     {
+      "emoji": "rocket",
+      "text": "Spaceport"
+     },
+     {
+      "emoji": "money-bag",
+      "text": "Yearly rent"
+     },
+     {
+      "emoji": "calendar",
+      "text": "Lease to 2050"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Russian rules apply inside the city.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "prop": {
+       "emoji": "scroll",
+       "size": 160
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "My take? The galaxy's weirdest rental.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "char": "atlas",
+      "pose": "celebrate",
+      "x": 540,
+      "mood": "happy"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Would you rent a city?",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "rocket"
+      }
+     },
+     {
+      "char": "atlas",
+      "pose": "point",
+      "x": 790,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "caption": "Russia rents this city from another country 🚀\n\nBaikonur, the spaceport Yuri Gagarin launched from in 1961, ended up in Kazakhstan after the USSR broke up. Russia leases the cosmodrome and the city, with the lease running to 2050. Source: Wikipedia, Baikonur Cosmodrome.\n\nWould you rent a city? 👇",
+ "hashtags": [
+  "#geography",
+  "#maps",
+  "#history"
+ ]
+}
