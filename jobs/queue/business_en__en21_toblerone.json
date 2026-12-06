@@ -1,0 +1,477 @@
+{
+ "pillar": "must_know",
+ "topic": "Toblerone 2016 UK shrinkflation: wider gaps, 400g to 360g, reverted 2018",
+ "template": "T3",
+ "hook_type": "acusación",
+ "hook_text": "This bar is *missing chocolate*",
+ "scenes": [
+  {
+   "say": "This chocolate bar is missing chocolate.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "prop": {
+       "emoji": "chocolate-bar",
+       "size": 230
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "magnifying-glass-tilted-left",
+      "x": 800,
+      "y": 1000,
+      "size": 300,
+      "enter": "pop",
+      "motion": "swing",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "And you paid for the gaps.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 360,
+      "prop": {
+       "emoji": "chocolate-bar",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-with-wings",
+      "x": 820,
+      "y": 1000,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "In 2016, Toblerone had a problem in the UK.",
+   "visual": {
+    "type": "map",
+    "country": "United Kingdom",
+    "label": "UK, 2016"
+   }
+  },
+  {
+   "say": "Ingredients were getting expensive.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "receipt",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-increasing",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "COSTS UP"
+   }
+  },
+  {
+   "say": "They had two choices.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 540,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "balance-scale"
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Raise the price, and you'd notice.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 360
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-increasing",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "PRICE UP?"
+   }
+  },
+  {
+   "say": "Or do something sneakier.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 420,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "smiling-face-with-horns",
+      "x": 820,
+      "y": 1000,
+      "size": 260,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "They kept the box the same size.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "package",
+       "size": 220
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "check-mark-button",
+      "x": 820,
+      "y": 1000,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They kept the price the same.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "prop": {
+       "emoji": "label",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "check-mark-button",
+      "x": 820,
+      "y": 1000,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And they stretched the gaps between the triangles.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "chocolate-bar",
+     "label": "Before"
+    },
+    "right": {
+     "emoji": "left-right-arrow",
+     "label": "Wider gaps"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "The bar went from 400 grams to 360.",
+   "visual": {
+    "type": "chart",
+    "title": "Same box, less chocolate",
+    "unit": "g",
+    "bars": [
+     {
+      "label": "Before",
+      "value": 400
+     },
+     {
+      "label": "After",
+      "value": 360
+     }
+    ],
+    "background": "meeting"
+   }
+  },
+  {
+   "say": "Ten percent gone. Same price.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chocolate-bar",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "-10%",
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "It's called shrinkflation. And it usually works.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 200,
+      "walk_to": 700,
+      "prop": {
+       "emoji": "shopping-cart",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "SHRINKFLATION"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": true
+   }
+  },
+  {
+   "say": "This time, people noticed.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 400,
+      "prop": {
+       "emoji": "mobile-phone",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "camera-with-flash",
+      "x": 820,
+      "y": 1000,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The photos went everywhere. Fans were furious.",
+   "visual": {
+    "type": "phone",
+    "mode": "notifications", "title": "Notifications",
+    "notifications": [
+     {
+      "emoji": "pouting-face",
+      "text": "Where is my chocolate?!"
+     },
+     {
+      "emoji": "camera",
+      "text": "Look at these gaps"
+     },
+     {
+      "emoji": "broken-heart",
+      "text": "Never buying it again"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Two years later, the old shape came back.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 360,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chocolate-bar",
+      "x": 800,
+      "y": 1050,
+      "size": 320,
+      "enter": "drop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "2018"
+   }
+  },
+  {
+   "say": "My take? People forgive a higher price.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 420,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They don't forgive a trick.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 360
+     },
+     {
+      "pose": "sad",
+      "x": 760,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "So check the grams, not the box, or",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "prop": {
+       "emoji": "magnifying-glass-tilted-left",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chocolate-bar",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Toblerone's gaps were a trap 🍫",
+ "caption": "Toblerone's gaps were a trap 🍫\n\nIn 2016 Toblerone widened the gaps in its UK bars: 400 g became 360 g in the same size box at the same price. After the backlash, the original shape returned in 2018. Source: BBC News (2016, 2018).\n\nWould you have noticed? 👇",
+ "hashtags": [
+  "#marketing",
+  "#shrinkflation",
+  "#psychology"
+ ]
+}

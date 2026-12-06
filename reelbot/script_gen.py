@@ -73,7 +73,8 @@ euro-banknote, coin, rocket, light-bulb, brain, laptop, mobile-phone, chart-incr
 shopping-cart, package, handshake, megaphone, clapper-board, movie-camera, film-frames, camera, speech-balloon, e-mail, magnifying-glass-tilted-left,
 gear, hammer-and-wrench, books, graduation-cap, hourglass-done, alarm-clock, stopwatch, calendar, fire, gem-stone, crown, trophy, warning,
 locked, key, eyes, thinking-face, exploding-head, face-screaming-in-fear, snail, turtle, wolf, dog, globe-showing-europe-africa, pizza, hamburger.
-Varía los tipos: no repitas el mismo tipo dos escenas seguidas."""
+Varía los tipos: no repitas el mismo tipo dos escenas seguidas.
+Extras en cualquier visual: "burst": true (rayos giratorios detrás: solo en el giro o el dato clave), "sfx": "hit|whoosh|riser" (riser = justo antes del giro; máx. 4 por vídeo), "impact": true (sacudida + destello)."""
 
 SYSTEM = (
     "Eres guionista experto en Reels/Shorts virales para cuentas faceless. "

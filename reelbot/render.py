@@ -139,7 +139,7 @@ def render_animated(acc: Account, script: dict, name: str) -> Path:
     if music:
         shutil.copy(music, work / "music.mp3")
     sfx = {}
-    for k in ("hit", "whoosh"):
+    for k in ("hit", "whoosh", "riser"):
         src = ROOT / "assets" / "sfx" / f"{k}.wav"
         if src.exists() and style.get("sfx", True):
             shutil.copy(src, work / f"{k}.wav")

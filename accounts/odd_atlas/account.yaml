@@ -37,7 +37,7 @@ content_pillars:
 reference_account: globally46
 format:
   renderer: remotion
-  duration_seconds: [20, 35]
+  duration_seconds: [38, 55]
   content_style: >
     Like @globally46, @DrowsyAtlasMaps and Zack D. Films: one weird place or fact, shown on an animated map from
     the first frame, with a question that is only answered at the end and a twist. Every video cites a verifiable source.
@@ -45,18 +45,18 @@ format:
   hook_seconds: 2
   hook_style: "A weird claim about a real place, said and shown on the map from the first frame. No greetings."
   caption_structure: "1) hook line with emoji; 2) short explanation with the source; 3) question to comment."
-  words_per_caption: 6
+  words_per_caption: 3
   scene_seconds: [1.2, 2.0]
   caption_hashtags: 3
 
 style:
   voice: en-US-BrianNeural             # voz distinta a la de NovaPrompt
-  voice_rate: "+12%"
+  voice_rate: "+15%"
   font: "Poppins SemiBold"
   highlight_font: "Poppins ExtraBold"
   hook_font: "Anton"
-  caption_size: 64
-  caption_y: 330
+  caption_size: 96
+  caption_y: 400
   caption_uppercase: false
   cta_button: "FOLLOW FOR MORE"
   cta_text: "One weird place every day"

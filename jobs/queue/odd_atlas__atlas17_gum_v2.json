@@ -1,0 +1,518 @@
+{
+ "pillar": "laws",
+ "topic": "Singapore chewing gum ban: metro doors 1987-1992, banana quote, 2004 pharmacy exception",
+ "template": "T1",
+ "hook_type": "prohibición/ley",
+ "hook_text": "Selling *gum* is a crime here",
+ "scenes": [
+  {
+   "say": "Selling chewing gum here is a crime.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     103.82,
+     1.35
+    ],
+    "zoom": 230,
+    "from": {
+     "center": [
+      104.5,
+      3
+     ],
+     "zoom": 40
+    },
+    "countries": [
+     {
+      "name": "Malaysia",
+      "color": "#9fb0a8"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       103.82,
+       1.35
+      ],
+      "emoji": "prohibited",
+      "label": "Singapore",
+      "size": 260,
+      "delay": 0
+     }
+    ],
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25,
+      "prop": {
+       "emoji": "candy",
+       "size": 120
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "Not chewing it. Selling it.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "mood": "sad",
+      "prop": {
+       "emoji": "candy"
+      }
+     },
+     {
+      "pose": "angry",
+      "x": 760,
+      "face": "left",
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "And it all started with a train.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 360,
+      "thought": {
+       "emoji": "metro"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "metro",
+      "x": 760,
+      "y": 1250,
+      "size": 340,
+      "enter": "right",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 1987, Singapore opened a brand new metro.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 300
+     },
+     {
+      "pose": "celebrate",
+      "x": 560,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "metro",
+      "x": 850,
+      "y": 1150,
+      "size": 300,
+      "enter": "right",
+      "motion": "float"
+     }
+    ],
+    "callout": "1987"
+   }
+  },
+  {
+   "say": "It cost five billion dollars.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 5,
+    "prefix": "$",
+    "suffix": " billion",
+    "label": "new metro",
+    "emoji": "money-bag",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "Then people started sticking gum on the door sensors.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "mood": "happy",
+      "prop": {
+       "emoji": "candy",
+       "size": 130
+      },
+      "walk_to": 620
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "door",
+      "x": 850,
+      "y": 1150,
+      "size": 330,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Doors jammed. Trains stopped.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 300
+     },
+     {
+      "pose": "shock",
+      "x": 560,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "stop-sign",
+      "x": 850,
+      "y": 1050,
+      "size": 300,
+      "enter": "drop",
+      "motion": "shake"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Thousands of people just waited.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 240
+     },
+     {
+      "pose": "angry",
+      "x": 500,
+      "color": "#9ad0ff"
+     },
+     {
+      "pose": "shrug",
+      "x": 760,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "alarm-clock",
+      "x": 540,
+      "y": 820,
+      "size": 200,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So in 1992, the government banned it.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "1992",
+    "sign": "Chewing gum for sale",
+    "stamp": "BANNED",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "No imports. No sales. Not one pack.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     103.82,
+     1.35
+    ],
+    "zoom": 200,
+    "countries": [],
+    "markers": [
+     {
+      "at": [
+       103.6,
+       1.6
+      ],
+      "emoji": "package",
+      "size": 170
+     },
+     {
+      "at": [
+       103.82,
+       1.35
+      ],
+      "emoji": "prohibited",
+      "size": 230,
+      "delay": 8
+     }
+    ]
+   }
+  },
+  {
+   "say": "A reporter said people can't think without gum.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 330,
+      "prop": {
+       "emoji": "microphone",
+       "size": 130
+      }
+     },
+     {
+      "pose": "stand",
+      "x": 760,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "The leader's answer? Try a banana.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 540,
+      "mood": "happy",
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "banana",
+       "size": 220
+      }
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "whoosh",
+    "callout": "TRY A BANANA"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "atlas",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "An American gum giant fought the ban for years.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 380,
+      "prop": {
+       "emoji": "briefcase",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "statue-of-liberty",
+      "x": 820,
+      "y": 1000,
+      "size": 260,
+      "enter": "right",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 2004, it won. Sort of.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 400
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "trophy",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "drop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "2004"
+   }
+  },
+  {
+   "say": "Gum came back, but only as medicine.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 420,
+      "prop": {
+       "emoji": "pill",
+       "size": 160
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hospital",
+      "x": 830,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "You buy it from a pharmacist, who writes down your name.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 300
+     },
+     {
+      "pose": "hold",
+      "x": 740,
+      "face": "left",
+      "color": "#9ad0ff",
+      "prop": {
+       "emoji": "memo",
+       "size": 150
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "My take? It worked. The trains run on time.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "metro",
+      "x": 850,
+      "y": 1150,
+      "size": 300,
+      "enter": "left",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And that's why,",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     103.82,
+     1.35
+    ],
+    "zoom": 120,
+    "from": {
+     "center": [
+      103.82,
+      1.35
+     ],
+     "zoom": 230
+    },
+    "countries": [
+     {
+      "name": "Malaysia",
+      "color": "#9fb0a8"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       103.82,
+       1.35
+      ],
+      "emoji": "prohibited",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  }
+ ],
+ "title": "Why selling gum is a crime in Singapore 🚫",
+ "caption": "Why selling gum is a crime in Singapore 🚫\n\nIn 1992 Singapore banned the import and sale of chewing gum after gum stuck on door sensors disrupted its new metro. Since 2004, after a trade deal with the US, only therapeutic gum is allowed, sold by pharmacists who record the buyer's name. Source: Wikipedia, \"Chewing gum sales ban in Singapore\"; BBC.\n\nFair rule or too much? 👇",
+ "hashtags": [
+  "#geography",
+  "#singapore",
+  "#weirdlaws"
+ ]
+}

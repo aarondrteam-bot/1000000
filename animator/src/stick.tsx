@@ -1,6 +1,6 @@
 import React from "react";
 import { Img, interpolate, staticFile, useCurrentFrame } from "remotion";
-import { Background, Emoji, Label, clamp, ease, useActorTransform, useSpring } from "./lib";
+import { Background, Burst, Emoji, Label, clamp, ease, useActorTransform, useSpring } from "./lib";
 
 // Personaje "stickman" 2D (el estilo que más rinde en los tutoriales analizados: personaje simple
 // sobre escenario, haciendo literalmente lo que dice la voz). Todo en SVG, sin IA ni cuentas.
@@ -31,9 +31,10 @@ function limb(x: number, y: number, a1: number, a2: number, l1: number, l2: numb
   return { ex, ey, hx, hy, d: `M${x},${y} L${ex},${ey} L${hx},${hy}` };
 }
 
-const Face: React.FC<{ mood: string; blink: boolean }> = ({ mood, blink }) => {
+const Face: React.FC<{ mood: string; blink: boolean; talk?: number }> = ({ mood, blink, talk }) => {
   const eyeH = blink ? 2 : mood === "shock" ? 15 : 10;
   const mouth =
+    talk != null && (mood === "happy" || mood === "neutral") ? <ellipse cx={0} cy={22} rx={mood === "happy" ? 20 : 15} ry={3 + talk * 15} fill="#111" /> :
     mood === "happy" ? <path d="M-22,14 Q0,36 22,14" fill="none" stroke="#111" strokeWidth={7} strokeLinecap="round" /> :
     mood === "sad" ? <path d="M-20,28 Q0,10 20,28" fill="none" stroke="#111" strokeWidth={7} strokeLinecap="round" /> :
     mood === "shock" ? <ellipse cx={0} cy={22} rx={13} ry={17} fill="#111" /> :
@@ -152,7 +153,7 @@ export const Stickman: React.FC<{ s: V; i: number; d: number }> = ({ s, i, d }) 
               <path d={`M${headX - L.head + 6},${headY - 30} L${headX + L.head - 6},${headY - 30}`} stroke="#8a5a2b" strokeWidth={10} />
               <ellipse cx={headX} cy={headY - 22} rx={L.head + 30} ry={13} fill="#d9b779" stroke="#111" strokeWidth={7} />
             </g>}
-            <g transform={`translate(${headX + 6},${headY}) scale(${face},1)`}><Face mood={mood} blink={blink} /></g>
+            <g transform={`translate(${headX + 6},${headY}) scale(${face},1)`}><Face mood={mood} blink={blink} talk={(s.talk ?? (nova || atlas)) ? Math.abs(Math.sin(f / 2.3 + i)) * (0.55 + 0.45 * Math.sin(f / 7)) : undefined} /></g>
           </g>
           {stroke(fa.d, "fa")}
         </g>
@@ -190,6 +191,7 @@ export const StickScene: React.FC<{ v: V }> = ({ v }) => {
   return (
     <>
       <Background kind={v.background} seed={v.__i} />
+      {v.burst && <Burst color={v.burst === true ? undefined : v.burst} />}
       {actors.map((a, i) => <Prop key={"a" + i} a={a} i={i} />)}
       {figs.map((s, i) => <Stickman key={i} s={s} i={i} d={d} />)}
       <Label text={v.label} />

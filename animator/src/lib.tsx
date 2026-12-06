@@ -193,4 +193,19 @@ const Water: React.FC = () => {
   );
 };
 
+
+// Rayos giratorios detrás del objeto clave (visual.burst): énfasis en el momento del giro o del dato.
+export const Burst: React.FC<{ color?: string }> = ({ color }) => {
+  const f = useCurrentFrame();
+  const th = useTheme();
+  const s = interpolate(f, [0, 8], [0.3, 1], clamp);
+  return (
+    <div style={{ position: "absolute", left: 540 - 1500, top: 1150 - 1500, width: 3000, height: 3000, zIndex: 0, opacity: 0.5,
+      transform: `scale(${s}) rotate(${f * 0.7}deg)`, borderRadius: "50%",
+      background: `repeating-conic-gradient(${color || th.warm} 0deg 9deg, transparent 9deg 18deg)`,
+      WebkitMaskImage: "radial-gradient(circle, #000 0%, #000 30%, transparent 62%)" }} />
+  );
+};
+
+
 export const ease = Easing.bezier(0.22, 1, 0.36, 1);

@@ -38,3 +38,11 @@ Hipótesis 0 vistas: tanda de uploads seguidos + límite diario alcanzado → la
 - Studio: "Regiones geográficas" sin datos suficientes en ambos (umbral + retraso 48 h). Subtítulos: 98% sin subtítulos. País de residencia del canal NovaPrompt sin configurar.
 - Programados NovaPrompt: Amazon 6-dic 0:00 (18:00 ET), Casino 6-dic 20:00 (14:00 ET).
 - 5-dic 22:18: Odd Atlas publica Point Roberts (atlas6). Renders a ~50-60 min/vídeo (CPU 100%); resto se programa cada hora según salen. Añadido REELBOT_CONCURRENCY en render.py.
+
+## 6-dic ~04:00 — render en la nube + programación nocturna
+- Render en GitHub Actions (repo público aarondrteam-bot/1000000, minutos ilimitados): 19 vídeos en ~10 min (antes ~60 min/vídeo en local). Cada uno en rama render/<nombre>.
+- Odd Atlas programados 6-dic: Llívia 0:00, Diomede 1:00, Kaliningrad 2:00, Alaska 3:00. Luego «Límite diario de subida alcanzado» (Lesotho queda en borrador privado).
+- NovaPrompt programados 6-dic: Amazon 0:00, Coke 1:00, .99 2:00, LEGO 3:00, Candy 4:00, Razor 5:00, Blockbuster 6:00, Red Bull 7:00, Casino 20:00. Luego también límite diario (Dyson queda en borrador).
+- Pendientes (ya renderizados en scratchpad/cloud): NovaPrompt dyson, free_shipping, tall · Odd Atlas lesotho, baikonur, russia_zones, vatican, bolivia, gum. Necesitan verificación por teléfono del canal o esperar 24 h.
+- Límite observado sin verificar: ~10-15 subidas/24 h por canal.
+- 6-dic 9:00-9:30: límite liberado. NovaPrompt: Dyson 10:00, Free shipping 13:00, Tall 16:00. Odd Atlas: Lesotho 12:00, Baikonur 15:00, Russia zones 18:00, Vatican 21:00, Bolivia 22:45. Pendiente: Gum (Odd Atlas) mañana. Cupo acordado 8/día NovaPrompt, 5/día Odd Atlas (sin verificar teléfono).

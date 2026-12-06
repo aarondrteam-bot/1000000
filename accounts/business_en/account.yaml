@@ -41,7 +41,7 @@ content_pillars:
 reference_account: proyecto_atom
 format:
   renderer: remotion
-  duration_seconds: [18, 32]
+  duration_seconds: [38, 55]
   content_style: >
     Like @lodijointernet and @proyecto_atom: curious business stories told straight, with a fact or a question
     that hooks, an unexpected twist and a clear explanation. Money, business, famous companies, consumer
@@ -50,7 +50,7 @@ format:
   hook_seconds: 2
   hook_style: "A situation the entrepreneur instantly identifies with, or a myth/claim that clashes, said and written from the first frame, opening a question that is only answered later. No greetings."
   caption_structure: "1) hook line with emoji; 2) short explanation paragraph; 3) 'Send this to a friend who…'; 4) polar question 'Would you…, yes or no?'; 5) CTA: 'Comment AI and check the link on my channel to learn to create videos with AI'."
-  words_per_caption: 6
+  words_per_caption: 3
   scene_seconds: [1.2, 2.0]
   caption_hashtags: 3
 
@@ -60,8 +60,8 @@ style:
   font: "Poppins SemiBold"
   highlight_font: "Poppins ExtraBold"
   hook_font: "Anton"
-  caption_size: 64
-  caption_y: 330
+  caption_size: 96
+  caption_y: 400
   caption_uppercase: false
   cta_button: "LINK ON MY CHANNEL"
   cta_text: "Learn to create videos with AI from scratch"

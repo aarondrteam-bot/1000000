@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Audio, Sequence, continueRender, delayRender, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { AbsoluteFill, Audio, Easing, Sequence, continueRender, delayRender, interpolate, staticFile, useCurrentFrame } from "remotion";
 import { SCENES } from "./scenes";
 import { ThemeCtx, Theme, clamp, useSpring, Label } from "./lib";
 import { Snow } from "./product";
@@ -15,7 +15,7 @@ export type ReelProps = {
   music: string | null;
   musicVolume: number;
   handle: string;
-  sfx?: { hit?: string; whoosh?: string };
+  sfx?: { hit?: string; whoosh?: string; riser?: string };
   scenes: { start: number; end: number; visual: Record<string, any> }[];
   groups: { start: number; end: number; words: Word[] }[];
 };
@@ -64,10 +64,16 @@ const Scene: React.FC<{ v: Record<string, any>; handle: string; len: number }> =
   const z = interpolate(p, [0, 1], cam.z);
   const x = interpolate(p, [0, 1], cam.x);
   const y = interpolate(p, [0, 1], cam.y);
-  const op = 1; // corte seco: un fundido desde negro producía un parpadeo oscuro en cada cambio
+  // v2: cada corte entra con un "golpe" de zoom (1,12 -> 1 en 6 fotogramas) y un pequeño latigazo lateral alterno;
+  // las escenas con impacto (sfx "hit" o sello) añaden sacudida y un destello blanco de 5 fotogramas.
+  const first = v.__i === 0;
+  const punch = first ? 1 : interpolate(f, [0, 6], [1.12, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
+  const whip = first ? 0 : interpolate(f, [0, 6], [(v.__i % 2 ? 1 : -1) * 46, 0], { ...clamp, easing: Easing.out(Easing.cubic) });
+  const impact = !first && (v.sfx === "hit" || v.sfx === "riser" || v.type === "stamp" || v.impact);
+  const shake = impact && f < 12 ? Math.sin(f * 2.6) * (12 - f) * 1.5 : 0;
   return (
-    <AbsoluteFill style={{ opacity: op, overflow: "hidden" }}>
-      <AbsoluteFill style={{ transform: `translate(${x}px, ${y}px) scale(${z})`, transformOrigin: "50% 60%" }}>
+    <AbsoluteFill style={{ overflow: "hidden" }}>
+      <AbsoluteFill style={{ transform: `translate(${x + whip + shake}px, ${y - shake * 0.6}px) scale(${z * punch})`, transformOrigin: "50% 60%" }}>
         {/* La primera escena arranca ya montada (fotograma 0 = lo que se ve en el feed: nunca vacío) y las demás
             entran con el objeto ya asomando, para que ningún corte muestre un fondo vacío. */}
         <Sequence from={-(v.__i === 0 ? 16 : 4)} layout="none">
@@ -76,31 +82,34 @@ const Scene: React.FC<{ v: Record<string, any>; handle: string; len: number }> =
           {v.callout && <Label text={v.callout} y={v.callout_y || 1520} delay={v.__i === 0 ? 0 : 6} />}
         </Sequence>
       </AbsoluteFill>
+      {impact && f < 6 && <AbsoluteFill style={{ background: "#fff", opacity: interpolate(f, [0, 6], [0.5, 0], clamp) }} />}
     </AbsoluteFill>
   );
 };
 
-// Subtítulos estilo referencia: frase corta en la parte alta, letra mediana sin contorno;
-// lo ya dicho en blanco, la palabra actual resaltada en una cajita y lo que falta atenuado.
+// Subtítulos v2 (estilo de los Shorts que retienen): 2-3 palabras grandes en mayúsculas con contorno negro grueso,
+// cada grupo entra con un "pop" y la palabra que suena se pone en amarillo y crece. Sin banda gris detrás.
 const Captions: React.FC<{ groups: ReelProps["groups"]; y: number; size: number; offset?: number }> = ({ groups, y, size, offset = 0 }) => {
   const f = useCurrentFrame();
   const t = f / 30 + offset;
-  const accent = React.useContext(ThemeCtx).accent;
-  const g = groups.find((x) => t >= x.start && t < x.end);
-  if (!g) return null;
-  const local = Math.round((t - g.start) * 30);
-  const rise = interpolate(local, [0, 5], [18, 0], clamp);
-  const op = interpolate(local, [0, 4], [0, 1], clamp);
+  const gi = groups.findIndex((x) => t >= x.start && t < x.end);
+  if (gi < 0) return null;
+  const g = groups[gi];
+  const local = (t - g.start) * 30;
+  const pop = interpolate(local, [0, 4], [0.8, 1], { ...clamp, easing: Easing.out(Easing.back(2)) });
+  const chars = g.words.reduce((n, w) => n + w.text.length + 1, 0);
+  const sz = chars > 22 ? size * 0.86 : size;
   return (
-    <div style={{ position: "absolute", top: y - 26, width: "100%", textAlign: "center", padding: "26px 90px", opacity: op, transform: `translateY(${rise}px)`,
-      background: "linear-gradient(180deg, rgba(0,0,0,0) 0%, rgba(0,0,0,.42) 22%, rgba(0,0,0,.42) 78%, rgba(0,0,0,0) 100%)" }}>
+    <div style={{ position: "absolute", top: y, left: 0, width: "100%", textAlign: "center", padding: "0 60px", boxSizing: "border-box",
+      transform: `scale(${pop}) rotate(${gi % 2 ? 1.5 : -1.5}deg)`, transformOrigin: "50% 50%" }}>
       {g.words.map((w, i) => {
-        const said = t >= w.start;
-        const on = said && (i === g.words.length - 1 || t < g.words[i + 1].start);
+        const on = t >= w.start && (i === g.words.length - 1 || t < g.words[i + 1].start);
+        const k = on ? interpolate((t - w.start) * 30, [0, 3], [1.22, 1.08], clamp) : 1;
         return (
-          <span key={i} style={{ fontFamily: said ? "CaptionBold" : "Caption", fontSize: size, color: "#fff", opacity: said ? 1 : 0.78,
-            margin: "0 6px", padding: "0 10px", borderRadius: 12, background: on ? accent : "transparent",
-            textShadow: on ? "none" : "0 3px 14px rgba(0,0,0,.55)", lineHeight: 1.35, display: "inline-block" }}>{w.text}</span>
+          <span key={i} style={{ fontFamily: "CaptionBold", fontSize: sz, color: on ? "#ffe234" : "#fff", textTransform: "uppercase",
+            margin: "0 20px", lineHeight: 1.18, display: "inline-block", transform: `scale(${k})`,
+            WebkitTextStroke: `${Math.round(sz * 0.16)}px #0b0b12`, paintOrder: "stroke fill",
+            textShadow: "0 8px 0 #0b0b12, 0 14px 26px rgba(0,0,0,.55)" } as any}>{w.text}</span>
         );
       })}
     </div>
@@ -108,7 +117,7 @@ const Captions: React.FC<{ groups: ReelProps["groups"]; y: number; size: number;
 };
 
 const Watermark: React.FC<{ handle: string }> = ({ handle }) => (
-  <div style={{ position: "absolute", left: 60, top: 560, fontFamily: "Caption", fontSize: 34, color: "#fff", opacity: 0.8,
+  <div style={{ position: "absolute", left: 0, right: 0, textAlign: "center", top: 1840, fontFamily: "Caption", fontSize: 30, color: "#fff", opacity: 0.55,
     textShadow: "0 2px 10px rgba(0,0,0,.6)" }}>{handle}</div>
 );
 
@@ -119,17 +128,20 @@ const Hook: React.FC<{ text: string; until: number }> = ({ text, until }) => {
   const th = React.useContext(ThemeCtx);
   if (!text || f >= until) return null;
   // visible desde el fotograma 0 (sin fundido), con un leve "pop" y una franja oscura detrás para que se lea siempre
-  const sc = interpolate(f, [0, 6], [1.06, 1], clamp);
+  const sc = interpolate(f, [0, 6], [1.1, 1], clamp);
+  const beat = 1 + Math.max(0, Math.sin(f / 3.2)) * 0.05; // la palabra clave late
   const parts = text.split(/(\*[^*]+\*)/).filter(Boolean);
   const len = text.replace(/\*/g, "").length;
   const size = len > 50 ? 70 : len > 34 ? 82 : 96;
   return (
-    <div style={{ position: "absolute", top: 110, left: 0, right: 0, padding: "34px 60px 40px", textAlign: "center", transform: `scale(${sc})`,
+    <div style={{ position: "absolute", top: 110, left: 0, right: 0, padding: "34px 60px 40px", textAlign: "center", transform: `scale(${sc}) rotate(-1.5deg)`,
       background: "linear-gradient(180deg, rgba(0,0,0,.72) 0%, rgba(0,0,0,.55) 75%, rgba(0,0,0,0) 100%)" }}>
       {parts.map((p, i) => {
         const hi = p.startsWith("*");
-        return <span key={i} style={{ fontFamily: "CaptionBold", fontSize: size, color: "#fff", lineHeight: 1.25, textShadow: hi ? "none" : "0 4px 18px rgba(0,0,0,.7)",
-          background: hi ? th.accent : "transparent", borderRadius: 14, padding: hi ? "0 14px" : 0, boxDecorationBreak: "clone", WebkitBoxDecorationBreak: "clone" } as any}>{hi ? p.slice(1, -1) : p}</span>;
+        return <span key={i} style={{ fontFamily: "CaptionBold", fontSize: hi ? size * 1.08 : size, color: "#fff", lineHeight: 1.25, textTransform: "uppercase",
+          textShadow: hi ? "0 6px 0 rgba(0,0,0,.35)" : "0 6px 0 #0b0b12, 0 4px 18px rgba(0,0,0,.7)",
+          background: hi ? th.accent : "transparent", borderRadius: 14, padding: hi ? "0 16px" : 0, display: hi ? "inline-block" : "inline",
+          transform: hi ? `scale(${beat}) rotate(1.5deg)` : undefined, boxShadow: hi ? "0 10px 0 rgba(0,0,0,.35)" : undefined } as any}>{hi ? p.slice(1, -1) : p}</span>;
       })}
     </div>
   );
@@ -166,10 +178,10 @@ export const Reel: React.FC<ReelProps> = (p) => {
           const v = s.visual || {};
           const len = Math.round((s.end - s.start) * 30);
           const kind = v.sfx === "none" ? null : v.sfx || (v.type === "stamp" ? "hit" : null);
-          return { i, s, kind, at: Math.round(s.start * 30) + (v.type === "stamp" && !v.sfx ? Math.round(Math.min(len * 0.45, 30)) : -3) };
-        }).filter((x) => x.kind && (p.sfx as any)?.[x.kind as string]).slice(0, 3).map((x) => (
-          <Sequence key={"sfx" + x.i} from={Math.max(0, x.at)} durationInFrames={24} layout="none">
-            <Audio src={staticFile((p.sfx as any)[x.kind as string])} volume={x.kind === "hit" ? 0.4 : 0.2} />
+          return { i, s, kind, at: Math.round(s.start * 30) + (v.type === "stamp" && !v.sfx ? Math.round(Math.min(len * 0.45, 30)) : kind === "riser" ? -24 : -3) };
+        }).filter((x) => x.kind && (p.sfx as any)?.[x.kind as string]).slice(0, 5).map((x) => (
+          <Sequence key={"sfx" + x.i} from={Math.max(0, x.at)} durationInFrames={x.kind === "riser" ? 26 : 24} layout="none">
+            <Audio src={staticFile((p.sfx as any)[x.kind as string])} volume={x.kind === "hit" ? 0.4 : x.kind === "riser" ? 0.3 : 0.2} />
           </Sequence>
         ))}
         {p.audio && <Audio src={staticFile(p.audio)} />}
