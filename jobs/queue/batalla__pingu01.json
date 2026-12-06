@@ -1,0 +1,129 @@
+{
+ "pillar": "batalla",
+ "topic": "Capítulo 1: el pingüino recluta su ejército",
+ "hook_text": "",
+ "scenes": [
+  {
+   "say": "Este pingüino va a pelear contra diez mil vikingos.",
+   "visual": {
+    "type": "battle3d",
+    "shot": "hero"
+   }
+  },
+  {
+   "say": "Solo, no dura ni un segundo.",
+   "visual": {
+    "type": "battle3d",
+    "shot": "wide",
+    "mood": "scared"
+   }
+  },
+  {
+   "say": "Míralos. Son muchísimos.",
+   "visual": {
+    "type": "battle3d",
+    "shot": "army"
+   }
+  },
+  {
+   "say": "Pero tú puedes ayudarle.",
+   "visual": {
+    "type": "battle3d",
+    "shot": "face"
+   }
+  },
+  {
+   "say": "Cada comentario es un soldado más.",
+   "visual": {
+    "type": "battle3d",
+    "shot": "sign",
+    "boards": [
+     "1 COMENTARIO = 1 SOLDADO"
+    ]
+   }
+  },
+  {
+   "say": "Comenta guerrero y se une uno con espada.",
+   "visual": {
+    "type": "battle3d",
+    "shot": "recruits",
+    "boards": [
+     "1 COMENTARIO = 1 SOLDADO",
+     "GUERRERO"
+    ],
+    "boards_new": true,
+    "recruits": 1
+   }
+  },
+  {
+   "say": "Comenta arquero y llega uno con arco.",
+   "visual": {
+    "type": "battle3d",
+    "shot": "recruits",
+    "boards": [
+     "1 COMENTARIO = 1 SOLDADO",
+     "GUERRERO",
+     "ARQUERO"
+    ],
+    "boards_new": true,
+    "recruits": 2
+   }
+  },
+  {
+   "say": "Comenta jinete y viene uno montado en una foca.",
+   "visual": {
+    "type": "battle3d",
+    "shot": "recruits",
+    "boards": [
+     "1 COMENTARIO = 1 SOLDADO",
+     "GUERRERO",
+     "ARQUERO",
+     "JINETE"
+    ],
+    "boards_new": true,
+    "recruits": 3
+   }
+  },
+  {
+   "say": "Mañana es la batalla.",
+   "visual": {
+    "type": "battle3d",
+    "shot": "low",
+    "mood": "brave",
+    "boards": [
+     "1 COMENTARIO = 1 SOLDADO",
+     "GUERRERO",
+     "ARQUERO",
+     "JINETE"
+    ],
+    "boards_instant": true,
+    "recruits": 3,
+    "recruits_instant": true
+   }
+  },
+  {
+   "say": "¿De qué lado estás?",
+   "visual": {
+    "type": "battle3d",
+    "shot": "face",
+    "mood": "brave",
+    "boards": [
+     "1 COMENTARIO = 1 SOLDADO",
+     "GUERRERO",
+     "ARQUERO",
+     "JINETE"
+    ],
+    "boards_instant": true,
+    "recruits": 3,
+    "recruits_instant": true
+   }
+  }
+ ],
+ "title": "Este pingüino va a pelear contra 10.000 vikingos",
+ "caption": "Este pingüino va a pelear contra 10.000 vikingos. 1 comentario = 1 soldado. Comenta GUERRERO, ARQUERO o JINETE. Mañana es la batalla.",
+ "hashtags": [
+  "#animacion",
+  "#pinguino",
+  "#vikingos"
+ ]
+}

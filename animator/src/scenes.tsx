@@ -7,6 +7,7 @@ import { Background, Emoji, Label, clamp, ease, useActorTransform, useSpring, us
 import { StickScene, Stickman } from "./stick";
 import { GeoMap } from "./geomap";
 import { Product } from "./product";
+import { Battle3D } from "./battle3d";
 
 type V = Record<string, any>;
 const dur = (v: V) => Math.round((v.__dur || 3) * 30);
@@ -440,5 +441,5 @@ export const Cta: React.FC<{ v: V; handle: string }> = ({ v, handle }) => {
 
 export const SCENES: Record<string, React.FC<any>> = {
   actors: Actors, counter: Counter, compare: Compare, list: List, chart: Chart, steps: Steps, phone: Phone, map: MapScene, cta: Cta,
-  document: Document, stamp: Stamp, papers: Papers, stick: StickScene, geomap: GeoMap, product: Product,
+  document: Document, stamp: Stamp, papers: Papers, stick: StickScene, geomap: GeoMap, product: Product, battle3d: Battle3D,
 };

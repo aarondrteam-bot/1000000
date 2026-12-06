@@ -49,6 +49,7 @@ jobs:
       - name: Render
         env:
           REELBOT_CONCURRENCY: "4"
+          REELBOT_GL: "swangle"
         run: |
           F="${{ matrix.job }}"; ACC="${F%%__*}"; N="${F#*__}"; N="${N%.json}"
           for i in 1 2 3; do python -m reelbot make --account "$ACC" --file "jobs/queue/$F" && break; sleep 10; done

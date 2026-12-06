@@ -59,14 +59,14 @@ const Scene: React.FC<{ v: Record<string, any>; handle: string; len: number }> =
   const shotLen = len / n;
   const k = Math.min(n - 1, Math.floor(f / shotLen));
   const set = v.type === "stick" || v.type === "actors" ? STRONG : SHOTS;
-  const cam = v.camera === "static" ? { z: [1, 1], x: [0, 0], y: [0, 0] } : set[((v.__i || 0) + k) % set.length];
+  const cam = v.camera === "static" || v.type === "battle3d" ? { z: [1, 1], x: [0, 0], y: [0, 0] } : set[((v.__i || 0) + k) % set.length];
   const p = interpolate(f - k * shotLen, [0, shotLen], [0, 1], clamp);
   const z = interpolate(p, [0, 1], cam.z);
   const x = interpolate(p, [0, 1], cam.x);
   const y = interpolate(p, [0, 1], cam.y);
   // v2: cada corte entra con un "golpe" de zoom (1,12 -> 1 en 6 fotogramas) y un pequeño latigazo lateral alterno;
   // las escenas con impacto (sfx "hit" o sello) añaden sacudida y un destello blanco de 5 fotogramas.
-  const first = v.__i === 0;
+  const first = v.__i === 0 || v.type === "battle3d";
   const punch = first ? 1 : interpolate(f, [0, 6], [1.12, 1], { ...clamp, easing: Easing.out(Easing.cubic) });
   const whip = first ? 0 : interpolate(f, [0, 6], [(v.__i % 2 ? 1 : -1) * 46, 0], { ...clamp, easing: Easing.out(Easing.cubic) });
   const impact = !first && (v.sfx === "hit" || v.sfx === "riser" || v.type === "stamp" || v.impact);
@@ -159,7 +159,7 @@ export const Reel: React.FC<ReelProps> = (p) => {
           const len = Math.max(1, Math.round(s.end * 30) - from);
           return (
             <Sequence key={i} from={from} durationInFrames={len} layout="none">
-              <Scene v={{ ...s.visual, __i: i }} handle={p.handle} len={len} />
+              <Scene v={{ ...s.visual, __i: i, __t0: s.start }} handle={p.handle} len={len} />
             </Sequence>
           );
         })}

@@ -169,7 +169,7 @@ def render_animated(acc: Account, script: dict, name: str) -> Path:
     subprocess.run(["node", "scripts/prepare.cjs", str(work / "props.json"), str(work)], cwd=ANIMATOR, check=True)
     out = work / f"{name}.mp4"
     res = subprocess.run([npx, "remotion", "render", "src/index.ts", "Reel", str(out), f"--props={work / 'props.json'}",
-                          f"--public-dir={work}", "--codec=h264", "--crf=20", "--audio-codec=aac", "--log=error"] + ([f"--concurrency={os.environ['REELBOT_CONCURRENCY']}"] if os.environ.get("REELBOT_CONCURRENCY") else []),
+                          f"--public-dir={work}", "--codec=h264", "--crf=20", "--audio-codec=aac", "--log=error"] + ([f"--gl={os.environ['REELBOT_GL']}"] if os.environ.get("REELBOT_GL") else []) + ([f"--concurrency={os.environ['REELBOT_CONCURRENCY']}"] if os.environ.get("REELBOT_CONCURRENCY") else []),
                          cwd=ANIMATOR, capture_output=True, text=True)
     if res.returncode != 0:
         raise RuntimeError(f"Remotion falló:\n{res.stdout[-1500:]}\n{res.stderr[-1500:]}")
