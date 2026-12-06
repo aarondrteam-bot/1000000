@@ -1,0 +1,528 @@
+{
+ "pillar": "laws",
+ "topic": "Svalbard: visa-free for anyone (1920 treaty) but three catches: no cats, polar bears, no burials since 1950",
+ "template": "T4",
+ "hook_type": "imposible",
+ "hook_text": "*No visa* needed. Three catches.",
+ "scenes": [
+  {
+   "say": "Anyone on Earth can move to this island.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     16,
+     78.5
+    ],
+    "zoom": 11,
+    "countries": [
+     {
+      "name": "Norway",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       17,
+       78.6
+      ],
+      "emoji": "passport-control",
+      "size": 250,
+      "label": "Svalbard",
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      14,
+      64
+     ],
+     "zoom": 2.5
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25,
+      "prop": {
+       "emoji": "luggage",
+       "size": 120
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "No visa. No residence permit. Any passport.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "SVALBARD",
+    "sign": "Visa required",
+    "stamp": "FALSE",
+    "background": "water"
+   }
+  },
+  {
+   "say": "But it comes with three strange catches.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 420,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "warning",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "drop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "3 CATCHES"
+   }
+  },
+  {
+   "say": "It started with a treaty in 1920.",
+   "visual": {
+    "type": "document",
+    "title": "Svalbard Treaty",
+    "text": "Signed 9 February 1920. Norway governs the islands; nationals of the parties get equal rights to live and work there.",
+    "highlight": [
+     "equal rights"
+    ],
+    "footer": "In force 1925 (summary)",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Norway got the islands, but must keep them open.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 330,
+      "color": "#ff6b4a",
+      "prop": {
+       "emoji": "key",
+       "size": 140
+      }
+     },
+     {
+      "pose": "stand",
+      "x": 620,
+      "face": "left",
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "stand",
+      "x": 860,
+      "face": "left",
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "People from over fifty countries live here now.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 53,
+    "prefix": "",
+    "suffix": "",
+    "label": "foreign nationalities (2020)",
+    "emoji": "globe-showing-europe-africa",
+    "background": "street"
+   }
+  },
+  {
+   "say": "Catch one: you can't bring your cat.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "CATCH 1",
+    "sign": "Bringing your cat",
+    "stamp": "NOT ALLOWED",
+    "background": "water"
+   }
+  },
+  {
+   "say": "Most mammals and birds can't be imported.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 360,
+      "prop": {
+       "emoji": "cat",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "prohibited",
+      "x": 800,
+      "y": 1100,
+      "size": 300,
+      "enter": "drop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Catch two: polar bears walk outside town.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     16,
+     78.5
+    ],
+    "zoom": 16,
+    "countries": [
+     {
+      "name": "Norway",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       19,
+       79.2
+      ],
+      "emoji": "polar-bear",
+      "size": 220,
+      "delay": 0
+     },
+     {
+      "at": [
+       22,
+       78.0
+      ],
+      "emoji": "polar-bear",
+      "size": 170,
+      "delay": 6
+     },
+     {
+      "at": [
+       15.65,
+       78.22
+      ],
+      "emoji": "house",
+      "size": 140,
+      "label": "Longyearbyen",
+      "delay": 3
+     }
+    ]
+   }
+  },
+  {
+   "say": "So you're told to carry a rifle.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 320,
+      "walk_to": 250
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "polar-bear",
+      "x": 800,
+      "y": 1200,
+      "size": 360,
+      "enter": "right",
+      "motion": "walk"
+     }
+    ],
+    "callout": "CATCH 2",
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "But here's the strange part.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "atlas",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "Catch three: you can't be buried here.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "CATCH 3",
+    "sign": "Burials in Longyearbyen",
+    "stamp": "NOT HERE",
+    "background": "water"
+   }
+  },
+  {
+   "say": "Burials stopped in 1950.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 360,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "headstone",
+      "x": 800,
+      "y": 1200,
+      "size": 300,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "SINCE 1950"
+   }
+  },
+  {
+   "say": "The ground stays frozen, so bodies don't decay.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 340,
+      "shiver": true,
+      "thought": {
+       "emoji": "snowflake"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "snowflake",
+      "x": 800,
+      "y": 1000,
+      "size": 260,
+      "enter": "top",
+      "motion": "spin"
+     },
+     {
+      "emoji": "ice",
+      "x": 800,
+      "y": 1300,
+      "size": 220,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Terminally ill residents are asked to move south.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 300,
+      "color": "#ffd9a0",
+      "walk_to": 480,
+      "prop": {
+       "emoji": "luggage",
+       "size": 140
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "airplane",
+      "x": 820,
+      "y": 950,
+      "size": 280,
+      "enter": "left",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And if you can't support yourself,",
+   "visual": {
+    "type": "actors",
+    "background": "office",
+    "actors": [
+     {
+      "emoji": "money-with-wings",
+      "x": 540,
+      "y": 1150,
+      "size": 380,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "cold-face",
+      "x": 540,
+      "y": 1500,
+      "size": 200,
+      "enter": "fade",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "the governor can send you home.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#9ad0ff"
+     },
+     {
+      "pose": "sad",
+      "x": 740,
+      "walk_to": 900,
+      "prop": {
+       "emoji": "luggage",
+       "size": 130
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "So you can live here. Just not forever.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "house",
+      "x": 800,
+      "y": 1150,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "hourglass-done",
+      "x": 800,
+      "y": 880,
+      "size": 180,
+      "enter": "drop",
+      "motion": "spin"
+     }
+    ],
+    "burst": true,
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "My take? Freedom with fine print is still freedom.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "scroll",
+      "x": 820,
+      "y": 1100,
+      "size": 260,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Which is strange, because",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     16,
+     78.5
+    ],
+    "zoom": 5,
+    "countries": [
+     {
+      "name": "Norway",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       17,
+       78.6
+      ],
+      "emoji": "passport-control",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      16,
+      78.5
+     ],
+     "zoom": 11
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "The island anyone can move to 🧳",
+ "caption": "The island anyone can move to 🧳\n\nUnder the 1920 Svalbard Treaty, anyone can live and work in Svalbard without a visa, as long as they can support themselves. But importing cats is not permitted, a rifle is recommended outside town because of polar bears, and Longyearbyen has had no burials since 1950 because of the permafrost. Source: Wikipedia, \"Svalbard\", \"Longyearbyen\"; Governor of Svalbard (sysselmesteren.no).\n\nWould you move there, yes or no? 👇",
+ "hashtags": [
+  "#geography",
+  "#svalbard",
+  "#weirdlaws"
+ ]
+}

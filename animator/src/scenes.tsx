@@ -326,7 +326,7 @@ export const Stamp: React.FC<{ v: V }> = ({ v }) => {
   const st = useSpring(at, 9, 260);
   const f = useCurrentFrame();
   const shake = f > at && f < at + 8 ? Math.sin(f * 3) * 10 : 0;
-  const good = /verdad|real|cierto|true|s[ií]/i.test(v.stamp || "");
+  const good = /verdad|real|cierto|true|century|s[ií]/i.test(v.stamp || "");
   const c = good ? "#22a64a" : "#e0242c";
   return (
     <>

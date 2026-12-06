@@ -1,0 +1,578 @@
+{
+ "pillar": "borders",
+ "topic": "Hans Island 'Whisky War': 1973 undecided rock, 1984 flags and bottles, 2022 split and Canada-Denmark land border",
+ "template": "T5",
+ "hook_type": "imposible",
+ "hook_text": "A war fought with *whisky*",
+ "scenes": [
+  {
+   "say": "Two countries fought a war with whisky.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -66.46,
+     80.83
+    ],
+    "zoom": 30,
+    "countries": [
+     {
+      "name": "Canada",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Greenland",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -66.46,
+       80.83
+      ],
+      "emoji": "tumbler-glass",
+      "size": 250,
+      "label": "Hans Island",
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      -45,
+      72
+     ],
+     "zoom": 2.5
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "The prize? A bare rock in the Arctic.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 330
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "rock",
+      "x": 780,
+      "y": 1200,
+      "size": 360,
+      "enter": "drop",
+      "motion": "none"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Half a square mile. Nobody lives there.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 330,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "rock",
+      "x": 780,
+      "y": 1200,
+      "size": 300,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "snowflake",
+      "x": 780,
+      "y": 880,
+      "size": 160,
+      "enter": "top",
+      "motion": "spin"
+     }
+    ],
+    "callout": "1.3 KM²"
+   }
+  },
+  {
+   "say": "In 1973, Canada and Denmark drew their sea border.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -62,
+     79
+    ],
+    "zoom": 9,
+    "countries": [
+     {
+      "name": "Canada",
+      "color": "#ff6b4a",
+      "label": "Canada"
+     },
+     {
+      "name": "Greenland",
+      "color": "#9ad0ff",
+      "label": "Greenland (Denmark)"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -66.46,
+       80.83
+      ],
+      "emoji": "rock",
+      "size": 150,
+      "delay": 8
+     }
+    ]
+   }
+  },
+  {
+   "say": "The line ran right through the rock.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 260,
+      "color": "#ff6b4a"
+     },
+     {
+      "pose": "point",
+      "x": 820,
+      "face": "left",
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "rock",
+      "x": 540,
+      "y": 1250,
+      "size": 300,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "RIGHT THROUGH IT"
+   }
+  },
+  {
+   "say": "So they said: we'll decide later.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "1973",
+    "sign": "Who owns Hans Island?",
+    "stamp": "LATER",
+    "background": "water"
+   }
+  },
+  {
+   "say": "In 1984, Canadian soldiers landed and planted a flag.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 250,
+      "color": "#ff6b4a",
+      "walk_to": 520,
+      "prop": {
+       "emoji": "triangular-flag",
+       "size": 160
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "rock",
+      "x": 820,
+      "y": 1250,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "1984"
+   }
+  },
+  {
+   "say": "They left a bottle of Canadian whisky.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ff6b4a",
+      "mood": "happy",
+      "prop": {
+       "emoji": "tumbler-glass",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "maple-leaf",
+      "x": 820,
+      "y": 1000,
+      "size": 240,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Canada's message: this rock is ours.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#ff6b4a"
+     },
+     {
+      "pose": "angry",
+      "x": 780,
+      "face": "left",
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "triangular-flag",
+      "x": 540,
+      "y": 900,
+      "size": 200,
+      "enter": "drop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Same year, a Danish minister arrived by helicopter.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -66.46,
+     80.83
+    ],
+    "zoom": 22,
+    "countries": [
+     {
+      "name": "Canada",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Greenland",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -64.5,
+       80.9
+      ],
+      "emoji": "helicopter",
+      "size": 230,
+      "delay": 0
+     },
+     {
+      "at": [
+       -66.46,
+       80.83
+      ],
+      "emoji": "rock",
+      "size": 150,
+      "label": "Hans Island",
+      "delay": 4
+     }
+    ]
+   }
+  },
+  {
+   "say": "He left schnapps and a note.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "color": "#9ad0ff",
+      "mood": "happy",
+      "prop": {
+       "emoji": "bottle-with-popping-cork",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "memo",
+      "x": 820,
+      "y": 1050,
+      "size": 240,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Welcome to the Danish island.",
+   "visual": {
+    "type": "document",
+    "title": "Note left on Hans Island",
+    "text": "Welcome to the Danish Island.",
+    "highlight": [
+     "Danish Island"
+    ],
+    "footer": "1984",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "But here's the strange part.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "atlas",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "The dispute stayed open until 2022.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 300,
+      "color": "#ff6b4a"
+     },
+     {
+      "pose": "shrug",
+      "x": 780,
+      "face": "left",
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 540,
+      "y": 900,
+      "size": 220,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ],
+    "callout": "1973 - 2022"
+   }
+  },
+  {
+   "say": "No battles. Just flags and bottles.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "tumbler-glass",
+     "label": "Canadian whisky"
+    },
+    "right": {
+     "emoji": "bottle-with-popping-cork",
+     "label": "Danish schnapps"
+    },
+    "background": "water"
+   }
+  },
+  {
+   "say": "In 2022, they simply split the rock in two.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "2022",
+    "sign": "Hans Island",
+    "stamp": "SPLIT",
+    "background": "water"
+   }
+  },
+  {
+   "say": "Now Canada and Denmark share a land border.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 330,
+      "color": "#ff6b4a",
+      "mood": "happy"
+     },
+     {
+      "pose": "stand",
+      "x": 750,
+      "face": "left",
+      "color": "#9ad0ff",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 540,
+      "y": 950,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "burst": true,
+    "sfx": "whoosh",
+    "callout": "LAND BORDER"
+   }
+  },
+  {
+   "say": "On an island where nobody lives.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -66.46,
+     80.83
+    ],
+    "zoom": 40,
+    "countries": [
+     {
+      "name": "Canada",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Greenland",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -66.46,
+       80.83
+      ],
+      "emoji": "rock",
+      "size": 240,
+      "label": "Hans Island",
+      "delay": 0
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Every border fight should end like this.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "clinking-glasses",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "All because,",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -66.46,
+     80.83
+    ],
+    "zoom": 12,
+    "countries": [
+     {
+      "name": "Canada",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Greenland",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -66.46,
+       80.83
+      ],
+      "emoji": "tumbler-glass",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      -66.46,
+      80.83
+     ],
+     "zoom": 30
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "The war fought with whisky bottles 🥃",
+ "caption": "The war fought with whisky bottles 🥃\n\nA 1973 border treaty left tiny Hans Island (1.3 km²) undecided. In 1984 Canadian soldiers left a flag and whisky; Denmark's minister Tom Høyem answered with schnapps and a note. In June 2022 the two countries split the island, creating a Canada-Denmark land border. Source: Wikipedia, \"Whisky War\"; Global Affairs Canada; CBC.\n\nBest way to settle a border, or just silly? 👇",
+ "hashtags": [
+  "#geography",
+  "#canada",
+  "#borders"
+ ]
+}

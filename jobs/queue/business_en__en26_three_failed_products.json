@@ -1,0 +1,502 @@
+{
+ "pillar": "must_know",
+ "topic": "Three products that failed at their first job: WD-40 (40th formula, 1953), Bubble Wrap (wallpaper, 1957), Play-Doh (wallpaper cleaner)",
+ "template": "T4",
+ "hook_type": "superlativo + giro",
+ "hook_text": "3 *failures* in your house",
+ "scenes": [
+  {
+   "say": "Three things you own started as failures.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "prop": {
+       "emoji": "package",
+       "size": 240
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cross-mark",
+      "x": 800,
+      "y": 1000,
+      "size": 300,
+      "enter": "drop",
+      "motion": "shake",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "The best one is a famous toy.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "char": "nova",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "teddy-bear",
+      "x": 820,
+      "y": 1040,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Number one: WD-40.",
+   "visual": {
+    "type": "stick",
+    "background": "warehouse",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "prop": {
+       "emoji": "oil-drum",
+       "size": 220
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "1. WD-40"
+   }
+  },
+  {
+   "say": "In 1953, a lab tried to rust-proof a missile.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 340,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "droplet"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "rocket",
+      "x": 820,
+      "y": 1000,
+      "size": 340,
+      "enter": "bottom",
+      "motion": "float"
+     }
+    ],
+    "callout": "1953"
+   }
+  },
+  {
+   "say": "Thirty-nine formulas failed.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 360,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "test-tube",
+       "size": 160
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cross-mark",
+      "x": 760,
+      "y": 950,
+      "size": 200,
+      "enter": "pop",
+      "motion": "shake"
+     },
+     {
+      "emoji": "cross-mark",
+      "x": 900,
+      "y": 1150,
+      "size": 200,
+      "enter": "pop",
+      "motion": "shake",
+      "delay": 4
+     }
+    ]
+   }
+  },
+  {
+   "say": "The fortieth worked. That's the name.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "WD-40",
+    "sign": "Water Displacement, 40th formula",
+    "stamp": "TRUE",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Number two: Bubble Wrap.",
+   "visual": {
+    "type": "stick",
+    "background": "warehouse",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "prop": {
+       "emoji": "bubbles",
+       "size": 220
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "2. BUBBLE WRAP"
+   }
+  },
+  {
+   "say": "In 1957, two engineers sealed two shower curtains.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 300,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "shower",
+       "size": 200
+      }
+     },
+     {
+      "pose": "point",
+      "x": 760,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [],
+    "callout": "1957"
+   }
+  },
+  {
+   "say": "They were trying to invent wallpaper.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 360,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bubbles",
+      "x": 800,
+      "y": 1000,
+      "size": 340,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "3D WALLPAPER"
+   }
+  },
+  {
+   "say": "Nobody wanted bubbly walls.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 340
+     },
+     {
+      "pose": "sad",
+      "x": 760,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Then IBM needed to ship a fragile computer.",
+   "visual": {
+    "type": "stick",
+    "background": "warehouse",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 360,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "package",
+       "size": 220
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "desktop-computer",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "drop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": true
+   }
+  },
+  {
+   "say": "Number three was already a product.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "soap",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "3."
+   }
+  },
+  {
+   "say": "A putty that cleaned soot off wallpaper.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 360,
+      "prop": {
+       "emoji": "sponge",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "fire",
+      "x": 820,
+      "y": 1150,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "cloud",
+      "x": 820,
+      "y": 900,
+      "size": 240,
+      "enter": "pop",
+      "motion": "float",
+      "delay": 4
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then homes stopped burning coal, and sales died.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 360,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-decreasing",
+      "x": 820,
+      "y": 1040,
+      "size": 300,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A nursery teacher gave it to her class.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 300,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "soap",
+       "size": 170
+      }
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "face": "left",
+      "scale": 1.1
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "They sculpted with it. She named it Play-Doh.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 340,
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "artist-palette",
+      "x": 800,
+      "y": 1030,
+      "size": 300,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "burst": true,
+    "callout": "PLAY-DOH, 1956",
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "More than three billion cans have sold since.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 3,
+    "prefix": "",
+    "suffix": " billion+",
+    "label": "cans of Play-Doh sold",
+    "emoji": "artist-palette",
+    "background": "classroom"
+   }
+  },
+  {
+   "say": "My take? Failure is often just the wrong customer.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "light-bulb",
+      "x": 820,
+      "y": 1020,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So before you trash your idea, remember:",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "wastebasket"
+      },
+      "prop": {
+       "emoji": "memo",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "wastebasket",
+      "x": 820,
+      "y": 1150,
+      "size": 240,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "3 famous products that failed first 🎨",
+ "caption": "3 famous products that failed first 🎨\n\nWD-40 is the 40th formula of a 1953 rust-proofing product for the Atlas missile. Bubble Wrap (1957) was meant to be wallpaper. Play-Doh was a wallpaper cleaner until a nursery teacher, Kay Zufall, gave it to her class. Source: Smithsonian Magazine (Bubble Wrap, Play-Doh); Wikipedia, \"WD-40\".\n\nWhich one surprised you most: 1, 2 or 3? 👇",
+ "hashtags": [
+  "#business",
+  "#inventions",
+  "#marketing"
+ ]
+}

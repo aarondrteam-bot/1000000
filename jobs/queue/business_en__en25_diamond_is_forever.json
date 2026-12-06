@@ -1,0 +1,590 @@
+{
+ "pillar": "must_know",
+ "topic": "De Beers / N.W. Ayer: 'A Diamond Is Forever' (Frances Gerety, 1947) made the diamond engagement ring a tradition",
+ "template": "T5",
+ "hook_type": "acusación",
+ "hook_text": "An *ad* picked your ring",
+ "scenes": [
+  {
+   "say": "An ad told you to buy that diamond.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "prop": {
+       "emoji": "ring",
+       "size": 240
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "gem-stone",
+      "x": 560,
+      "y": 850,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "\"A ring needs a diamond.\"",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 300,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "talk": true
+     },
+     {
+      "pose": "stand",
+      "x": 760,
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "gem-stone",
+      "x": 540,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "\"Says who?\"",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 300,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "shrug",
+      "x": 760,
+      "face": "left",
+      "talk": true
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "\"Says the company selling them.\"",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 320,
+      "color": "#ffd9a0",
+      "talk": true
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-bag",
+      "x": 550,
+      "y": 900,
+      "size": 220,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "In 1938, De Beers had a problem.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "gem-stone",
+      "x": 760,
+      "y": 1150,
+      "size": 240,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "chart-decreasing",
+      "x": 860,
+      "y": 950,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ],
+    "callout": "1938"
+   }
+  },
+  {
+   "say": "One engagement ring in ten had a diamond.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "1 IN 10",
+    "actors": [
+     {
+      "emoji": "ring",
+      "x": 300,
+      "y": 1100,
+      "size": 300,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "gem-stone",
+      "x": 760,
+      "y": 1100,
+      "size": 300,
+      "enter": "drop",
+      "motion": "shake",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "So it hired an ad agency.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "briefcase",
+       "size": 200
+      }
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 540,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "N.W. AYER"
+   }
+  },
+  {
+   "say": "In 1947, copywriter Frances Gerety worked late.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 420,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "pencil",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "crescent-moon",
+      "x": 840,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "memo",
+      "x": 800,
+      "y": 1200,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "She scribbled down four words.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#9fe0c8",
+      "thought": {
+       "emoji": "light-bulb"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "memo",
+      "x": 820,
+      "y": 1100,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "\"A Diamond Is Forever.\"",
+   "visual": {
+    "type": "document",
+    "title": "De Beers",
+    "text": "A Diamond Is Forever",
+    "highlight": [
+     "Forever"
+    ],
+    "footer": "N.W. Ayer & Son, 1947",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": true
+   }
+  },
+  {
+   "say": "Frances Gerety never married.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 400,
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "ring",
+      "x": 800,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "prohibited",
+      "x": 800,
+      "y": 1030,
+      "size": 340,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ],
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "She wrote De Beers ads for over 25 years.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 380,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "pencil",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "calendar",
+      "x": 820,
+      "y": 1040,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "25+ YEARS"
+   }
+  },
+  {
+   "say": "Her line ran in every single one.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 600,
+      "prop": {
+       "emoji": "newspaper",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 840,
+      "y": 1000,
+      "size": 240,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ad Age later named it slogan of the century.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "AD AGE, 1999",
+    "sign": "A Diamond Is Forever",
+    "stamp": "SLOGAN OF THE CENTURY",
+    "background": "bokeh",
+    "sfx": "none"
+   }
+  },
+  {
+   "say": "Decades later, eight rings in ten had diamonds.",
+   "visual": {
+    "type": "chart",
+    "title": "Engagement rings with a diamond",
+    "unit": "%",
+    "bars": [
+     {
+      "label": "Before WWII",
+      "value": 10
+     },
+     {
+      "label": "Decades later",
+      "value": 80
+     }
+    ],
+    "background": "meeting"
+   }
+  },
+  {
+   "say": "\"So it wasn't my idea?\"",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 300,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     },
+     {
+      "pose": "shock",
+      "x": 760,
+      "face": "left",
+      "prop": {
+       "emoji": "ring",
+       "size": 160
+      },
+      "talk": true
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "\"It was ours. You're welcome.\"",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "talk": true
+     },
+     {
+      "pose": "sad",
+      "x": 780,
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "gem-stone",
+      "x": 550,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? The best ads don't sell products.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They sell traditions.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 320,
+      "color": "#9fe0c8"
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "face": "left",
+      "prop": {
+       "emoji": "ring",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-heart",
+      "x": 540,
+      "y": 860,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So if you think it was your idea,",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "thought": {
+       "emoji": "gem-stone"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "ring",
+      "x": 820,
+      "y": 1080,
+      "size": 280,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "The ad that invented diamond rings 💍",
+ "caption": "The ad that invented diamond rings 💍\n\nDe Beers hired the agency N.W. Ayer in 1938. In 1947 copywriter Frances Gerety, who never married, wrote \"A Diamond Is Forever\". Diamond engagement rings went from about 10% before WWII to about 80%. Source: The New York Times (\"How Diamonds Became Forever\", 2013); Sotheby's; Ad Age (1999).\n\nTradition or marketing? 👇",
+ "hashtags": [
+  "#marketing",
+  "#advertising",
+  "#psychology"
+ ]
+}

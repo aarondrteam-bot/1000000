@@ -1,0 +1,560 @@
+{
+ "pillar": "must_know",
+ "topic": "Jam study (Iyengar & Lepper 2000): 24 jams 3% bought vs 6 jams 30%; Trader Joe's ~4,000 items",
+ "template": "T3",
+ "hook_type": "acusación",
+ "hook_text": "More choice, *less buying*",
+ "scenes": [
+  {
+   "say": "More choices make you buy less.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "prop": {
+       "emoji": "jar",
+       "size": 240
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "jar",
+      "x": 720,
+      "y": 950,
+      "size": 200,
+      "enter": "drop",
+      "motion": "shake",
+      "delay": 0
+     },
+     {
+      "emoji": "jar",
+      "x": 900,
+      "y": 1050,
+      "size": 200,
+      "enter": "drop",
+      "motion": "shake",
+      "delay": 2
+     },
+     {
+      "emoji": "jar",
+      "x": 800,
+      "y": 1200,
+      "size": 200,
+      "enter": "drop",
+      "motion": "shake",
+      "delay": 4
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "And one jam table proved it.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "strawberry",
+      "x": 820,
+      "y": 1040,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Picture yourself in a fancy grocery store.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 680,
+      "prop": {
+       "emoji": "shopping-cart",
+       "size": 200
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Two psychologists set up a jam tasting table.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "jar",
+       "size": 200
+      }
+     },
+     {
+      "pose": "point",
+      "x": 760,
+      "face": "left",
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "memo",
+       "size": 150
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Their study came out in 2000.",
+   "visual": {
+    "type": "document",
+    "title": "Journal of Personality and Social Psychology",
+    "text": "When Choice is Demotivating: Can One Desire Too Much of a Good Thing?",
+    "highlight": [
+     "Too Much of a Good Thing"
+    ],
+    "footer": "Iyengar & Lepper, 2000",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Some days it had 24 jams.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "24 JAMS",
+    "actors": [
+     {
+      "emoji": "jar",
+      "x": 250,
+      "y": 1050,
+      "size": 230,
+      "enter": "drop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "jar",
+      "x": 540,
+      "y": 1000,
+      "size": 260,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 3
+     },
+     {
+      "emoji": "jar",
+      "x": 830,
+      "y": 1050,
+      "size": 230,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 6
+     },
+     {
+      "emoji": "jar",
+      "x": 400,
+      "y": 1350,
+      "size": 230,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 9
+     },
+     {
+      "emoji": "jar",
+      "x": 690,
+      "y": 1350,
+      "size": 230,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 12
+     }
+    ]
+   }
+  },
+  {
+   "say": "Other days, only six.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "jar",
+     "label": "24 jams"
+    },
+    "right": {
+     "emoji": "strawberry",
+     "label": "6 jams"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "The big table pulled a bigger crowd.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 240
+     },
+     {
+      "pose": "point",
+      "x": 540,
+      "color": "#9fe0c8"
+     },
+     {
+      "pose": "celebrate",
+      "x": 840,
+      "face": "left"
+     }
+    ],
+    "actors": [],
+    "callout": "BIG CROWD"
+   }
+  },
+  {
+   "say": "Sixty percent of shoppers stopped to taste.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 520,
+      "prop": {
+       "emoji": "shopping-cart",
+       "size": 200
+      }
+     },
+     {
+      "pose": "hold",
+      "x": 800,
+      "face": "left",
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "jar",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "60% STOPPED"
+   }
+  },
+  {
+   "say": "It looked like a clear winner.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "trophy",
+      "x": 820,
+      "y": 1030,
+      "size": 280,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": true
+   }
+  },
+  {
+   "say": "Almost nobody at the big table bought.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 300
+     },
+     {
+      "pose": "walk",
+      "x": 560,
+      "walk_to": 900
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "jar",
+      "x": 180,
+      "y": 1250,
+      "size": 180,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Three percent took a jar home.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 200,
+      "walk_to": 620,
+      "prop": {
+       "emoji": "jar",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "ONLY 3%"
+   }
+  },
+  {
+   "say": "At the small table? Thirty percent.",
+   "visual": {
+    "type": "chart",
+    "title": "Shoppers who bought",
+    "unit": "%",
+    "bars": [
+     {
+      "label": "24 jams",
+      "value": 3
+     },
+     {
+      "label": "6 jams",
+      "value": 30
+     }
+    ],
+    "background": "meeting",
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Ten times more likely to buy, with fewer jams.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-increasing",
+      "x": 820,
+      "y": 1040,
+      "size": 300,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "burst": true,
+    "callout": "10x"
+   }
+  },
+  {
+   "say": "Too many options, and your brain quits.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 480,
+      "thought": {
+       "emoji": "exploding-head"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "jar",
+      "x": 860,
+      "y": 1150,
+      "size": 200,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now look at Trader Joe's.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 360,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "convenience-store",
+      "x": 800,
+      "y": 1050,
+      "size": 340,
+      "enter": "right",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "About 4,000 products. A typical supermarket: 50,000.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "shopping-cart",
+     "label": "Typical: ~50,000"
+    },
+    "right": {
+     "emoji": "shopping-bags",
+     "label": "Trader Joe's: ~4,000"
+    },
+    "background": "warehouse"
+   }
+  },
+  {
+   "say": "It sells more per square foot than rivals.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 360,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-bag",
+      "x": 800,
+      "y": 1050,
+      "size": 280,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Fewer options is a kindness.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "light-bulb",
+      "x": 820,
+      "y": 1020,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So when a giant shelf freezes you, remember:",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "thought": {
+       "emoji": "jar"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "jar",
+      "x": 760,
+      "y": 1000,
+      "size": 180,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "jar",
+      "x": 920,
+      "y": 1150,
+      "size": 180,
+      "enter": "pop",
+      "motion": "float",
+      "delay": 4
+     }
+    ]
+   }
+  }
+ ],
+ "title": "24 jams sold less than 6 🍓",
+ "caption": "24 jams sold less than 6 🍓\n\nIn a California grocery store, a table with 24 jams drew more shoppers, but only about 3% of them bought; with 6 jams, about 30% did. Later studies found the effect doesn't always repeat. Source: Iyengar & Lepper, Journal of Personality and Social Psychology (2000); Wikipedia, \"Trader Joe's\" (about 4,000 vs 50,000 items; BusinessWeek 2008 on sales per square foot).\n\nDo you like more options or fewer? 👇",
+ "hashtags": [
+  "#psychology",
+  "#marketing",
+  "#shopping"
+ ]
+}

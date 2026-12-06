@@ -1,0 +1,510 @@
+{
+ "pillar": "borders",
+ "topic": "Caprivi Strip: 1890 Heligoland-Zanzibar Treaty, Zambezi shortcut blocked by Victoria Falls",
+ "template": "T1",
+ "hook_type": "look at the map",
+ "hook_text": "Namibia has a strange *arm*",
+ "scenes": [
+  {
+   "say": "Look at Namibia. It has a strange arm.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     22.5,
+     -18.2
+    ],
+    "zoom": 26,
+    "countries": [
+     {
+      "name": "Namibia",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       23.3,
+       -17.9
+      ],
+      "emoji": "backhand-index-pointing-down",
+      "size": 230,
+      "label": "Caprivi Strip",
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      17,
+      -23
+     ],
+     "zoom": 5
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "It pokes between four other countries.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     23,
+     -17.5
+    ],
+    "zoom": 17,
+    "countries": [
+     {
+      "name": "Namibia",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Angola",
+      "color": "#ffd23f",
+      "label": "Angola"
+     },
+     {
+      "name": "Zambia",
+      "color": "#3ecf8e",
+      "label": "Zambia"
+     },
+     {
+      "name": "Botswana",
+      "color": "#b07cff",
+      "label": "Botswana"
+     },
+     {
+      "name": "Zimbabwe",
+      "color": "#9ad0ff",
+      "label": "Zimbabwe"
+     }
+    ],
+    "markers": []
+   }
+  },
+  {
+   "say": "There's a funny story why.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 420,
+      "char": "atlas",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "world-map",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "right",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 1890, this land was a German colony.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 330,
+      "prop": {
+       "emoji": "triangular-flag",
+       "size": 140
+      }
+     },
+     {
+      "pose": "stand",
+      "x": 700,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [],
+    "callout": "1890"
+   }
+  },
+  {
+   "say": "Germany's chancellor, Leo von Caprivi, wanted a shortcut.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "thought": {
+       "emoji": "world-map"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "scroll",
+      "x": 830,
+      "y": 1150,
+      "size": 240,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "LEO VON CAPRIVI"
+   }
+  },
+  {
+   "say": "A river road to Germany's colony in the east.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     27,
+     -13
+    ],
+    "zoom": 6,
+    "countries": [
+     {
+      "name": "Namibia",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Tanzania",
+      "color": "#ffd23f",
+      "label": "German East Africa"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       32,
+       -17.5
+      ],
+      "emoji": "sailboat",
+      "size": 170,
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "That river was the Zambezi.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     25,
+     -17.6
+    ],
+    "zoom": 30,
+    "countries": [
+     {
+      "name": "Namibia",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       25.2,
+       -17.75
+      ],
+      "emoji": "water-wave",
+      "size": 220,
+      "label": "Zambezi",
+      "delay": 0
+     }
+    ]
+   }
+  },
+  {
+   "say": "So in 1890, he made a deal with Britain.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 330
+     },
+     {
+      "pose": "stand",
+      "x": 750,
+      "face": "left",
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 540,
+      "y": 950,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Germany dropped its interest in Zanzibar.",
+   "visual": {
+    "type": "document",
+    "title": "Heligoland-Zanzibar Treaty",
+    "text": "Germany recognises British authority in Zanzibar and receives Heligoland and a corridor to the Zambezi.",
+    "highlight": [
+     "a corridor to the Zambezi"
+    ],
+    "footer": "1 July 1890 (summary)",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "It got a tiny island, and this strip.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "desert-island",
+     "label": "Heligoland"
+    },
+    "right": {
+     "emoji": "straight-ruler",
+     "label": "Caprivi Strip"
+    },
+    "background": "office"
+   }
+  },
+  {
+   "say": "The plan: sail all the way to the ocean.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 340
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "sailboat",
+      "x": 800,
+      "y": 1150,
+      "size": 330,
+      "enter": "left",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "atlas",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "Forty miles downstream sits Victoria Falls.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     25.4,
+     -17.9
+    ],
+    "zoom": 60,
+    "countries": [
+     {
+      "name": "Namibia",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       25.86,
+       -17.92
+      ],
+      "emoji": "warning",
+      "size": 240,
+      "label": "Victoria Falls",
+      "delay": 0
+     }
+    ]
+   }
+  },
+  {
+   "say": "A drop of 108 metres.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 108,
+    "prefix": "",
+    "suffix": " m",
+    "label": "Victoria Falls",
+    "emoji": "water-wave",
+    "background": "water"
+   }
+  },
+  {
+   "say": "No boat was getting past that.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 340
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "sailboat",
+      "x": 800,
+      "y": 1100,
+      "size": 320,
+      "enter": "drop",
+      "motion": "shake"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "The shortcut was useless. The border stayed.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "THE PLAN",
+    "sign": "River route to the ocean",
+    "stamp": "USELESS",
+    "background": "water"
+   }
+  },
+  {
+   "say": "Today over 140,000 people live in that arm.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 250,
+      "walk_to": 420
+     },
+     {
+      "pose": "stand",
+      "x": 600,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "celebrate",
+      "x": 850,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "house",
+      "x": 540,
+      "y": 880,
+      "size": 220,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "142,373 PEOPLE"
+   }
+  },
+  {
+   "say": "My take? Visit the river before drawing the border.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 400,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "water-wave",
+      "x": 820,
+      "y": 1100,
+      "size": 280,
+      "enter": "right",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So next time you open an atlas,",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     22.5,
+     -18.2
+    ],
+    "zoom": 12,
+    "countries": [
+     {
+      "name": "Namibia",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       23.3,
+       -17.9
+      ],
+      "emoji": "backhand-index-pointing-down",
+      "size": 220,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      22.5,
+      -18.2
+     ],
+     "zoom": 26
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "Why Namibia has this strange arm 🗺️",
+ "caption": "Why Namibia has this strange arm 🗺️\n\nIn the 1890 Heligoland-Zanzibar Treaty, Germany got the Caprivi Strip to reach the Zambezi and a route to its East African colony. The river turned out to be unnavigable: Victoria Falls (108 m) sits about 65 km downstream. About 142,000 people live in the Strip today. Source: Wikipedia, \"Caprivi Strip\", \"Heligoland-Zanzibar Treaty\", \"Victoria Falls\".\n\nSmart deal or historic blunder? 👇",
+ "hashtags": [
+  "#geography",
+  "#namibia",
+  "#borders"
+ ]
+}

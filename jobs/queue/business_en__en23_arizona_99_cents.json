@@ -1,0 +1,491 @@
+{
+ "pillar": "must_know",
+ "topic": "AriZona iced tea: 99 cents since 1992, price printed on the can, founder refuses to raise it, no advertising",
+ "template": "T5",
+ "hook_type": "cifra absurda",
+ "hook_text": "*99 cents* since 1992",
+ "scenes": [
+  {
+   "say": "You've paid 99 cents for this since 1992.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "prop": {
+       "emoji": "cup-with-straw",
+       "size": 240
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "coin",
+      "x": 800,
+      "y": 1000,
+      "size": 300,
+      "enter": "pop",
+      "motion": "spin",
+      "delay": 0
+     }
+    ],
+    "instant": true,
+    "callout": "99¢"
+   }
+  },
+  {
+   "say": "\"Why is the price printed on the can?\"",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 300,
+      "talk": true
+     },
+     {
+      "pose": "stand",
+      "x": 760,
+      "face": "left",
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "label",
+      "x": 540,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "\"So you always know the real price.\"",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 300
+     },
+     {
+      "pose": "point",
+      "x": 760,
+      "face": "left",
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "talk": true
+     }
+    ],
+    "actors": [],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "AriZona iced tea launched in 1992.",
+   "visual": {
+    "type": "map",
+    "country": "United States of America",
+    "label": "USA, 1992"
+   }
+  },
+  {
+   "say": "A big can cost 99 cents.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "prop": {
+       "emoji": "cup-with-straw",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "coin",
+      "x": 820,
+      "y": 1050,
+      "size": 240,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then everything else got more expensive.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 360,
+      "prop": {
+       "emoji": "receipt",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-increasing",
+      "x": 820,
+      "y": 1040,
+      "size": 300,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "PRICES UP"
+   }
+  },
+  {
+   "say": "Aluminum. Sugar. Gas. Rent.",
+   "visual": {
+    "type": "list",
+    "title": "Costs",
+    "items": [
+     {
+      "emoji": "canned-food",
+      "text": "Aluminum"
+     },
+     {
+      "emoji": "candy",
+      "text": "Sugar"
+     },
+     {
+      "emoji": "fuel-pump",
+      "text": "Gas"
+     },
+     {
+      "emoji": "house",
+      "text": "Rent"
+     }
+    ],
+    "background": "warehouse"
+   }
+  },
+  {
+   "say": "\"So raise the price,\" everyone said.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 250,
+      "color": "#9fe0c8",
+      "talk": true
+     },
+     {
+      "pose": "point",
+      "x": 480,
+      "color": "#9fe0c8"
+     },
+     {
+      "pose": "stand",
+      "x": 820,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "\"No,\" said the founder, Don Vultaggio.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "IDEA",
+    "sign": "Raise the price",
+    "stamp": "NO",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "\"We're successful. We're debt-free.\"",
+   "visual": {
+    "type": "document",
+    "title": "Don Vultaggio",
+    "text": "We're successful, we're debt-free, we own everything.",
+    "highlight": [
+     "debt-free"
+    ],
+    "footer": "TODAY interview, 2022",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Why charge more to people struggling with rent?",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 340,
+      "prop": {
+       "emoji": "receipt",
+       "size": 200
+      }
+     },
+     {
+      "pose": "stand",
+      "x": 760,
+      "face": "left",
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "cup-with-straw",
+       "size": 200
+      },
+      "talk": true
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": true
+   }
+  },
+  {
+   "say": "The company says it doesn't advertise.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 800,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "prohibited",
+      "x": 800,
+      "y": 1030,
+      "size": 340,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "The can is the ad.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 340,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cup-with-straw",
+      "x": 800,
+      "y": 1020,
+      "size": 380,
+      "enter": "drop",
+      "motion": "pulse"
+     }
+    ],
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "And the price is the slogan.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 200,
+      "walk_to": 640,
+      "prop": {
+       "emoji": "cup-with-straw",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "99¢"
+   }
+  },
+  {
+   "say": "The can did shrink: 23 ounces to 22.",
+   "visual": {
+    "type": "chart",
+    "title": "Can size",
+    "unit": " oz",
+    "bars": [
+     {
+      "label": "Before",
+      "value": 23
+     },
+     {
+      "label": "Now",
+      "value": 22
+     }
+    ],
+    "background": "warehouse"
+   }
+  },
+  {
+   "say": "But the 99 cents stayed.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 400
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "coin",
+      "x": 820,
+      "y": 1040,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? A price can be a promise.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 820,
+      "y": 1040,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Break it once and it's just a number.",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 340
+     },
+     {
+      "pose": "sad",
+      "x": 760,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "broken-heart",
+      "x": 550,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Which is exactly why",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "prop": {
+       "emoji": "cup-with-straw",
+       "size": 230
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "coin",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Why AriZona tea is still 99¢ 🥤",
+ "caption": "Why AriZona tea is still 99¢ 🥤\n\nAriZona launched in 1992 at 99 cents a can and prints the price on the can. Founder Don Vultaggio says the company is debt-free, doesn't advertise and won't raise it for now; the can did go from 23 to 22 oz. Stores can still set their own prices. Source: TODAY interview (2022); Fortune (June 2024).\n\nWould you pay $2 for it? 👇",
+ "hashtags": [
+  "#marketing",
+  "#pricing",
+  "#business"
+ ]
+}

@@ -1,0 +1,561 @@
+{
+ "pillar": "laws",
+ "topic": "Switzerland: guinea pigs may not be kept alone (2008 ordinance) and the rent-a-guinea-pig service",
+ "template": "T2",
+ "hook_type": "prohibición/ley",
+ "hook_text": "One *guinea pig* is illegal here",
+ "scenes": [
+  {
+   "say": "In Switzerland, keeping one guinea pig is illegal.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     8.2,
+     46.8
+    ],
+    "zoom": 48,
+    "countries": [
+     {
+      "name": "Switzerland",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       8.2,
+       46.8
+      ],
+      "emoji": "hamster",
+      "size": 250,
+      "label": "Just one?",
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      10,
+      50
+     ],
+     "zoom": 6
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25,
+      "prop": {
+       "emoji": "hamster",
+       "size": 120
+      }
+     }
+    ]
+   }
+  },
+  {
+   "say": "You need at least two.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 360,
+      "mood": "happy",
+      "prop": {
+       "emoji": "hamster",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hamster",
+      "x": 800,
+      "y": 1250,
+      "size": 260,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Most people think that's a joke.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 330,
+      "mood": "happy"
+     },
+     {
+      "pose": "point",
+      "x": 760,
+      "face": "left",
+      "mood": "happy",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "It's not. Look at the rulebook.",
+   "visual": {
+    "type": "document",
+    "title": "Swiss Animal Protection Ordinance",
+    "text": "Guinea pigs must be kept in groups of at least two animals.",
+    "highlight": [
+     "at least two animals"
+    ],
+    "footer": "In force since September 2008",
+    "style": "modern",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Since 2008, Swiss law calls them social animals.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hamster",
+      "x": 760,
+      "y": 1150,
+      "size": 220,
+      "enter": "pop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "hamster",
+      "x": 930,
+      "y": 1200,
+      "size": 180,
+      "enter": "right",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "SINCE 2008"
+   }
+  },
+  {
+   "say": "Too social to live alone.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 360
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hamster",
+      "x": 800,
+      "y": 1250,
+      "size": 240,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Same rule for mice, rats and parrots.",
+   "visual": {
+    "type": "list",
+    "title": "Also pairs",
+    "items": [
+     {
+      "emoji": "mouse",
+      "text": "Mice"
+     },
+     {
+      "emoji": "rat",
+      "text": "Rats"
+     },
+     {
+      "emoji": "parrot",
+      "text": "Parrots"
+     }
+    ],
+    "background": "home"
+   }
+  },
+  {
+   "say": "Cantonal vets run checks and set penalties.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#9ad0ff",
+      "prop": {
+       "emoji": "clipboard",
+       "size": 150
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 760,
+      "face": "left"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "So every owner buys a pair.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "mood": "happy",
+      "prop": {
+       "emoji": "hamster",
+       "size": 140
+      },
+      "walk_to": 520
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hamster",
+      "x": 830,
+      "y": 1200,
+      "size": 220,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "atlas",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "Guinea pigs don't die on the same day.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "actors": [
+     {
+      "emoji": "hamster",
+      "x": 360,
+      "y": 1250,
+      "size": 300,
+      "enter": "pop",
+      "motion": "shake"
+     },
+     {
+      "emoji": "wilted-flower",
+      "x": 760,
+      "y": 1250,
+      "size": 280,
+      "enter": "fade",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "One survives. Now the owner breaks the rule.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 340
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hamster",
+      "x": 780,
+      "y": 1250,
+      "size": 240,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "warning",
+      "x": 780,
+      "y": 920,
+      "size": 200,
+      "enter": "drop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Buy another? The cycle never ends.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 360,
+      "thought": {
+       "emoji": "hamster"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "counterclockwise-arrows-button",
+      "x": 820,
+      "y": 1100,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "You'd own guinea pigs forever.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 300
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hamster",
+      "x": 620,
+      "y": 1300,
+      "size": 180,
+      "enter": "left",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "hamster",
+      "x": 800,
+      "y": 1250,
+      "size": 200,
+      "enter": "right",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "hamster",
+      "x": 950,
+      "y": 1320,
+      "size": 170,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So a breeder near Zurich had an idea.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     8.7,
+     47.3
+    ],
+    "zoom": 160,
+    "countries": [
+     {
+      "name": "Switzerland",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       8.84,
+       47.3
+      ],
+      "emoji": "light-bulb",
+      "size": 230,
+      "label": "Hadlikon",
+      "delay": 0
+     },
+     {
+      "at": [
+       8.54,
+       47.37
+      ],
+      "emoji": "cityscape",
+      "size": 150,
+      "label": "Zurich",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "She rents out guinea pigs as companions.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "hamster",
+       "size": 150
+      }
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "face": "left"
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "whoosh",
+    "callout": "RENT-A-GUINEA-PIG"
+   }
+  },
+  {
+   "say": "A rental friend for a lonely, grieving pet.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "actors": [
+     {
+      "emoji": "hamster",
+      "x": 380,
+      "y": 1250,
+      "size": 300,
+      "enter": "left",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "hamster",
+      "x": 720,
+      "y": 1250,
+      "size": 300,
+      "enter": "right",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "two-hearts",
+      "x": 550,
+      "y": 950,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? The kindest loophole ever written.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hamster",
+      "x": 820,
+      "y": 1250,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Just remember that,",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     8.2,
+     46.8
+    ],
+    "zoom": 20,
+    "countries": [
+     {
+      "name": "Switzerland",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       8.2,
+       46.8
+      ],
+      "emoji": "hamster",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      8.2,
+      46.8
+     ],
+     "zoom": 48
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "Why one guinea pig is illegal here 🐹",
+ "caption": "Why one guinea pig is illegal here 🐹\n\nSwitzerland's Animal Protection Ordinance (in force since September 2008) says guinea pigs must be kept in groups of at least two. So when one dies, breeder Priska Küng near Zurich rents out a companion for the survivor. Source: SWI swissinfo.ch (2008, 2019 fact check); PRI's The World (2011).\n\nSmart law or too much? 👇",
+ "hashtags": [
+  "#weirdlaws",
+  "#switzerland",
+  "#geography"
+ ]
+}

@@ -1,0 +1,521 @@
+{
+ "pillar": "must_know",
+ "topic": "Nintendo: founded 1889 selling hanafuda cards; taxi, instant rice and a vacuum cleaner before its first console in 1977",
+ "template": "T2",
+ "hook_type": "creencia rota",
+ "hook_text": "Nintendo since *1889*",
+ "scenes": [
+  {
+   "say": "Nintendo was selling games in 1889.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "prop": {
+       "emoji": "video-game",
+       "size": 240
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "flower-playing-cards",
+      "x": 800,
+      "y": 1000,
+      "size": 300,
+      "enter": "drop",
+      "motion": "swing",
+      "delay": 0
+     }
+    ],
+    "instant": true,
+    "callout": "1889"
+   }
+  },
+  {
+   "say": "Not video games. Playing cards.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "video-game",
+     "label": "Not this"
+    },
+    "right": {
+     "emoji": "flower-playing-cards",
+     "label": "This"
+    },
+    "background": "wood",
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Most people think Nintendo began with Mario.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 420,
+      "prop": {
+       "emoji": "video-game",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "mushroom"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "television",
+      "x": 840,
+      "y": 1100,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It began in Kyoto, Japan.",
+   "visual": {
+    "type": "map",
+    "country": "Japan",
+    "label": "KYOTO, 1889"
+   }
+  },
+  {
+   "say": "Fusajiro Yamauchi made flower cards by hand.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "flower-playing-cards",
+       "size": 220
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cherry-blossom",
+      "x": 820,
+      "y": 1000,
+      "size": 240,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "HANAFUDA"
+   }
+  },
+  {
+   "say": "For decades, cards were the whole business.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 200,
+      "walk_to": 600,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "package",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "joker",
+      "x": 840,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then in 1956 his great-grandson visited America.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 560,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "luggage",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "airplane",
+      "x": 800,
+      "y": 880,
+      "size": 280,
+      "enter": "left",
+      "motion": "float"
+     }
+    ],
+    "callout": "1956"
+   }
+  },
+  {
+   "say": "He toured the world's biggest card company.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "office-building",
+      "x": 820,
+      "y": 1050,
+      "size": 320,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Its office was tiny. He was shocked.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 420,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "house",
+      "x": 820,
+      "y": 1150,
+      "size": 160,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "THAT'S IT?"
+   }
+  },
+  {
+   "say": "He realized cards had a ceiling.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 440,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "chart-decreasing"
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": true
+   }
+  },
+  {
+   "say": "His next ideas went nowhere.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cross-mark",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "First, a taxi company.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 340,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "taxi",
+      "x": 800,
+      "y": 1080,
+      "size": 340,
+      "enter": "right",
+      "motion": "bounce"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Then instant rice.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "INSTANT RICE",
+    "actors": [
+     {
+      "emoji": "cooked-rice",
+      "x": 540,
+      "y": 1150,
+      "size": 420,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Even a vacuum cleaner.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 360,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "broom",
+       "size": 220
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cross-mark",
+      "x": 820,
+      "y": 1030,
+      "size": 240,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then the company tried toys, then electronics.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 360,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "teddy-bear",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "light-bulb",
+      "x": 820,
+      "y": 1000,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 1977 came its first home console.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "prop": {
+       "emoji": "joystick",
+       "size": 220
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "television",
+      "x": 820,
+      "y": 1080,
+      "size": 300,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "1977",
+    "burst": true
+   }
+  },
+  {
+   "say": "Four years later: Donkey Kong.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 400,
+      "prop": {
+       "emoji": "video-game",
+       "size": 200
+      },
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "gorilla",
+      "x": 820,
+      "y": 1030,
+      "size": 320,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "That's 88 years to find the right game.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 88,
+    "prefix": "",
+    "suffix": " years",
+    "label": "1889 to 1977",
+    "emoji": "hourglass-done",
+    "background": "meeting"
+   }
+  },
+  {
+   "say": "My take? Survive long enough to get lucky.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "four-leaf-clover",
+      "x": 820,
+      "y": 1020,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And long before any of that,",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "flower-playing-cards",
+       "size": 230
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "video-game",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Nintendo is older than you think 🎴",
+ "caption": "Nintendo is older than you think 🎴\n\nNintendo was founded in Kyoto in 1889 to make hanafuda playing cards. In the 1960s it tried a taxi company, instant rice and a vacuum cleaner before its first home console in 1977 and Donkey Kong in 1981. Source: Nintendo company history (nintendo.co.jp); Wikipedia, \"History of Nintendo\".\n\nCards or consoles: which would you have bet on? 👇",
+ "hashtags": [
+  "#business",
+  "#nintendo",
+  "#history"
+ ]
+}

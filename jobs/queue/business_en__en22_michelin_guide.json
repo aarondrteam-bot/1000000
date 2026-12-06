@@ -1,0 +1,561 @@
+{
+ "pillar": "must_know",
+ "topic": "Michelin Guide: a tyre company's free 1900 booklet to make people drive more became the top restaurant award",
+ "template": "T2",
+ "hook_type": "creencia rota",
+ "hook_text": "A *tire company* rates your dinner",
+ "scenes": [
+  {
+   "say": "A tire company decides the world's best restaurants.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "prop": {
+       "emoji": "wheel",
+       "size": 240
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "glowing-star",
+      "x": 800,
+      "y": 1000,
+      "size": 300,
+      "enter": "pop",
+      "motion": "spin",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Yes. That Michelin.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "wheel",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "fork-and-knife-with-plate",
+      "x": 820,
+      "y": 1030,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "In 1900, France had fewer than 3,000 cars.",
+   "visual": {
+    "type": "map",
+    "country": "France",
+    "label": "FRANCE, 1900"
+   }
+  },
+  {
+   "say": "Two brothers were selling tires there.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "wheel",
+       "size": 200
+      }
+     },
+     {
+      "pose": "stand",
+      "x": 740,
+      "color": "#ffd9a0",
+      "face": "left"
+     }
+    ],
+    "actors": [],
+    "callout": "THE MICHELINS"
+   }
+  },
+  {
+   "say": "Few cars meant few tires sold.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-decreasing",
+      "x": 820,
+      "y": 1040,
+      "size": 280,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So they printed a free little guide.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 400,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "closed-book",
+       "size": 220
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "FREE"
+   }
+  },
+  {
+   "say": "Maps, mechanics, hotels, and places to eat.",
+   "visual": {
+    "type": "list",
+    "title": "Inside",
+    "items": [
+     {
+      "emoji": "world-map",
+      "text": "Maps"
+     },
+     {
+      "emoji": "wrench",
+      "text": "Mechanics"
+     },
+     {
+      "emoji": "hotel",
+      "text": "Hotels"
+     },
+     {
+      "emoji": "fork-and-knife",
+      "text": "Restaurants"
+     }
+    ],
+    "background": "wood"
+   }
+  },
+  {
+   "say": "The goal? Make people drive farther.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 200,
+      "walk_to": 620,
+      "prop": {
+       "emoji": "closed-book",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "automobile",
+      "x": 800,
+      "y": 1080,
+      "size": 320,
+      "enter": "left",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They gave it away for twenty years.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 300,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "closed-book",
+       "size": 200
+      }
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "face": "left"
+     }
+    ],
+    "actors": [],
+    "callout": "1900-1920"
+   }
+  },
+  {
+   "say": "More miles meant more worn-out tires.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 360,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "wheel",
+      "x": 700,
+      "y": 1050,
+      "size": 240,
+      "enter": "drop",
+      "motion": "spin"
+     },
+     {
+      "emoji": "money-bag",
+      "x": 900,
+      "y": 1100,
+      "size": 220,
+      "enter": "pop",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": true
+   }
+  },
+  {
+   "say": "One day André Michelin visited a tire shop.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 560,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "wheel",
+      "x": 860,
+      "y": 1100,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "His guides were propping up a workbench.",
+   "visual": {
+    "type": "stick",
+    "background": "warehouse",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 340,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "books",
+      "x": 800,
+      "y": 1150,
+      "size": 300,
+      "enter": "drop",
+      "motion": "shake"
+     },
+     {
+      "emoji": "hammer-and-wrench",
+      "x": 800,
+      "y": 900,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "People only respect what they pay for.",
+   "visual": {
+    "type": "document",
+    "title": "André Michelin",
+    "text": "Man only truly respects what he pays for.",
+    "highlight": [
+     "what he pays for"
+    ],
+    "footer": "Michelin Guide history",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "So he charged seven francs for it.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 360,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "closed-book",
+       "size": 200
+      }
+     },
+     {
+      "pose": "hold",
+      "x": 760,
+      "face": "left",
+      "prop": {
+       "emoji": "coin",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "7 FRANCS"
+   }
+  },
+  {
+   "say": "In 1926 he added a star for fine dining.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "glowing-star",
+      "x": 800,
+      "y": 1000,
+      "size": 320,
+      "enter": "drop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "1926",
+    "burst": "#ffd34d"
+   }
+  },
+  {
+   "say": "By 1931 there were three.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "label": "1931",
+    "actors": [
+     {
+      "emoji": "glowing-star",
+      "x": 280,
+      "y": 1150,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "glowing-star",
+      "x": 540,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "bounce",
+      "delay": 5
+     },
+     {
+      "emoji": "glowing-star",
+      "x": 800,
+      "y": 1150,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce",
+      "delay": 10
+     }
+    ]
+   }
+  },
+  {
+   "say": "Three stars meant \"worth a special journey.\"",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 200,
+      "walk_to": 600,
+      "prop": {
+       "emoji": "luggage",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "automobile",
+      "x": 820,
+      "y": 1080,
+      "size": 300,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "KEEP DRIVING"
+   }
+  },
+  {
+   "say": "My take? It's the greatest ad ever made.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Chefs still cry over it.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 340,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "fork-and-knife",
+       "size": 150
+      }
+     },
+     {
+      "pose": "celebrate",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "glowing-star",
+      "x": 780,
+      "y": 800,
+      "size": 180,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So next time you see three stars, remember:",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "thought": {
+       "emoji": "wheel"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "fork-and-knife-with-plate",
+      "x": 820,
+      "y": 1080,
+      "size": 280,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Michelin stars started as a tire ad 🛞",
+ "caption": "Michelin stars started as a tire ad 🛞\n\nIn 1900 France had fewer than 3,000 cars, so the Michelin brothers gave away nearly 35,000 free guides to get people driving (and wearing out tires). Stars arrived in 1926, the three-star scale in 1931. Source: guide.michelin.com (History of the MICHELIN Guide); Wikipedia, \"Michelin Guide\".\n\nGenius marketing or just luck? 👇",
+ "hashtags": [
+  "#marketing",
+  "#michelin",
+  "#business"
+ ]
+}

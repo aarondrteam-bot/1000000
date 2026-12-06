@@ -46,3 +46,11 @@ Hipótesis 0 vistas: tanda de uploads seguidos + límite diario alcanzado → la
 - Pendientes (ya renderizados en scratchpad/cloud): NovaPrompt dyson, free_shipping, tall · Odd Atlas lesotho, baikonur, russia_zones, vatican, bolivia, gum. Necesitan verificación por teléfono del canal o esperar 24 h.
 - Límite observado sin verificar: ~10-15 subidas/24 h por canal.
 - 6-dic 9:00-9:30: límite liberado. NovaPrompt: Dyson 10:00, Free shipping 13:00, Tall 16:00. Odd Atlas: Lesotho 12:00, Baikonur 15:00, Russia zones 18:00, Vatican 21:00, Bolivia 22:45. Pendiente: Gum (Odd Atlas) mañana. Cupo acordado 8/día NovaPrompt, 5/día Odd Atlas (sin verificar teléfono).
+
+## 6-dic 12:30 — motor v2 + playbook (research/viral_playbook.md)
+- Vistas 6-dic 11:30 (Odd Atlas): 4 vídeos en 1,2K, Kaliningrad 692, Alaska 324, Diomede 94, Llívia 0, Point Roberts 0, Emu 1.
+- Diagnóstico: 1,2K = tanda semilla normal de canal nuevo (mediana vidIQ ~1,3K). Cuello de botella: «se quedan» 22-31 % (hace falta ≥60 %). Los que ganan en el nicho duran 41-81 s, con historia y giro; los nuestros 25 s de datos.
+- Cambios de motor: subtítulos de 3 palabras en mayúsculas con contorno, golpe de zoom + latigazo en cada corte, destello y sacudida en impactos, rayos (`burst`), `sfx: riser` antes del giro, música propia (tools/make_music.py), mascota con boca que habla.
+- Cambios de guion: 40-50 s, plantillas T1-T5, giro explícito, tesis propia, final en bucle sin «follow».
+- Experimento A/B: Gum v2 (atlas17, T1) y Toblerone (en21, T3) frente a los vídeos v1. Métrica: «se quedan» y % medio visto a 48 h.
+- Recomendación de cadencia: 1-2 Shorts/día por canal separados ≥6 h (pendiente de que el usuario lo confirme; el cupo acordado era 8/5).

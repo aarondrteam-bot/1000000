@@ -1,0 +1,482 @@
+{
+ "pillar": "must_know",
+ "topic": "Häagen-Dazs: invented Danish-sounding name from the Bronx (1960); sued Frusen Glädjé in 1980 over the Scandinavian look and lost",
+ "template": "T3",
+ "hook_type": "acusación",
+ "hook_text": "This name means *nothing*",
+ "scenes": [
+  {
+   "say": "Häagen-Dazs is not a real word.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 240
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-question-mark",
+      "x": 800,
+      "y": 1000,
+      "size": 300,
+      "enter": "pop",
+      "motion": "swing",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Not in Danish. Not in any language.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "HÄAGEN-DAZS",
+    "sign": "\"It's a Danish word\"",
+    "stamp": "FALSE",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "You grab a tub because it sounds European.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 620,
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "shopping-cart",
+      "x": 860,
+      "y": 1150,
+      "size": 240,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fancy name, two dots, must be imported.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 460,
+      "thought": {
+       "emoji": "castle"
+      },
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "IMPORTED?"
+   }
+  },
+  {
+   "say": "It was born in the Bronx.",
+   "visual": {
+    "type": "map",
+    "country": "United States of America",
+    "label": "THE BRONX, NEW YORK"
+   }
+  },
+  {
+   "say": "In 1960, Reuben Mattus sold ice cream there.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "soft-ice-cream",
+       "size": 220
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "delivery-truck",
+      "x": 820,
+      "y": 1100,
+      "size": 300,
+      "enter": "right",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "1960"
+   }
+  },
+  {
+   "say": "So he invented a name that sounded Danish.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 360,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "memo",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "light-bulb",
+      "x": 820,
+      "y": 1000,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "And printed a map of Denmark on it.",
+   "visual": {
+    "type": "map",
+    "country": "Denmark",
+    "label": "DENMARK"
+   }
+  },
+  {
+   "say": "Danish doesn't even use those two dots.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "books",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "NO \"Ä\" IN DANISH"
+   }
+  },
+  {
+   "say": "It worked. Shoppers paid premium prices.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 200
+      }
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-with-wings",
+      "x": 540,
+      "y": 880,
+      "size": 220,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": true
+   }
+  },
+  {
+   "say": "In 1980, a rival appeared: Frusen Glädjé.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 880,
+      "walk_to": 520,
+      "face": "left",
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "1980"
+   }
+  },
+  {
+   "say": "Also American. Also dressed up as Scandinavian.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "prop": {
+       "emoji": "soft-ice-cream",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "snowflake",
+      "x": 820,
+      "y": 1000,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Häagen-Dazs sued them for it.",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 320,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "page-facing-up",
+       "size": 170
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 760,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "balance-scale",
+      "x": 540,
+      "y": 880,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And they lost.",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 340,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "hit",
+    "callout": "CASE LOST"
+   }
+  },
+  {
+   "say": "Both brands kept their Nordic costumes.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 200
+      }
+     },
+     {
+      "pose": "hold",
+      "x": 760,
+      "face": "left",
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "soft-ice-cream",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "snowflake",
+      "x": 540,
+      "y": 860,
+      "size": 200,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? A foreign accent is the cheapest luxury.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "crown",
+      "x": 820,
+      "y": 1020,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And it still works on you.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 420,
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 200
+      },
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "television",
+      "x": 840,
+      "y": 1100,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So next time a label sounds imported, remember:",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "prop": {
+       "emoji": "magnifying-glass-tilted-left",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "ice-cream",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Häagen-Dazs is a made-up word 🍨",
+ "caption": "Häagen-Dazs is a made-up word 🍨\n\nReuben Mattus launched it in the Bronx in 1960 with an invented, Danish-sounding name and a map of Denmark on the label. In 1980 the company sued rival Frusen Glädjé over its Scandinavian look, and lost. Source: Wikipedia, \"Häagen-Dazs\" (Häagen-Dazs v. Frusen Glädjé, S.D.N.Y. 1980); Atlas Obscura.\n\nDid you think it was European? 👇",
+ "hashtags": [
+  "#marketing",
+  "#branding",
+  "#psychology"
+ ]
+}
