@@ -1,0 +1,520 @@
+{
+ "pillar": "must_know",
+ "topic": "Guinness World Records: born from Sir Hugh Beaver's 1951 hunting argument, 1,000 free copies for pubs (1955) as Guinness promotion; brewery sold it in 2001",
+ "template": "T3",
+ "hook_type": "dato chocante",
+ "hook_text": "The record book was a *beer* promo",
+ "scenes": [
+  {
+   "say": "Guinness World Records started as a beer promo.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "prop": {
+       "emoji": "open-book",
+       "size": 240
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "beer-mug",
+      "x": 560,
+      "y": 860,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "In 1951, a brewery boss went bird hunting.",
+   "visual": {
+    "type": "actors",
+    "background": "nature",
+    "label": "IRELAND, 1951",
+    "actors": [
+     {
+      "emoji": "bird",
+      "x": 760,
+      "y": 950,
+      "size": 260,
+      "enter": "right",
+      "motion": "float"
+     },
+     {
+      "emoji": "man-office-worker",
+      "x": 320,
+      "y": 1250,
+      "size": 320,
+      "enter": "pop",
+      "motion": "bounce",
+      "delay": 4
+     }
+    ]
+   }
+  },
+  {
+   "say": "He missed a golden plover.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 360,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bird",
+      "x": 820,
+      "y": 880,
+      "size": 240,
+      "enter": "pop",
+      "motion": "walk"
+     }
+    ],
+    "callout": "MISSED"
+   }
+  },
+  {
+   "say": "Then argued: which game bird is Europe's fastest?",
+   "visual": {
+    "type": "actors",
+    "background": "nature",
+    "label": "WHICH IS FASTEST?",
+    "actors": [
+     {
+      "emoji": "bird",
+      "x": 280,
+      "y": 1150,
+      "size": 280,
+      "enter": "left",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "bird",
+      "x": 800,
+      "y": 1150,
+      "size": 280,
+      "enter": "right",
+      "motion": "bounce",
+      "delay": 3
+     },
+     {
+      "emoji": "red-question-mark",
+      "x": 540,
+      "y": 900,
+      "size": 220,
+      "enter": "pop",
+      "motion": "swing",
+      "delay": 8
+     }
+    ]
+   }
+  },
+  {
+   "say": "No book could settle it.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "books",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-question-mark",
+      "x": 820,
+      "y": 1000,
+      "size": 280,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "His name was Sir Hugh Beaver, head of Guinness.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "SIR HUGH BEAVER",
+    "actors": [
+     {
+      "emoji": "beer-mug",
+      "x": 320,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "briefcase",
+      "x": 770,
+      "y": 1180,
+      "size": 260,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "He figured pubs argued like this every night.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 320,
+      "talk": true,
+      "prop": {
+       "emoji": "beer-mug",
+       "size": 160
+      }
+     },
+     {
+      "pose": "angry",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "speech-balloon",
+      "x": 540,
+      "y": 860,
+      "size": 200,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So he hired twin fact-checkers, the McWhirters.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 340,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "magnifying-glass-tilted-left",
+       "size": 200
+      }
+     },
+     {
+      "pose": "hold",
+      "x": 760,
+      "face": "left",
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "memo",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "NORRIS & ROSS",
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "In 1955, they finished a 198-page book.",
+   "visual": {
+    "type": "document",
+    "title": "The Guinness Book of Records",
+    "text": "First edition: 198 pages, bound 27 August 1955",
+    "highlight": [
+     "198 pages"
+    ],
+    "footer": "London, 1955",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "A thousand copies went to pubs for free.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 1000,
+    "prefix": "",
+    "suffix": "",
+    "label": "FREE COPIES FOR PUBS",
+    "emoji": "beer-mug",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": true
+   }
+  },
+  {
+   "say": "The giveaway became Britain's bestseller by Christmas.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "CHRISTMAS 1955",
+    "sign": "The Guinness Book of Records",
+    "stamp": "No. 1 BESTSELLER",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "It has sold over 150 million copies.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "150M+ COPIES",
+    "actors": [
+     {
+      "emoji": "books",
+      "x": 320,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "open-book",
+      "x": 760,
+      "y": 1100,
+      "size": 300,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 4
+     },
+     {
+      "emoji": "globe-showing-europe-africa",
+      "x": 540,
+      "y": 860,
+      "size": 200,
+      "enter": "pop",
+      "motion": "spin",
+      "delay": 8
+     }
+    ]
+   }
+  },
+  {
+   "say": "And the brewery doesn't even own it now.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "beer-mug",
+      "x": 800,
+      "y": 1050,
+      "size": 240,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "prohibited",
+      "x": 800,
+      "y": 1050,
+      "size": 340,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ],
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "It was sold in 2001 for £45.5 million.",
+   "visual": {
+    "type": "document",
+    "title": "Business news",
+    "text": "Guinness World Records sold to Gullane Entertainment for £45.5 million",
+    "highlight": [
+     "£45.5 million"
+    ],
+    "footer": "2001",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Today brands pay it to stage record attempts.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "money-bag",
+       "size": 200
+      }
+     },
+     {
+      "pose": "celebrate",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "trophy",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "UP TO $500,000 (NPR, 2017)"
+   }
+  },
+  {
+   "say": "My take? The best marketing settles an argument.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Useful beats loud, every single time.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 560,
+      "prop": {
+       "emoji": "open-book",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 850,
+      "y": 1050,
+      "size": 240,
+      "enter": "pop",
+      "motion": "shake"
+     },
+     {
+      "emoji": "cross-mark",
+      "x": 850,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 8
+     }
+    ]
+   }
+  },
+  {
+   "say": "So next time someone settles a bar bet, remember:",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 330,
+      "talk": true,
+      "prop": {
+       "emoji": "mobile-phone",
+       "size": 150
+      }
+     },
+     {
+      "pose": "think",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "thought": {
+       "emoji": "beer-mug"
+      }
+     }
+    ],
+    "actors": []
+   }
+  }
+ ],
+ "title": "A beer promo became a record book 🍺",
+ "caption": "A beer promo became a record book 🍺\n\nIn 1951 Guinness boss Sir Hugh Beaver argued over Europe's fastest game bird and found no book with the answer. In 1955 the McWhirter twins wrote a 198-page book, and 1,000 free copies went to pubs to promote Guinness. It topped Britain's bestseller list by Christmas and has sold over 150 million copies; the brewery's owner sold it in 2001 for £45.5 million. Source: Wikipedia, \"Guinness World Records\"; NPR Planet Money (2017).\n\nWhich record would you try to break? 👇",
+ "hashtags": [
+  "#marketing",
+  "#branding",
+  "#business"
+ ]
+}

@@ -1,0 +1,579 @@
+{
+ "pillar": "borders",
+ "topic": "Haskell Free Library and Opera House: built on purpose on the Vermont-Quebec line (1901), and the 2025 US rule that ended free access for Canadians",
+ "template": "T2",
+ "hook_type": "look at the map",
+ "hook_text": "One library, *two countries*",
+ "scenes": [
+  {
+   "say": "This library sits in two countries.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -72.1,
+     45.0
+    ],
+    "zoom": 30,
+    "countries": [
+     {
+      "name": "United States of America",
+      "color": "#9ad0ff"
+     },
+     {
+      "name": "Canada",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -72.1,
+       45.0
+      ],
+      "emoji": "books",
+      "size": 250,
+      "delay": 0,
+      "label": "Haskell Library"
+     }
+    ],
+    "border": [
+     "United States of America",
+     "Canada"
+    ],
+    "from": {
+     "center": [
+      -80,
+      42
+     ],
+     "zoom": 3
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "point",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "The front door is in Vermont.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 250,
+      "walk_to": 480,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "door",
+      "x": 800,
+      "y": 1200,
+      "size": 340,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "VERMONT, USA"
+   }
+  },
+  {
+   "say": "The books are in Quebec.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "door",
+     "label": "Entrance: USA"
+    },
+    "right": {
+     "emoji": "books",
+     "label": "Books: Canada"
+    },
+    "background": "classroom"
+   }
+  },
+  {
+   "say": "A black line on the floor marks the border.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 300,
+      "color": "#9ad0ff"
+     },
+     {
+      "pose": "stand",
+      "x": 800,
+      "face": "left",
+      "color": "#ff6b4a"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "minus",
+      "x": 540,
+      "y": 1600,
+      "size": 300,
+      "enter": "left",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "THE BORDER"
+   }
+  },
+  {
+   "say": "Upstairs, there's an opera house.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "actors": [
+     {
+      "emoji": "performing-arts",
+      "x": 540,
+      "y": 1100,
+      "size": 400,
+      "enter": "drop",
+      "motion": "swing"
+     },
+     {
+      "emoji": "musical-notes",
+      "x": 250,
+      "y": 1450,
+      "size": 180,
+      "enter": "left",
+      "motion": "float",
+      "delay": 6
+     },
+     {
+      "emoji": "musical-notes",
+      "x": 840,
+      "y": 1450,
+      "size": 180,
+      "enter": "right",
+      "motion": "float",
+      "delay": 9
+     }
+    ],
+    "label": "OPERA HOUSE"
+   }
+  },
+  {
+   "say": "The stage is in Canada.",
+   "visual": {
+    "type": "stick",
+    "background": "warm",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 540,
+      "color": "#ff6b4a"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "microphone",
+      "x": 840,
+      "y": 1050,
+      "size": 220,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ],
+    "callout": "STAGE: CANADA"
+   }
+  },
+  {
+   "say": "Part of the audience sits in America.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "microphone",
+     "label": "Stage: Canada"
+    },
+    "right": {
+     "emoji": "chair",
+     "label": "Seats: partly USA"
+    },
+    "background": "warm"
+   }
+  },
+  {
+   "say": "And it's no accident.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "BUILT ON THE BORDER",
+    "sign": "By mistake",
+    "stamp": "FALSE",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "The Haskell family built it here on purpose.",
+   "visual": {
+    "type": "document",
+    "title": "Haskell Free Library and Opera House",
+    "text": "A gift of Martha Stewart Haskell and her son Horace, deliberately built on the international border.",
+    "highlight": [
+     "deliberately built"
+    ],
+    "footer": "Derby Line, Vermont / Stanstead, Quebec (summary)",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Construction began in 1901.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 340,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "hammer",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "classical-building",
+      "x": 800,
+      "y": 1150,
+      "size": 340,
+      "enter": "bottom",
+      "motion": "none"
+     }
+    ],
+    "callout": "1901"
+   }
+  },
+  {
+   "say": "The goal: one library for both towns.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -72.1,
+     45.0
+    ],
+    "zoom": 45,
+    "countries": [
+     {
+      "name": "United States of America",
+      "color": "#9ad0ff"
+     },
+     {
+      "name": "Canada",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -72.1,
+       44.9
+      ],
+      "emoji": "house",
+      "size": 160,
+      "delay": 0,
+      "label": "Derby Line"
+     },
+     {
+      "at": [
+       -72.1,
+       45.1
+      ],
+      "emoji": "house",
+      "size": 160,
+      "delay": 6,
+      "label": "Stanstead"
+     }
+    ],
+    "border": [
+     "United States of America",
+     "Canada"
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "atlas",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "For generations, the line didn't matter.",
+   "visual": {
+    "type": "actors",
+    "background": "classroom",
+    "actors": [
+     {
+      "emoji": "books",
+      "x": 540,
+      "y": 1100,
+      "size": 380,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "hourglass-done",
+      "x": 840,
+      "y": 1450,
+      "size": 180,
+      "enter": "drop",
+      "motion": "spin",
+      "delay": 6
+     }
+    ],
+    "label": "SINCE 1905"
+   }
+  },
+  {
+   "say": "Canadians just walked to the front door.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 220,
+      "walk_to": 560,
+      "color": "#ff6b4a",
+      "mood": "happy",
+      "prop": {
+       "emoji": "open-book",
+       "size": 130
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "door",
+      "x": 860,
+      "y": 1200,
+      "size": 300,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "No customs. No checkpoint.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "customs",
+     "label": "No customs"
+    },
+    "right": {
+     "emoji": "passport-control",
+     "label": "No checkpoint"
+    },
+    "background": "street"
+   }
+  },
+  {
+   "say": "In 2025, the U.S. ended that.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "2025",
+    "sign": "Canadians at the main entrance",
+    "stamp": "ENDED",
+    "background": "water"
+   }
+  },
+  {
+   "say": "Canadians must now clear U.S. customs first.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#9ad0ff",
+      "prop": {
+       "emoji": "identification-card",
+       "size": 130
+      }
+     },
+     {
+      "pose": "sad",
+      "x": 760,
+      "face": "left",
+      "color": "#ff6b4a"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "customs",
+      "x": 540,
+      "y": 880,
+      "size": 200,
+      "enter": "drop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So the library opened a new door, in Canada.",
+   "visual": {
+    "type": "actors",
+    "background": "street",
+    "actors": [
+     {
+      "emoji": "door",
+      "x": 540,
+      "y": 1150,
+      "size": 420,
+      "enter": "drop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "maple-leaf",
+      "x": 840,
+      "y": 850,
+      "size": 200,
+      "enter": "pop",
+      "motion": "swing",
+      "delay": 6
+     }
+    ],
+    "label": "CANADIAN DOOR",
+    "burst": true,
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Same building. Two doors. Two countries.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 300,
+      "color": "#9ad0ff",
+      "prop": {
+       "emoji": "door",
+       "size": 140
+      }
+     },
+     {
+      "pose": "stand",
+      "x": 780,
+      "face": "left",
+      "color": "#ff6b4a",
+      "prop": {
+       "emoji": "door",
+       "size": 140
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "TWO DOORS"
+   }
+  },
+  {
+   "say": "My take? The line was always there. The wall is new.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "brick",
+      "x": 820,
+      "y": 1150,
+      "size": 280,
+      "enter": "drop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Which is strange, because",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -72.1,
+     45.0
+    ],
+    "zoom": 10,
+    "countries": [
+     {
+      "name": "United States of America",
+      "color": "#9ad0ff"
+     },
+     {
+      "name": "Canada",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -72.1,
+       45.0
+      ],
+      "emoji": "books",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "border": [
+     "United States of America",
+     "Canada"
+    ],
+    "from": {
+     "center": [
+      -72.1,
+      45.0
+     ],
+     "zoom": 30
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "The library split by a border 📚",
+ "caption": "The library split by a border 📚\n\nThe Haskell Free Library and Opera House was deliberately built on the line between Derby Line, Vermont, and Stanstead, Quebec; construction began in 1901. The entrance is in the US, the books and the opera stage are in Canada, and a black line marks the border on the floor. In March 2025 the US announced that Canadians could no longer use the main entrance without clearing customs (from October 1, 2025), so the library opened an entrance on the Canadian side. Source: Wikipedia, \"Haskell Free Library and Opera House\"; CBS News.\n\nWould you read in Canada or in the US? 👇",
+ "hashtags": [
+  "#geography",
+  "#borders",
+  "#vermont"
+ ]
+}

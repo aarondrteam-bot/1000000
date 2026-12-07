@@ -1,0 +1,502 @@
+{
+ "pillar": "laws",
+ "topic": "Mount Athos: women barred since the 1046 chrysobull, still Greek law (1953 decree), permits for men, and the cat exception for female animals",
+ "template": "T2",
+ "hook_type": "prohibición/ley",
+ "hook_text": "*No women* since 1046",
+ "scenes": [
+  {
+   "say": "Women are banned from this part of Greece.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     24.2,
+     40.25
+    ],
+    "zoom": 28,
+    "countries": [
+     {
+      "name": "Greece",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       24.2,
+       40.25
+      ],
+      "emoji": "prohibited",
+      "size": 250,
+      "delay": 0,
+      "label": "Mount Athos"
+     }
+    ],
+    "from": {
+     "center": [
+      22,
+      39
+     ],
+     "zoom": 4
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25,
+      "color": "#ffd9a0"
+     }
+    ]
+   }
+  },
+  {
+   "say": "This is Mount Athos.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "snow-capped-mountain",
+      "x": 780,
+      "y": 1150,
+      "size": 360,
+      "enter": "bottom",
+      "motion": "none"
+     }
+    ],
+    "callout": "2,033 M"
+   }
+  },
+  {
+   "say": "A peninsula governed by monks.",
+   "visual": {
+    "type": "actors",
+    "background": "nature",
+    "actors": [
+     {
+      "emoji": "church",
+      "x": 540,
+      "y": 1100,
+      "size": 400,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "prayer-beads",
+      "x": 260,
+      "y": 1450,
+      "size": 200,
+      "enter": "left",
+      "motion": "swing",
+      "delay": 5
+     },
+     {
+      "emoji": "candle",
+      "x": 830,
+      "y": 1450,
+      "size": 200,
+      "enter": "right",
+      "motion": "pulse",
+      "delay": 8
+     }
+    ],
+    "label": "SELF-GOVERNED"
+   }
+  },
+  {
+   "say": "Twenty monasteries. Around 2,000 monks.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 20,
+    "prefix": "",
+    "suffix": "",
+    "label": "monasteries, around 2,000 monks",
+    "emoji": "church",
+    "background": "nature"
+   }
+  },
+  {
+   "say": "An emperor's decree proclaimed the ban in 1046.",
+   "visual": {
+    "type": "document",
+    "title": "Imperial chrysobull",
+    "text": "1046: Emperor Constantine Monomachos officially proclaims the ban on women entering Mount Athos.",
+    "highlight": [
+     "ban on women"
+    ],
+    "footer": "Byzantine Empire, 1046 (summary)",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "And it's still Greek law today.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "MOUNT ATHOS",
+    "sign": "Entry for women",
+    "stamp": "NOT ALLOWED",
+    "background": "water"
+   }
+  },
+  {
+   "say": "Break it, and you risk prison.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#9ad0ff"
+     },
+     {
+      "pose": "shock",
+      "x": 760,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "balance-scale",
+      "x": 540,
+      "y": 900,
+      "size": 220,
+      "enter": "drop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Up to twelve months.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 12,
+    "prefix": "",
+    "suffix": " months",
+    "label": "months in prison, maximum (1953 decree)",
+    "emoji": "locked",
+    "background": "office"
+   }
+  },
+  {
+   "say": "Men need a special permit too.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 360,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "ticket",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "identification-card",
+      "x": 800,
+      "y": 1100,
+      "size": 260,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ],
+    "callout": "PERMIT"
+   }
+  },
+  {
+   "say": "Only ten non-Orthodox visitors get in per day.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "ticket",
+     "label": "100 Orthodox / day"
+    },
+    "right": {
+     "emoji": "ticket",
+     "label": "10 non-Orthodox / day"
+    },
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "atlas",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "The ban covers animals as well.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cow",
+      "x": 780,
+      "y": 1250,
+      "size": 320,
+      "enter": "right",
+      "motion": "walk"
+     },
+     {
+      "emoji": "prohibited",
+      "x": 780,
+      "y": 950,
+      "size": 200,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 8
+     }
+    ]
+   }
+  },
+  {
+   "say": "Female farm animals aren't allowed.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "ALSO BANNED",
+    "sign": "Female domestic animals",
+    "stamp": "TRUE",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "With one exception: cats.",
+   "visual": {
+    "type": "actors",
+    "background": "nature",
+    "actors": [
+     {
+      "emoji": "cat",
+      "x": 540,
+      "y": 1150,
+      "size": 440,
+      "enter": "pop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "check-mark-button",
+      "x": 840,
+      "y": 850,
+      "size": 180,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 6
+     }
+    ],
+    "label": "CATS ALLOWED",
+    "burst": true,
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "The monks need them to catch mice.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 320,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cat",
+      "x": 640,
+      "y": 1400,
+      "size": 240,
+      "enter": "left",
+      "motion": "walk"
+     },
+     {
+      "emoji": "mouse",
+      "x": 900,
+      "y": 1450,
+      "size": 160,
+      "enter": "pop",
+      "motion": "shake",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 2003, the European Parliament asked to lift the ban.",
+   "visual": {
+    "type": "document",
+    "title": "European Parliament resolution",
+    "text": "2003: requests the lifting of the ban on women and girls entering Mount Athos.",
+    "highlight": [
+     "lifting of the ban"
+    ],
+    "footer": "2003 (summary)",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Nothing changed.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 330,
+      "color": "#9ad0ff"
+     },
+     {
+      "pose": "shrug",
+      "x": 760,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 540,
+      "y": 900,
+      "size": 220,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A few women got in anyway, disguised as men.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "actors": [
+     {
+      "emoji": "disguised-face",
+      "x": 540,
+      "y": 1150,
+      "size": 420,
+      "enter": "pop",
+      "motion": "shake"
+     },
+     {
+      "emoji": "sailboat",
+      "x": 840,
+      "y": 1500,
+      "size": 200,
+      "enter": "right",
+      "motion": "float",
+      "delay": 7
+     }
+    ],
+    "label": "1920s - 1930s"
+   }
+  },
+  {
+   "say": "My take? A rule from 1046 that only bends for cats.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cat",
+      "x": 820,
+      "y": 1250,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Which is why, even today,",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     24.2,
+     40.25
+    ],
+    "zoom": 9,
+    "countries": [
+     {
+      "name": "Greece",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       24.2,
+       40.25
+      ],
+      "emoji": "prohibited",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      24.2,
+      40.25
+     ],
+     "zoom": 28
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "Where women have been banned since 1046 ⛪",
+ "caption": "Where women have been banned since 1046 ⛪\n\nMount Athos is a self-governed monastic peninsula in Greece with 20 monasteries and around 2,000 monks. The ban on women (the \"avaton\") was officially proclaimed in a chrysobull of Emperor Constantine Monomachos in 1046, and a 1953 Greek decree punishes entry with up to 12 months in prison. Female domestic animals are barred too, except cats. Only 100 Orthodox and 10 non-Orthodox male visitors are admitted per day. In 2003 the European Parliament asked for the ban to be lifted. Source: Wikipedia, \"Monastic community of Mount Athos\"; Charter of Mount Athos (Legislative Decree 2623/1953).\n\nShould the rule change, yes or no? 👇",
+ "hashtags": [
+  "#geography",
+  "#greece",
+  "#weirdlaws"
+ ]
+}

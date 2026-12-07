@@ -1,0 +1,476 @@
+{
+ "pillar": "must_know",
+ "topic": "Pringles UK VAT case: P&G argued Pringles are not potato crisps (42% potato); High Court agreed in 2008, Court of Appeal reversed in 2009",
+ "template": "T5",
+ "hook_type": "acusación",
+ "hook_text": "Pringles: \"we're *not* crisps\"",
+ "scenes": [
+  {
+   "say": "Pringles swore in court they're not crisps.",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 330,
+      "color": "#ffd9a0",
+      "talk": true,
+      "prop": {
+       "emoji": "potato",
+       "size": 220
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "balance-scale",
+      "x": 560,
+      "y": 860,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "\"Your honor, this is not a potato crisp.\"",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#ffd9a0",
+      "talk": true,
+      "prop": {
+       "emoji": "page-facing-up",
+       "size": 170
+      }
+     },
+     {
+      "pose": "think",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "thought": {
+       "emoji": "potato"
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "\"It's only 42 percent potato.\"",
+   "visual": {
+    "type": "actors",
+    "background": "plain",
+    "label": "42% POTATO",
+    "actors": [
+     {
+      "emoji": "potato",
+      "x": 540,
+      "y": 1150,
+      "size": 420,
+      "enter": "pop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "magnifying-glass-tilted-left",
+      "x": 820,
+      "y": 950,
+      "size": 220,
+      "enter": "right",
+      "motion": "float",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "\"And that shape is not found in nature.\"",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 330,
+      "color": "#ffd9a0",
+      "talk": true
+     },
+     {
+      "pose": "angry",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-question-mark",
+      "x": 550,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Why would a snack brand say that?",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "char": "nova",
+      "thought": {
+       "emoji": "red-question-mark"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "potato",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Because in Britain, most food carries no VAT.",
+   "visual": {
+    "type": "document",
+    "title": "UK VAT rules",
+    "text": "Most food is zero-rated. Exception: potato crisps and similar products made from the potato.",
+    "highlight": [
+     "zero-rated"
+    ],
+    "footer": "VAT Act 1994, Schedule 8",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "But potato crisps paid 17.5 percent.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "potato",
+     "label": "CRISPS 17.5% VAT"
+    },
+    "right": {
+     "emoji": "bread",
+     "label": "MOST FOOD 0% VAT"
+    }
+   }
+  },
+  {
+   "say": "So Procter & Gamble took the taxman to court.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 560,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "briefcase",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "classical-building",
+      "x": 850,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "In 2008, a High Court judge agreed.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "HIGH COURT, 2008",
+    "sign": "Pringles",
+    "stamp": "NOT A CRISP",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Pringles were officially not crisps. Tax free.",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "potato",
+       "size": 170
+      }
+     },
+     {
+      "pose": "sad",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "party-popper",
+      "x": 550,
+      "y": 880,
+      "size": 220,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": true
+   }
+  },
+  {
+   "say": "The taxman appealed, with roughly £100 million at stake.",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "run",
+      "x": 860,
+      "walk_to": 480,
+      "face": "left",
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "page-facing-up",
+       "size": 160
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "pound-banknote",
+      "x": 260,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "≈£100M (REPORTED)",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "In 2009, three appeal judges took one look.",
+   "visual": {
+    "type": "actors",
+    "background": "office",
+    "label": "COURT OF APPEAL, 2009",
+    "actors": [
+     {
+      "emoji": "man-judge",
+      "x": 250,
+      "y": 1150,
+      "size": 260,
+      "enter": "left",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "man-judge",
+      "x": 540,
+      "y": 1150,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce",
+      "delay": 3
+     },
+     {
+      "emoji": "man-judge",
+      "x": 830,
+      "y": 1150,
+      "size": 260,
+      "enter": "right",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "Is it similar to crisps? Made from potato?",
+   "visual": {
+    "type": "document",
+    "title": "Court of Appeal",
+    "text": "The question: are Pringles similar to potato crisps and made from the potato?",
+    "highlight": [
+     "made from the potato"
+    ],
+    "footer": "[2009] EWCA Civ 407, 20 May 2009",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Yes. Pringles are crisps, taxed like the rest.",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 330,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "potato",
+       "size": 170
+      }
+     },
+     {
+      "pose": "celebrate",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [],
+    "callout": "CRISPS AFTER ALL"
+   }
+  },
+  {
+   "say": "My take? Your category is a pricing decision.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "label",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Choose it before a judge does.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "PICK YOUR SHELF",
+    "actors": [
+     {
+      "emoji": "shopping-cart",
+      "x": 320,
+      "y": 1150,
+      "size": 300,
+      "enter": "left",
+      "motion": "walk"
+     },
+     {
+      "emoji": "balance-scale",
+      "x": 770,
+      "y": 1100,
+      "size": 300,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "And the funniest part? To dodge a tax,",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "mood": "happy",
+      "prop": {
+       "emoji": "potato",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-with-wings",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Pringles told a court they're not crisps 🥔",
+ "caption": "Pringles told a court they're not crisps 🥔\n\nIn the UK most food is zero-rated for VAT, but potato crisps were taxed at 17.5%. Procter & Gamble argued Pringles, about 42% potato, were not crisps. The High Court agreed in 2008; the Court of Appeal reversed it on 20 May 2009. Press reports put the tax at stake near £100 million. Source: Revenue & Customs v Procter & Gamble UK [2009] EWCA Civ 407; Wikipedia, \"Pringles\".\n\nCrisp or not a crisp? 👇",
+ "hashtags": [
+  "#business",
+  "#pricing",
+  "#marketing"
+ ]
+}

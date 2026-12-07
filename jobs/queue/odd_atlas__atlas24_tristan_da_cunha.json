@@ -1,0 +1,578 @@
+{
+ "pillar": "comparisons",
+ "topic": "Tristan da Cunha: most remote inhabited island, about 220 people, no airstrip, six days by ship, and the 1961 evacuation they came back from",
+ "template": "T1",
+ "hook_type": "dato chocante",
+ "hook_text": "Nearest neighbors: *1,500 miles*",
+ "scenes": [
+  {
+   "say": "Your nearest neighbors live 1,500 miles away.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -12.28,
+     -37.11
+    ],
+    "zoom": 9,
+    "countries": [
+     {
+      "name": "South Africa",
+      "color": "#ffd9a0"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -12.28,
+       -37.11
+      ],
+      "emoji": "desert-island",
+      "size": 250,
+      "delay": 0,
+      "label": "Tristan da Cunha"
+     }
+    ],
+    "from": {
+     "center": [
+      0,
+      -10
+     ],
+     "zoom": 1.5
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "Welcome to Tristan da Cunha.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 340,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "desert-island",
+      "x": 800,
+      "y": 1200,
+      "size": 340,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A volcano in the middle of the South Atlantic.",
+   "visual": {
+    "type": "actors",
+    "background": "water",
+    "actors": [
+     {
+      "emoji": "volcano",
+      "x": 540,
+      "y": 1100,
+      "size": 420,
+      "enter": "bottom",
+      "motion": "none"
+     },
+     {
+      "emoji": "water-wave",
+      "x": 250,
+      "y": 1500,
+      "size": 220,
+      "enter": "left",
+      "motion": "float",
+      "delay": 5
+     },
+     {
+      "emoji": "water-wave",
+      "x": 840,
+      "y": 1500,
+      "size": 220,
+      "enter": "right",
+      "motion": "float",
+      "delay": 8
+     }
+    ],
+    "label": "SOUTH ATLANTIC"
+   }
+  },
+  {
+   "say": "About 220 people live here.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 220,
+    "prefix": "",
+    "suffix": "",
+    "label": "islanders (Dec 2026)",
+    "emoji": "houses",
+    "background": "nature"
+   }
+  },
+  {
+   "say": "All in one village.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 300,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "stand",
+      "x": 560,
+      "color": "#9ad0ff",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "houses",
+      "x": 860,
+      "y": 1150,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "ONE VILLAGE"
+   }
+  },
+  {
+   "say": "It's called Edinburgh of the Seven Seas.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "THE ONLY SETTLEMENT",
+    "sign": "Edinburgh of the Seven Seas",
+    "stamp": "REAL",
+    "background": "water"
+   }
+  },
+  {
+   "say": "There's no airport. No airstrip at all.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 340
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "airplane",
+      "x": 780,
+      "y": 1000,
+      "size": 300,
+      "enter": "right",
+      "motion": "float"
+     },
+     {
+      "emoji": "prohibited",
+      "x": 780,
+      "y": 1000,
+      "size": 380,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 8
+     }
+    ]
+   }
+  },
+  {
+   "say": "The only way in is by ship.",
+   "visual": {
+    "type": "actors",
+    "background": "water",
+    "actors": [
+     {
+      "emoji": "ship",
+      "x": 540,
+      "y": 1150,
+      "size": 420,
+      "enter": "left",
+      "motion": "float"
+     },
+     {
+      "emoji": "anchor",
+      "x": 840,
+      "y": 1500,
+      "size": 180,
+      "enter": "drop",
+      "motion": "swing",
+      "delay": 8
+     }
+    ],
+    "label": "BY SHIP ONLY"
+   }
+  },
+  {
+   "say": "From Cape Town, that takes about six days.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     3,
+     -36
+    ],
+    "zoom": 5,
+    "countries": [
+     {
+      "name": "South Africa",
+      "color": "#ffd9a0"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       18.42,
+       -33.92
+      ],
+      "emoji": "round-pushpin",
+      "size": 150,
+      "delay": 0,
+      "label": "Cape Town"
+     },
+     {
+      "at": [
+       3,
+       -36
+      ],
+      "emoji": "ship",
+      "size": 200,
+      "delay": 5
+     },
+     {
+      "at": [
+       -12.28,
+       -37.11
+      ],
+      "emoji": "desert-island",
+      "size": 170,
+      "delay": 9,
+      "label": "Tristan"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The nearest inhabited land is Saint Helena.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "compass",
+      "x": 800,
+      "y": 1100,
+      "size": 300,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ],
+    "callout": "2,437 KM"
+   }
+  },
+  {
+   "say": "And that's just another remote island.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -9,
+     -26
+    ],
+    "zoom": 6,
+    "countries": [
+     {
+      "name": "South Africa",
+      "color": "#ffd9a0"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -5.7,
+       -15.95
+      ],
+      "emoji": "desert-island",
+      "size": 190,
+      "delay": 0,
+      "label": "Saint Helena"
+     },
+     {
+      "at": [
+       -12.28,
+       -37.11
+      ],
+      "emoji": "desert-island",
+      "size": 190,
+      "delay": 6,
+      "label": "Tristan"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "atlas",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "In 1961, the volcano erupted.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "actors": [
+     {
+      "emoji": "volcano",
+      "x": 540,
+      "y": 1150,
+      "size": 440,
+      "enter": "pop",
+      "motion": "shake"
+     },
+     {
+      "emoji": "fire",
+      "x": 540,
+      "y": 800,
+      "size": 220,
+      "enter": "bottom",
+      "motion": "pulse",
+      "delay": 4
+     }
+    ],
+    "label": "OCTOBER 1961",
+    "sfx": "hit",
+    "impact": true
+   }
+  },
+  {
+   "say": "All 264 islanders were evacuated.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 264,
+    "prefix": "",
+    "suffix": "",
+    "label": "people evacuated (1961)",
+    "emoji": "ship",
+    "background": "water"
+   }
+  },
+  {
+   "say": "They ended up in England, in an old air force camp.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 300,
+      "color": "#ffd9a0",
+      "shiver": true
+     },
+     {
+      "pose": "sad",
+      "x": 560,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "tent",
+      "x": 860,
+      "y": 1200,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "ENGLAND"
+   }
+  },
+  {
+   "say": "Two years later, most families sailed back.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -8,
+     5
+    ],
+    "zoom": 2,
+    "countries": [
+     {
+      "name": "United Kingdom",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -1.3,
+       50.8
+      ],
+      "emoji": "round-pushpin",
+      "size": 140,
+      "delay": 0,
+      "label": "England"
+     },
+     {
+      "at": [
+       -10,
+       5
+      ],
+      "emoji": "ship",
+      "size": 200,
+      "delay": 5
+     },
+     {
+      "at": [
+       -12.28,
+       -37.11
+      ],
+      "emoji": "desert-island",
+      "size": 170,
+      "delay": 10,
+      "label": "Tristan"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They chose the edge of the world.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 320,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "celebrate",
+      "x": 580,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "desert-island",
+      "x": 860,
+      "y": 1150,
+      "size": 280,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "burst": true,
+    "sfx": "whoosh",
+    "callout": "1963"
+   }
+  },
+  {
+   "say": "My take? Remote isn't lonely when everyone knows your name.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "people-hugging",
+      "x": 820,
+      "y": 1100,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Which makes sense when",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -12.28,
+     -37.11
+    ],
+    "zoom": 2.5,
+    "countries": [
+     {
+      "name": "South Africa",
+      "color": "#ffd9a0"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -12.28,
+       -37.11
+      ],
+      "emoji": "desert-island",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      -12.28,
+      -37.11
+     ],
+     "zoom": 9
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "The loneliest village on Earth 🌋",
+ "caption": "The loneliest village on Earth 🌋\n\nTristan da Cunha is considered the most remote inhabited place in the world: the nearest inhabited land, Saint Helena, is 2,437 km (about 1,500 mi) away. There is no airstrip; the ship from Cape Town takes about six days. Around 220 islanders live in its only settlement, Edinburgh of the Seven Seas. In October 1961 a volcanic eruption forced all 264 residents to evacuate to England; most families returned in 1963. Source: Wikipedia, \"Tristan da Cunha\"; tristandc.com (official population update).\n\nCould you live there, yes or no? 👇",
+ "hashtags": [
+  "#geography",
+  "#tristandacunha",
+  "#remoteislands"
+ ]
+}

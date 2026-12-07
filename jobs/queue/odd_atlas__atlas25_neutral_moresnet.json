@@ -1,0 +1,524 @@
+{
+ "pillar": "weird_history",
+ "topic": "Neutral Moresnet (1816-1920): 1.4 sq mi nobody owned because of a zinc mine; stateless residents, the 1908 Esperanto state plan, Belgium in 1920",
+ "template": "T1",
+ "hook_type": "dato chocante",
+ "hook_text": "*Nobody* owned this land",
+ "scenes": [
+  {
+   "say": "Nobody owned this land for a century.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     6.01,
+     50.72
+    ],
+    "zoom": 45,
+    "countries": [
+     {
+      "name": "Belgium",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Germany",
+      "color": "#9ad0ff"
+     },
+     {
+      "name": "Netherlands",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       6.01,
+       50.72
+      ],
+      "emoji": "red-question-mark",
+      "size": 250,
+      "delay": 0,
+      "label": "Neutral Moresnet"
+     }
+    ],
+    "from": {
+     "center": [
+      8,
+      50
+     ],
+     "zoom": 4
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "It was called Neutral Moresnet.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "1816 - 1920",
+    "sign": "Neutral Moresnet",
+    "stamp": "NO OWNER",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "Just 1.4 square miles of Europe.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 330
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "world-map",
+      "x": 780,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "3.5 KM²"
+   }
+  },
+  {
+   "say": "In 1816, Europe was redrawing its borders.",
+   "visual": {
+    "type": "document",
+    "title": "Border Treaty of Aachen",
+    "text": "26 June 1816. The disputed district of Moresnet becomes a neutral zone under joint administration.",
+    "highlight": [
+     "neutral zone"
+    ],
+    "footer": "After the Congress of Vienna (summary)",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "The Netherlands and Prussia both wanted this spot.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 280,
+      "color": "#ff6b4a"
+     },
+     {
+      "pose": "angry",
+      "x": 800,
+      "face": "left",
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "round-pushpin",
+      "x": 540,
+      "y": 1000,
+      "size": 220,
+      "enter": "drop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Why? It sat on a rich zinc mine.",
+   "visual": {
+    "type": "actors",
+    "background": "factory",
+    "actors": [
+     {
+      "emoji": "pick",
+      "x": 540,
+      "y": 1100,
+      "size": 380,
+      "enter": "drop",
+      "motion": "swing"
+     },
+     {
+      "emoji": "rock",
+      "x": 280,
+      "y": 1450,
+      "size": 220,
+      "enter": "left",
+      "motion": "none",
+      "delay": 5
+     },
+     {
+      "emoji": "gem-stone",
+      "x": 820,
+      "y": 1450,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 9
+     }
+    ],
+    "label": "ZINC"
+   }
+  },
+  {
+   "say": "Neither side would give it up.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "crown",
+     "label": "Netherlands"
+    },
+    "right": {
+     "emoji": "crown",
+     "label": "Prussia"
+    },
+    "background": "meeting"
+   }
+  },
+  {
+   "say": "So they made it neutral and shared it.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#ff6b4a",
+      "mood": "happy"
+     },
+     {
+      "pose": "stand",
+      "x": 760,
+      "face": "left",
+      "color": "#9ad0ff",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 540,
+      "y": 950,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "SHARED"
+   }
+  },
+  {
+   "say": "It started with just 256 people.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 256,
+    "prefix": "",
+    "suffix": "",
+    "label": "inhabitants (1815)",
+    "emoji": "house",
+    "background": "street"
+   }
+  },
+  {
+   "say": "Taxes were low. No import tariffs.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 340,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "money-bag",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "receipt",
+      "x": 800,
+      "y": 1100,
+      "size": 260,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ],
+    "callout": "LOW TAXES"
+   }
+  },
+  {
+   "say": "So thousands moved in.",
+   "visual": {
+    "type": "actors",
+    "background": "street",
+    "actors": [
+     {
+      "emoji": "houses",
+      "x": 540,
+      "y": 1100,
+      "size": 380,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "person-walking",
+      "x": 240,
+      "y": 1480,
+      "size": 220,
+      "enter": "left",
+      "motion": "walk",
+      "delay": 4
+     },
+     {
+      "emoji": "luggage",
+      "x": 840,
+      "y": 1480,
+      "size": 200,
+      "enter": "right",
+      "motion": "bounce",
+      "delay": 8
+     }
+    ],
+    "label": "THOUSANDS"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "atlas",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "Its residents were considered stateless.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "NATIONALITY",
+    "sign": "Citizen of Neutral Moresnet",
+    "stamp": "STATELESS",
+    "background": "water"
+   }
+  },
+  {
+   "say": "In 1885, the mine ran out.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 340,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "pick",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "rock",
+      "x": 800,
+      "y": 1250,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "1885"
+   }
+  },
+  {
+   "say": "In 1908, locals pitched a new country.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 330,
+      "color": "#3ecf8e",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 780,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "1908"
+   }
+  },
+  {
+   "say": "Its language: Esperanto. Its name: Amikejo.",
+   "visual": {
+    "type": "document",
+    "title": "Amikejo",
+    "text": "Proposed in 1908 by Dr. Wilhelm Molly: an Esperanto-speaking state in Neutral Moresnet.",
+    "highlight": [
+     "Esperanto-speaking state"
+    ],
+    "footer": "Kelmis, 1908 (summary)",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Then World War One arrived.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "actors": [
+     {
+      "emoji": "military-helmet",
+      "x": 540,
+      "y": 1150,
+      "size": 400,
+      "enter": "drop",
+      "motion": "shake"
+     }
+    ],
+    "label": "1914",
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "In 1920, it became part of Belgium.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     6.01,
+     50.72
+    ],
+    "zoom": 14,
+    "countries": [
+     {
+      "name": "Belgium",
+      "color": "#ffd23f",
+      "label": "Belgium"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       6.01,
+       50.72
+      ],
+      "emoji": "round-pushpin",
+      "size": 200,
+      "delay": 0,
+      "label": "Kelmis"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Sharing beat fighting for a hundred years.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 820,
+      "y": 1100,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Not bad for a place where",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     6.01,
+     50.72
+    ],
+    "zoom": 12,
+    "countries": [
+     {
+      "name": "Belgium",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Germany",
+      "color": "#9ad0ff"
+     },
+     {
+      "name": "Netherlands",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       6.01,
+       50.72
+      ],
+      "emoji": "red-question-mark",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      6.01,
+      50.72
+     ],
+     "zoom": 45
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "The country nobody owned ❓",
+ "caption": "The country nobody owned ❓\n\nNeutral Moresnet existed from 1816 to 1920: about 3.5 km² (1.4 sq mi) that the Netherlands (Belgium after 1830) and Prussia shared because neither would give up its zinc mine. It began with 256 inhabitants and grew to thousands, who were considered stateless. The mine was exhausted in 1885; in 1908 Dr. Wilhelm Molly proposed turning it into an Esperanto state called Amikejo. The Treaty of Versailles gave it to Belgium, effective 1920 (today Kelmis). Source: Wikipedia, \"Neutral Moresnet\".\n\nWould you have moved there, yes or no? 👇",
+ "hashtags": [
+  "#geography",
+  "#history",
+  "#borders"
+ ]
+}

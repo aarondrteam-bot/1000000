@@ -1,0 +1,484 @@
+{
+ "pillar": "must_know",
+ "topic": "KFC Japan: 'Kentucky for Christmas' (1974) made fried chicken Japan's Christmas dinner; ex-manager Takeshi Okawara says it began with a lie, KFC Japan disputes it",
+ "template": "T2",
+ "hook_type": "dato chocante",
+ "hook_text": "Japan's Christmas dinner is *KFC*",
+ "scenes": [
+  {
+   "say": "Japan eats KFC for Christmas dinner.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "prop": {
+       "emoji": "poultry-leg",
+       "size": 240
+      },
+      "mood": "happy"
+     },
+     {
+      "pose": "celebrate",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "christmas-tree",
+      "x": 560,
+      "y": 850,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "About 3.6 million families, every year.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 3.6,
+    "prefix": "",
+    "suffix": "M",
+    "label": "FAMILIES (BBC, 2016)",
+    "emoji": "poultry-leg",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "Christmas Eve alone brings nearly five percent of yearly sales.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 600,
+      "prop": {
+       "emoji": "shopping-bags",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-bag",
+      "x": 850,
+      "y": 1100,
+      "size": 260,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "≈5% OF THE YEAR"
+   }
+  },
+  {
+   "say": "It started with one store manager.",
+   "visual": {
+    "type": "actors",
+    "background": "city",
+    "label": "ONE MANAGER",
+    "actors": [
+     {
+      "emoji": "poultry-leg",
+      "x": 320,
+      "y": 1150,
+      "size": 300,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "man-office-worker",
+      "x": 760,
+      "y": 1150,
+      "size": 320,
+      "enter": "right",
+      "motion": "bounce",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 1970, Takeshi Okawara ran Japan's first KFC.",
+   "visual": {
+    "type": "map",
+    "country": "Japan",
+    "label": "NAGOYA, 1970"
+   }
+  },
+  {
+   "say": "The first stores lost money.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-decreasing",
+      "x": 800,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "¥100M LOST"
+   }
+  },
+  {
+   "say": "So he sold a party barrel as Christmas dinner.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "poultry-leg",
+       "size": 200
+      },
+      "mood": "happy",
+      "talk": true
+     },
+     {
+      "pose": "stand",
+      "x": 760,
+      "face": "left",
+      "thought": {
+       "emoji": "santa-claus"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "wrapped-gift",
+      "x": 540,
+      "y": 900,
+      "size": 200,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "In 1974, the ad went national.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "label": "1974",
+    "actors": [
+     {
+      "emoji": "television",
+      "x": 540,
+      "y": 1150,
+      "size": 420,
+      "enter": "pop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "megaphone",
+      "x": 850,
+      "y": 900,
+      "size": 200,
+      "enter": "right",
+      "motion": "swing",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "\"Kentucky for Christmas.\"",
+   "visual": {
+    "type": "document",
+    "title": "KFC Japan",
+    "text": "Kurisumasu ni wa Kentakkii: Kentucky for Christmas",
+    "highlight": [
+     "Kentucky for Christmas"
+    ],
+    "footer": "National campaign, 1974",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": true
+   }
+  },
+  {
+   "say": "In 2018, Okawara said it began with a lie.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 400,
+      "color": "#ffd9a0",
+      "mood": "sad",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "microphone",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "2018 INTERVIEW",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "He told TV viewers the West eats fried chicken at Christmas.",
+   "visual": {
+    "type": "phone",
+    "mode": "chat",
+    "title": "TV reporter",
+    "messages": [
+     {
+      "from": "bot",
+      "text": "Is fried chicken a Western Christmas custom?"
+     },
+     {
+      "from": "user",
+      "text": "Yes."
+     }
+    ],
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "He knew they eat turkey. He said yes anyway.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "turkey"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "poultry-leg",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "KFC Japan disputes his version.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "OKAWARA'S STORY",
+    "sign": "\"It started with my lie\"",
+    "stamp": "DISPUTED",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "The company says a foreign customer suggested it.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#9fe0c8",
+      "talk": true,
+      "prop": {
+       "emoji": "airplane",
+       "size": 150
+      }
+     },
+     {
+      "pose": "think",
+      "x": 770,
+      "face": "left",
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "light-bulb"
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Either way, the tradition stuck.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "EVERY DECEMBER",
+    "actors": [
+     {
+      "emoji": "christmas-tree",
+      "x": 300,
+      "y": 1100,
+      "size": 320,
+      "enter": "pop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "poultry-leg",
+      "x": 760,
+      "y": 1150,
+      "size": 300,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 5
+     },
+     {
+      "emoji": "snowflake",
+      "x": 540,
+      "y": 850,
+      "size": 160,
+      "enter": "top",
+      "motion": "spin",
+      "delay": 8
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Nobody owned Christmas dinner in Japan.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "fork-and-knife-with-plate",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "KFC just claimed the empty slot first.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "run",
+      "x": 200,
+      "walk_to": 640,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "poultry-leg",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "trophy",
+      "x": 860,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And that's why, every single December,",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 420,
+      "mood": "happy",
+      "prop": {
+       "emoji": "poultry-leg",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "christmas-tree",
+      "x": 830,
+      "y": 1080,
+      "size": 320,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Why Japan eats KFC for Christmas 🍗",
+ "caption": "Why Japan eats KFC for Christmas 🍗\n\nKFC Japan's \"Kentucky for Christmas\" campaign went national in 1974, and about 3.6 million families now eat KFC at Christmas (BBC estimate, 2016). In 2018 former manager Takeshi Okawara said he had lied on TV that fried chicken was a Western Christmas custom; KFC Japan disputes his account. Source: Wikipedia, \"KFC in Japan\"; BBC Worklife (2016); Business Insider, \"Household Name\" (2018).\n\nGenius marketing or just a lie? 👇",
+ "hashtags": [
+  "#marketing",
+  "#kfc",
+  "#business"
+ ]
+}

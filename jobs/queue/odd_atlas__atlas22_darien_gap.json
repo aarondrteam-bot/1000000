@@ -1,0 +1,498 @@
+{
+ "pillar": "borders",
+ "topic": "Darién Gap: the 66-mile break in the Pan-American Highway between Yaviza (Panama) and Turbo (Colombia), and why it was never paved",
+ "template": "T1",
+ "hook_type": "imposible",
+ "hook_text": "The road that just *stops*",
+ "scenes": [
+  {
+   "say": "You can't drive from Panama to Colombia.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -77.2,
+     8.1
+    ],
+    "zoom": 40,
+    "countries": [
+     {
+      "name": "Panama",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Colombia",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -77.2,
+       8.1
+      ],
+      "emoji": "stop-sign",
+      "size": 250,
+      "delay": 0,
+      "label": "Darién Gap"
+     }
+    ],
+    "from": {
+     "center": [
+      -85,
+      15
+     ],
+     "zoom": 3
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "The longest road on Earth just stops.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "automobile",
+      "x": 760,
+      "y": 1250,
+      "size": 300,
+      "enter": "left",
+      "motion": "shake"
+     },
+     {
+      "emoji": "stop-sign",
+      "x": 900,
+      "y": 950,
+      "size": 200,
+      "enter": "drop",
+      "motion": "none"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "The Pan-American Highway runs about nineteen thousand miles.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 19000,
+    "prefix": "",
+    "suffix": " mi",
+    "label": "miles of Pan-American Highway (approx.)",
+    "emoji": "motorway",
+    "background": "street"
+   }
+  },
+  {
+   "say": "From Alaska all the way to Argentina.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -80,
+     10
+    ],
+    "zoom": 1.6,
+    "countries": [
+     {
+      "name": "United States of America",
+      "color": "#ffd9a0"
+     },
+     {
+      "name": "Argentina",
+      "color": "#ffd9a0"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -148.3,
+       70.2
+      ],
+      "emoji": "round-pushpin",
+      "size": 150,
+      "delay": 0,
+      "label": "Prudhoe Bay"
+     },
+     {
+      "at": [
+       -68.3,
+       -54.8
+      ],
+      "emoji": "round-pushpin",
+      "size": 150,
+      "delay": 8,
+      "label": "Ushuaia"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Except for sixty-six miles of jungle.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "PAN-AMERICAN HIGHWAY",
+    "sign": "Alaska to Argentina by road",
+    "stamp": "66 MI MISSING",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "The pavement ends in Yaviza, Panama.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -77.69,
+     8.16
+    ],
+    "zoom": 60,
+    "countries": [
+     {
+      "name": "Panama",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Colombia",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -77.69,
+       8.16
+      ],
+      "emoji": "construction",
+      "size": 220,
+      "delay": 0,
+      "label": "Yaviza"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It starts again in Turbo, Colombia.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "motorway",
+      "x": 780,
+      "y": 1200,
+      "size": 320,
+      "enter": "right",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "TURBO, COLOMBIA"
+   }
+  },
+  {
+   "say": "In between: swamp, mountains, and no road.",
+   "visual": {
+    "type": "actors",
+    "background": "nature",
+    "actors": [
+     {
+      "emoji": "mountain",
+      "x": 540,
+      "y": 1050,
+      "size": 380,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "crocodile",
+      "x": 300,
+      "y": 1450,
+      "size": 240,
+      "enter": "left",
+      "motion": "walk",
+      "delay": 6
+     },
+     {
+      "emoji": "mosquito",
+      "x": 820,
+      "y": 1400,
+      "size": 180,
+      "enter": "top",
+      "motion": "shake",
+      "delay": 10
+     }
+    ],
+    "label": "NO ROAD"
+   }
+  },
+  {
+   "say": "In 1960, a Land Rover team tried it.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 250,
+      "walk_to": 450,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "sport-utility-vehicle",
+      "x": 780,
+      "y": 1250,
+      "size": 320,
+      "enter": "left",
+      "motion": "shake"
+     }
+    ],
+    "callout": "1960"
+   }
+  },
+  {
+   "say": "They needed one hundred thirty-six days.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 136,
+    "prefix": "",
+    "suffix": " days",
+    "label": "days to cross (Feb-Jun 1960)",
+    "emoji": "calendar",
+    "background": "nature"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "atlas",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "The road was planned. Then it was blocked.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "DARIÉN HIGHWAY",
+    "sign": "Finish the missing link",
+    "stamp": "BLOCKED",
+    "background": "water"
+   }
+  },
+  {
+   "say": "In 1978, U.S. officials pulled their support.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#9ad0ff"
+     },
+     {
+      "pose": "sad",
+      "x": 760,
+      "face": "left",
+      "color": "#ff6b4a"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cross-mark",
+      "x": 540,
+      "y": 900,
+      "size": 200,
+      "enter": "drop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "1978"
+   }
+  },
+  {
+   "say": "The fear: foot-and-mouth disease spreading north to cattle.",
+   "visual": {
+    "type": "actors",
+    "background": "nature",
+    "actors": [
+     {
+      "emoji": "cow",
+      "x": 540,
+      "y": 1200,
+      "size": 380,
+      "enter": "pop",
+      "motion": "shake"
+     },
+     {
+      "emoji": "microbe",
+      "x": 250,
+      "y": 950,
+      "size": 200,
+      "enter": "left",
+      "motion": "float",
+      "delay": 5
+     },
+     {
+      "emoji": "microbe",
+      "x": 840,
+      "y": 1000,
+      "size": 160,
+      "enter": "right",
+      "motion": "float",
+      "delay": 9
+     }
+    ]
+   }
+  },
+  {
+   "say": "Indigenous groups feared losing their culture too.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 330,
+      "color": "#3ecf8e"
+     },
+     {
+      "pose": "stand",
+      "x": 620,
+      "color": "#ffd23f",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "deciduous-tree",
+      "x": 880,
+      "y": 1150,
+      "size": 300,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Still, in 2023, over half a million people walked through.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 520000,
+    "prefix": "",
+    "suffix": "",
+    "label": "people crossed on foot in 2023 (more than)",
+    "emoji": "backpack",
+    "background": "nature"
+   }
+  },
+  {
+   "say": "My take? Some gaps are doing a job.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "evergreen-tree",
+      "x": 820,
+      "y": 1150,
+      "size": 300,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So your road trip ends here, because",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -77.2,
+     8.1
+    ],
+    "zoom": 8,
+    "countries": [
+     {
+      "name": "Panama",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Colombia",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -77.2,
+       8.1
+      ],
+      "emoji": "stop-sign",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      -77.2,
+      8.1
+     ],
+     "zoom": 40
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "The 66 miles no road crosses 🛑",
+ "caption": "The 66 miles no road crosses 🛑\n\nThe Pan-American Highway runs about 30,000 km (19,000 mi) from Alaska to Argentina, but it breaks for roughly 106 km (66 mi) between Yaviza, Panama, and Turbo, Colombia. A 1960 Land Rover expedition needed 136 days to get through. In 1978 the US Department of Agriculture blocked support for the road over foot-and-mouth disease, and Indigenous groups also opposed it. In 2023 more than 520,000 people crossed on foot. Source: Wikipedia, \"Darién Gap\", \"Pan-American Highway\".\n\nShould the road ever be finished, yes or no? 👇",
+ "hashtags": [
+  "#geography",
+  "#dariengap",
+  "#panamericanhighway"
+ ]
+}

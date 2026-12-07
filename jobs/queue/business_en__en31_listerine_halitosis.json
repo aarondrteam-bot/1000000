@@ -1,0 +1,483 @@
+{
+ "pillar": "must_know",
+ "topic": "Listerine: surgical antiseptic (1879) turned mouthwash; 1920s ads popularized the medical word 'halitosis' (not invented by Listerine: in print since 1874)",
+ "template": "T2",
+ "hook_type": "dato chocante",
+ "hook_text": "Listerine was a *floor cleaner*",
+ "scenes": [
+  {
+   "say": "Listerine was once sold as floor cleaner.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "prop": {
+       "emoji": "broom",
+       "size": 260
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "lotion-bottle",
+      "x": 560,
+      "y": 860,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "And it began as a surgical antiseptic.",
+   "visual": {
+    "type": "actors",
+    "background": "office",
+    "label": "FOR SURGEONS",
+    "actors": [
+     {
+      "emoji": "lotion-bottle",
+      "x": 320,
+      "y": 1150,
+      "size": 300,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "stethoscope",
+      "x": 770,
+      "y": 1150,
+      "size": 280,
+      "enter": "drop",
+      "motion": "swing",
+      "delay": 4
+     }
+    ]
+   }
+  },
+  {
+   "say": "A St. Louis doctor mixed it in 1879.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "test-tube",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "microscope",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "1879"
+   }
+  },
+  {
+   "say": "He named it after surgeon Joseph Lister.",
+   "visual": {
+    "type": "document",
+    "title": "Listerine",
+    "text": "Named in honor of Dr. Joseph Lister, pioneer of antiseptic surgery",
+    "highlight": [
+     "Joseph Lister"
+    ],
+    "footer": "St. Louis, 1879",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "In 1914, it hit stores as a mouthwash.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 600,
+      "prop": {
+       "emoji": "lotion-bottle",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "shopping-cart",
+      "x": 860,
+      "y": 1150,
+      "size": 240,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "1914"
+   }
+  },
+  {
+   "say": "One problem: nobody worried much about bad breath.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "NO PROBLEM = NO SALES",
+    "actors": [
+     {
+      "emoji": "face-exhaling",
+      "x": 320,
+      "y": 1100,
+      "size": 300,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "man-shrugging",
+      "x": 770,
+      "y": 1150,
+      "size": 300,
+      "enter": "right",
+      "motion": "bounce",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "So in the 1920s, the ads found a scarier word.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "light-bulb"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "newspaper",
+      "x": 820,
+      "y": 1100,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "\"Halitosis.\"",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "DOCTORS' WORD FOR BAD BREATH",
+    "sign": "HALITOSIS",
+    "stamp": "SCARY",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "Ads showed Edna: often a bridesmaid, never a bride.",
+   "visual": {
+    "type": "document",
+    "title": "Listerine ad, 1920s",
+    "text": "Often a bridesmaid but never a bride.",
+    "highlight": [
+     "never a bride"
+    ],
+    "footer": "Lambert Pharmacal Company",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "The reason? Her breath. And nobody told her.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 320,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "bouquet",
+       "size": 170
+      }
+     },
+     {
+      "pose": "shrug",
+      "x": 770,
+      "face": "left",
+      "mood": "shock"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "nauseated-face",
+      "x": 540,
+      "y": 860,
+      "size": 200,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": true
+   }
+  },
+  {
+   "say": "Listerine didn't invent the word.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "POPULAR STORY",
+    "sign": "\"Listerine invented halitosis\"",
+    "stamp": "MYTH",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "It's in a medical book from 1874.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "char": "nova",
+      "prop": {
+       "emoji": "open-book",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "books",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "\"THE BREATH\", 1874",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "The ads just made everyone fear it.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "label": "FEAR SELLS",
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 300,
+      "y": 1100,
+      "size": 300,
+      "enter": "left",
+      "motion": "swing"
+     },
+     {
+      "emoji": "face-screaming-in-fear",
+      "x": 770,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "shake",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "Revenue went from $115,000 to over $8 million.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 8,
+    "prefix": "$",
+    "suffix": "M+",
+    "label": "FROM $115,000 (Freakonomics)",
+    "emoji": "money-bag",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "In seven years.",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "money-bag",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "calendar",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "7 YEARS"
+   }
+  },
+  {
+   "say": "My take? They didn't sell mouthwash.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "lotion-bottle",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They sold the fear of being Edna.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 400,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "bouquet",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "ring",
+      "x": 820,
+      "y": 1030,
+      "size": 240,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "prohibited",
+      "x": 820,
+      "y": 1030,
+      "size": 320,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "Which is wild, because a few decades earlier,",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "thought": {
+       "emoji": "broom"
+      },
+      "prop": {
+       "emoji": "lotion-bottle",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "The ad that made you fear bad breath 😷",
+ "caption": "The ad that made you fear bad breath 😷\n\nListerine was created in 1879 as a surgical antiseptic and was later sold as a floor cleaner; it became an over-the-counter mouthwash in 1914. In the 1920s its ads pushed the medical term \"halitosis\" and revenue rose from $115,000 to over $8 million in seven years (Freakonomics; other sources give lower figures). Listerine did not coin the word: it appears in an 1874 book by Dr. Joseph W. Howe. Source: Wikipedia, \"Listerine\"; Kenvue (2024).\n\nWould that ad still work on you? 👇",
+ "hashtags": [
+  "#marketing",
+  "#advertising",
+  "#psychology"
+ ]
+}
