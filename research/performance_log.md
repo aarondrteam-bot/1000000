@@ -54,3 +54,10 @@ Hipótesis 0 vistas: tanda de uploads seguidos + límite diario alcanzado → la
 - Cambios de guion: 40-50 s, plantillas T1-T5, giro explícito, tesis propia, final en bucle sin «follow».
 - Experimento A/B: Gum v2 (atlas17, T1) y Toblerone (en21, T3) frente a los vídeos v1. Métrica: «se quedan» y % medio visto a 48 h.
 - Recomendación de cadencia: 1-2 Shorts/día por canal separados ≥6 h (pendiente de que el usuario lo confirme; el cupo acordado era 8/5).
+
+- 6-dic 13:25: Instagram @novaprompt.emprende vuelve a funcionar (navegador 69b380d4). Subido reel ES «La leche está al fondo del súper» (output/emprendimiento/20261204-093200). Siguiente: 093449, no antes de las 16:30. Máx. 2/día.
+- 6-dic: primer borrador de la serie 3D del pingüino (accounts/batalla, jobs/done batalla__pingu01, output/pruebas_v2/pingu01.mp4). Cuentas de IG/YouTube sin crear.
+- 6-dic 22:40: subido a @novaprompt.emprende el reel ES «McDonald's no vive de las hamburguesas» (output/emprendimiento/20261204-093449). 2/2 del día. Siguiente: 093750, el 7-dic.
+- 7-dic 10:15: subido a @novaprompt.emprende el reel ES «IKEA te hace montar los muebles por esto» (output/emprendimiento/20261204-093750). 1/2 del día. Siguiente: 094017, no antes de las 13:15.
+- 7-dic: YouTube, 13 vídeos v2 subidos. Odd Atlas (5, hoy): Gum v2 13:15, Caprivi 15:30, Whisky War 18:00, Guinea pigs 20:30, Svalbard 22:45. NovaPrompt hoy (4): Toblerone 14:00, Michelin 15:15, Jam 22:45, AriZona 23:15; mañana 8-dic (4): Diamond 13:00, 3 failed products 13:00, Häagen-Dazs 15:00, Nintendo 17:00. La sesión se paró ~9 h a media tarde, por eso 4 pasaron al día 8. Nota técnica: file_upload de Chrome falla con archivos >~5 MB; recomprimir a ~4,5 MB (output/hoy_7dic/s2, crf 27, maxrate 780k). Quedan 3 borradores vacíos «atlas17 gum v2 web» en Odd Atlas (intentos fallidos) por borrar.
+- 7-dic 22:50: subido a @novaprompt.emprende el reel ES «Las palomitas medianas son una trampa» (output/emprendimiento/20261204-094017). 2/2 del día. Siguiente: 133848, el 8-dic.
