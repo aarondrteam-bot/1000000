@@ -1,0 +1,532 @@
+{
+ "pillar": "must_know",
+ "topic": "Febreze: test-marketed 1996 as an odor eliminator and sold poorly because people are used to their own smells; repositioned as a reward after cleaning, relaunched 1998, $230M within a year (Duhigg)",
+ "template": "T2",
+ "hook_type": "creencia rota",
+ "hook_text": "It failed because it *worked*",
+ "scenes": [
+  {
+   "say": "Febreze almost died because it worked.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "lotion-bottle",
+       "size": 240
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "skull",
+      "x": 560,
+      "y": 860,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "P&G had a spray that erased bad smells.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "prop": {
+       "emoji": "test-tube",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "lotion-bottle",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Not covered them. Erased them.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "rose",
+     "label": "PERFUME: COVERS"
+    },
+    "right": {
+     "emoji": "sparkles",
+     "label": "FEBREZE: ERASES"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "In 1996, it hit test markets.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 600,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "lotion-bottle",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "shopping-cart",
+      "x": 860,
+      "y": 1150,
+      "size": 240,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "1996"
+   }
+  },
+  {
+   "say": "And almost nobody bought it.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "NO BUYERS",
+    "actors": [
+     {
+      "emoji": "lotion-bottle",
+      "x": 320,
+      "y": 1150,
+      "size": 300,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "man-shrugging",
+      "x": 770,
+      "y": 1150,
+      "size": 300,
+      "enter": "right",
+      "motion": "bounce",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sales fell month after month.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-decreasing",
+      "x": 800,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "FLOP"
+   }
+  },
+  {
+   "say": "So researchers visited customers at home.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 560,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "memo",
+       "size": 180
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "house",
+      "x": 850,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "One woman lived with nine cats.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "9 CATS",
+    "actors": [
+     {
+      "emoji": "cat",
+      "x": 250,
+      "y": 1150,
+      "size": 240,
+      "enter": "left",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "cat-face",
+      "x": 540,
+      "y": 1100,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce",
+      "delay": 3
+     },
+     {
+      "emoji": "cat",
+      "x": 830,
+      "y": 1150,
+      "size": 240,
+      "enter": "right",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "The smell was overwhelming. She noticed nothing.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "talk": true
+     },
+     {
+      "pose": "shock",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "nauseated-face",
+      "x": 540,
+      "y": 860,
+      "size": 200,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "People can't smell their own homes.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "nose",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "NOSE-BLIND",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "The ones who needed Febreze never knew it.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 400,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "thought": {
+       "emoji": "check-mark-button"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cat",
+      "x": 820,
+      "y": 1100,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So P&G flipped the pitch.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#9fe0c8",
+      "talk": true
+     },
+     {
+      "pose": "think",
+      "x": 770,
+      "face": "left",
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "light-bulb"
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Not a fix for stink. A reward.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "OLD PITCH",
+    "sign": "\"Gets bad smells out\"",
+    "stamp": "REWRITTEN",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "One spray after cleaning, like a mini celebration.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "lotion-bottle",
+       "size": 180
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bed",
+      "x": 820,
+      "y": 1100,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "sparkles",
+      "x": 820,
+      "y": 850,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "Relaunched in 1998, sales doubled in two months.",
+   "visual": {
+    "type": "chart",
+    "title": "Febreze sales after the relaunch",
+    "unit": "x",
+    "bars": [
+     {
+      "label": "Before",
+      "value": 1
+     },
+     {
+      "label": "2 months later",
+      "value": 2
+     }
+    ],
+    "background": "meeting"
+   }
+  },
+  {
+   "say": "A year later: 230 million dollars.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 230,
+    "prefix": "$",
+    "suffix": "M",
+    "label": "IN A YEAR (Duhigg, NYT)",
+    "emoji": "money-bag",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "My take? Don't sell the problem nobody sees.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "eyes",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sell the feeling they already want.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-heart",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Which is funny, because at first,",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "lotion-bottle",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "chart-decreasing"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Febreze flopped because it worked 👃",
+ "caption": "Febreze flopped because it worked 👃\n\nFebreze reached test markets in 1996 and sold poorly: people who live with bad smells stop noticing them. P&G repositioned it as the finishing touch after cleaning; according to Charles Duhigg, sales doubled within two months of the 1998 relaunch and reached $230 million a year later. Wikipedia reports over $1 billion in revenue in 2010. The sales figures come from Duhigg's reporting, not from P&G filings. Source: Charles Duhigg, \"The Power of Habit\" and The New York Times Magazine (2012); Wikipedia, \"Febreze\".\n\nCan you smell your own home? 👇",
+ "hashtags": [
+  "#marketing",
+  "#psychology",
+  "#business"
+ ]
+}

@@ -1,0 +1,569 @@
+{
+ "pillar": "borders",
+ "topic": "Pheasant Island: the Bidasoa river island that is Spanish Feb-Jul and French Aug-Jan (world's smallest condominium), site of the 1659 Treaty of the Pyrenees, closed to visitors",
+ "template": "T2",
+ "hook_type": "look at the map",
+ "hook_text": "Changes country *every 6 months*",
+ "scenes": [
+  {
+   "say": "This island changes country every six months.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -1.765,
+     43.343
+    ],
+    "zoom": 40,
+    "countries": [
+     {
+      "name": "France",
+      "color": "#9ad0ff"
+     },
+     {
+      "name": "Spain",
+      "color": "#ffd23f"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -1.765,
+       43.343
+      ],
+      "emoji": "counterclockwise-arrows-button",
+      "size": 250,
+      "delay": 0,
+      "label": "Pheasant Island"
+     }
+    ],
+    "border": [
+     "France",
+     "Spain"
+    ],
+    "from": {
+     "center": [
+      2,
+      45
+     ],
+     "zoom": 4
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's called Pheasant Island.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "BIDASOA RIVER",
+    "sign": "Pheasant Island",
+    "stamp": "2 OWNERS",
+    "background": "water"
+   }
+  },
+  {
+   "say": "It sits in a river between France and Spain.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "desert-island",
+      "x": 780,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "water-wave",
+      "x": 780,
+      "y": 1480,
+      "size": 220,
+      "enter": "right",
+      "motion": "float",
+      "delay": 6
+     }
+    ],
+    "callout": "BIDASOA RIVER"
+   }
+  },
+  {
+   "say": "About two hundred meters long. Forty wide.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 200,
+    "prefix": "",
+    "suffix": " m",
+    "label": "meters long, about 40 m wide (2018)",
+    "emoji": "desert-island",
+    "background": "water"
+   }
+  },
+  {
+   "say": "Nobody lives there. No pheasants either.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 330,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bird",
+      "x": 780,
+      "y": 1050,
+      "size": 280,
+      "enter": "top",
+      "motion": "float"
+     },
+     {
+      "emoji": "cross-mark",
+      "x": 780,
+      "y": 1380,
+      "size": 200,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 7
+     }
+    ],
+    "callout": "0 RESIDENTS"
+   }
+  },
+  {
+   "say": "In 1659, the two kingdoms made peace here.",
+   "visual": {
+    "type": "document",
+    "title": "Treaty of the Pyrenees",
+    "text": "1659: after 24 conferences on Pheasant Island, France and Spain sign a peace treaty.",
+    "highlight": [
+     "peace treaty"
+    ],
+    "footer": "Pheasant Island, 1659 (summary)",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "A French king even met his Spanish bride here.",
+   "visual": {
+    "type": "stick",
+    "background": "sunset",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#9ad0ff",
+      "mood": "happy"
+     },
+     {
+      "pose": "stand",
+      "x": 760,
+      "color": "#ffd23f",
+      "face": "left",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "crown",
+      "x": 320,
+      "y": 760,
+      "size": 180,
+      "enter": "drop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "ring",
+      "x": 540,
+      "y": 950,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 6
+     }
+    ],
+    "callout": "LOUIS XIV"
+   }
+  },
+  {
+   "say": "Then they agreed to share the island.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 320,
+      "color": "#9ad0ff"
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "color": "#ffd23f",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 540,
+      "y": 950,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "SHARED"
+   }
+  },
+  {
+   "say": "From February to July, it's Spanish.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "calendar",
+     "label": "Feb 1 - Jul 31: Spain"
+    },
+    "right": {
+     "emoji": "calendar",
+     "label": "Aug 1 - Jan 31: France"
+    },
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "From August to January, it's French.",
+   "visual": {
+    "type": "actors",
+    "background": "street",
+    "actors": [
+     {
+      "emoji": "counterclockwise-arrows-button",
+      "x": 540,
+      "y": 1100,
+      "size": 420,
+      "enter": "pop",
+      "motion": "spin"
+     },
+     {
+      "emoji": "spiral-calendar",
+      "x": 260,
+      "y": 1480,
+      "size": 200,
+      "enter": "left",
+      "motion": "bounce",
+      "delay": 5
+     },
+     {
+      "emoji": "spiral-calendar",
+      "x": 830,
+      "y": 1480,
+      "size": 200,
+      "enter": "right",
+      "motion": "bounce",
+      "delay": 8
+     }
+    ],
+    "label": "EVERY 6 MONTHS",
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "mood": "happy",
+      "char": "atlas",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "You're not allowed to visit.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "PHEASANT ISLAND",
+    "sign": "Public access",
+    "stamp": "FORBIDDEN",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "It only opens on rare heritage days.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 330,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "ticket",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "locked",
+      "x": 780,
+      "y": 1100,
+      "size": 300,
+      "enter": "drop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "CLOSED"
+   }
+  },
+  {
+   "say": "Navy crews land every five days to check it.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 250,
+      "color": "#9ad0ff",
+      "walk_to": 430
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "sailboat",
+      "x": 800,
+      "y": 1250,
+      "size": 320,
+      "enter": "right",
+      "motion": "float"
+     },
+     {
+      "emoji": "anchor",
+      "x": 860,
+      "y": 900,
+      "size": 170,
+      "enter": "drop",
+      "motion": "swing",
+      "delay": 7
+     }
+    ],
+    "callout": "EVERY 5 DAYS"
+   }
+  },
+  {
+   "say": "Town workers come twice a year to garden.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 340,
+      "color": "#3ecf8e",
+      "prop": {
+       "emoji": "broom",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "deciduous-tree",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "swing"
+     },
+     {
+      "emoji": "seedling",
+      "x": 620,
+      "y": 1480,
+      "size": 160,
+      "enter": "bottom",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ],
+    "callout": "2X A YEAR"
+   }
+  },
+  {
+   "say": "And the river is slowly eating it away.",
+   "visual": {
+    "type": "actors",
+    "background": "water",
+    "actors": [
+     {
+      "emoji": "desert-island",
+      "x": 540,
+      "y": 1100,
+      "size": 400,
+      "enter": "pop",
+      "motion": "shake"
+     },
+     {
+      "emoji": "water-wave",
+      "x": 250,
+      "y": 1450,
+      "size": 240,
+      "enter": "left",
+      "motion": "float",
+      "delay": 4
+     },
+     {
+      "emoji": "water-wave",
+      "x": 840,
+      "y": 1450,
+      "size": 240,
+      "enter": "right",
+      "motion": "float",
+      "delay": 7
+     }
+    ],
+    "label": "ERODING"
+   }
+  },
+  {
+   "say": "The French side even names a viceroy.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 360,
+      "color": "#9ad0ff",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "crown",
+      "x": 360,
+      "y": 760,
+      "size": 190,
+      "enter": "drop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "scroll",
+      "x": 800,
+      "y": 1150,
+      "size": 260,
+      "enter": "pop",
+      "motion": "swing",
+      "delay": 5
+     }
+    ],
+    "callout": "VICEROY"
+   }
+  },
+  {
+   "say": "My take? The world's most polite custody deal.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 820,
+      "y": 1100,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And it never ends, because",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -1.765,
+     43.343
+    ],
+    "zoom": 9,
+    "countries": [
+     {
+      "name": "France",
+      "color": "#9ad0ff"
+     },
+     {
+      "name": "Spain",
+      "color": "#ffd23f"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -1.765,
+       43.343
+      ],
+      "emoji": "counterclockwise-arrows-button",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "border": [
+     "France",
+     "Spain"
+    ],
+    "from": {
+     "center": [
+      -1.765,
+      43.343
+     ],
+     "zoom": 40
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "The island with two owners 🔄",
+ "caption": "The island with two owners 🔄\n\nPheasant Island sits in the Bidasoa river between Irun (Spain) and Hendaye (France). It is about 200 m long and 40 m wide, uninhabited, and described as the world's smallest condominium: Spain administers it from 1 February to 31 July, France from 1 August to 31 January. The Treaty of the Pyrenees was negotiated here in 1659, and Louis XIV met his future wife, Maria Theresa of Spain, on the island. Public access is forbidden except on occasional heritage open days. Source: Wikipedia, \"Pheasant Island\".\n\nShared island: clever or silly? 👇",
+ "hashtags": [
+  "#geography",
+  "#borders",
+  "#spain"
+ ]
+}

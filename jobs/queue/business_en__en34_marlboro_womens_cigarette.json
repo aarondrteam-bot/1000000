@@ -1,0 +1,480 @@
+{
+ "pillar": "must_know",
+ "topic": "Marlboro: launched 1924 as a women's cigarette ('Mild as May', red tip to hide lipstick), under 1% share; Leo Burnett's 1954 cowboy repositioned it for men; world's best-selling brand by 1972",
+ "template": "T3",
+ "hook_type": "creencia rota",
+ "hook_text": "Marlboro was *for women*",
+ "scenes": [
+  {
+   "say": "Marlboro was a cigarette for women.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "prop": {
+       "emoji": "lipstick",
+       "size": 220
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cowboy-hat-face",
+      "x": 560,
+      "y": 860,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "It launched in 1924 with a soft slogan.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 600,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "shopping-bags",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 860,
+      "y": 1080,
+      "size": 240,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ],
+    "callout": "1924"
+   }
+  },
+  {
+   "say": "\"Mild as May.\"",
+   "visual": {
+    "type": "document",
+    "title": "Marlboro ad, 1920s",
+    "text": "Mild as May.",
+    "highlight": [
+     "Mild as May"
+    ],
+    "footer": "Philip Morris",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "It even had a red tip.",
+   "visual": {
+    "type": "actors",
+    "background": "plain",
+    "label": "RED TIP",
+    "actors": [
+     {
+      "emoji": "lipstick",
+      "x": 540,
+      "y": 1150,
+      "size": 420,
+      "enter": "pop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "magnifying-glass-tilted-left",
+      "x": 820,
+      "y": 950,
+      "size": 220,
+      "enter": "right",
+      "motion": "float",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "To hide lipstick marks.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 400,
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "prop": {
+       "emoji": "lipstick",
+       "size": 180
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "kiss-mark",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Men wouldn't touch it.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 330,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "shrug",
+      "x": 770,
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "prohibited",
+      "x": 550,
+      "y": 880,
+      "size": 220,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Its share? Under one percent of the market.",
+   "visual": {
+    "type": "chart",
+    "title": "US cigarette market",
+    "unit": "%",
+    "bars": [
+     {
+      "label": "Marlboro",
+      "value": 1
+     },
+     {
+      "label": "Everyone else",
+      "value": 99
+     }
+    ],
+    "background": "meeting"
+   }
+  },
+  {
+   "say": "Then the 1950s brought the lung cancer scare.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "newspaper",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "lungs",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "1950s",
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Filters felt safer. But filters were for women.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "woman",
+     "label": "FILTER = FEMININE"
+    },
+    "right": {
+     "emoji": "man",
+     "label": "MEN SAID NO"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "So in 1954, adman Leo Burnett had an idea.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "light-bulb"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "memo",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "LEO BURNETT, 1954"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "He put a rugged cowboy in the ads.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 400,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "horse",
+       "size": 240
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cowboy-hat-face",
+      "x": 820,
+      "y": 1000,
+      "size": 320,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "THE MARLBORO MAN",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Same brand. Brand new gender.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "lipstick",
+     "label": "BEFORE"
+    },
+    "right": {
+     "emoji": "cowboy-hat-face",
+     "label": "AFTER"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Soon, it was America's fourth best seller.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-increasing",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "No. 4 IN THE US (REPORTED)"
+   }
+  },
+  {
+   "say": "By 1972, the world's best-selling cigarette.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "label": "No. 1 WORLDWIDE, 1972",
+    "actors": [
+     {
+      "emoji": "globe-showing-americas",
+      "x": 320,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "spin"
+     },
+     {
+      "emoji": "trophy",
+      "x": 770,
+      "y": 1100,
+      "size": 300,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Products don't have a gender.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "package",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Stories do. Change the story, change the buyer.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova",
+      "prop": {
+       "emoji": "open-book",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "shopping-cart",
+      "x": 830,
+      "y": 1100,
+      "size": 260,
+      "enter": "right",
+      "motion": "walk"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The dark part? Several Marlboro Men died from smoking.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "NICKNAME FOR MARLBORO REDS",
+    "sign": "\"Cowboy killers\"",
+    "stamp": "TRUE",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "And that cowboy only existed because",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "lipstick"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "horse",
+      "x": 830,
+      "y": 1080,
+      "size": 280,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Marlboro was a women's cigarette 🤠",
+ "caption": "Marlboro was a women's cigarette 🤠\n\nPhilip Morris launched Marlboro in 1924 as a women's cigarette with the slogan \"Mild as May\" and a red tip to hide lipstick; it held under 1% of the US market. In 1954 Leo Burnett created the Marlboro Man to sell filters to men, and by 1972 it was the world's best-selling cigarette brand. Early sales figures vary by source, so none are quoted here. Several men who appeared in the ads later died of smoking-related diseases. Source: Wikipedia, \"Marlboro\" and \"Marlboro Man\".\n\nSmartest rebrand ever, or the darkest? 👇",
+ "hashtags": [
+  "#marketing",
+  "#branding",
+  "#advertising"
+ ]
+}

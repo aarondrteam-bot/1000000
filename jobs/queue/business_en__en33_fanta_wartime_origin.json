@@ -1,0 +1,515 @@
+{
+  "pillar": "must_know",
+  "topic": "Fanta: created around 1940 by Coca-Cola's German branch (Max Keith) from whey and apple pomace when the war cut off Coke syrup; discontinued 1949, relaunched with oranges in Naples in 1955",
+  "template": "T2",
+  "hook_type": "dato chocante",
+  "hook_text": "Fanta was born in *wartime Germany*",
+  "scenes": [
+    {
+      "say": "Fanta was invented in wartime Germany.",
+      "visual": {
+        "type": "stick",
+        "background": "factory",
+        "figures": [
+          {
+            "pose": "hold",
+            "x": 330,
+            "color": "#ffd9a0",
+            "prop": {
+              "emoji": "cup-with-straw",
+              "size": 240
+            }
+          },
+          {
+            "pose": "shock",
+            "x": 780,
+            "face": "left",
+            "color": "#9fe0c8"
+          }
+        ],
+        "actors": [
+          {
+            "emoji": "tangerine",
+            "x": 560,
+            "y": 860,
+            "size": 240,
+            "enter": "pop",
+            "motion": "pulse",
+            "delay": 0
+          }
+        ],
+        "instant": true
+      }
+    },
+    {
+      "say": "And it had no orange in it.",
+      "visual": {
+        "type": "actors",
+        "background": "plain",
+        "label": "ZERO ORANGE",
+        "actors": [
+          {
+            "emoji": "tangerine",
+            "x": 540,
+            "y": 1150,
+            "size": 400,
+            "enter": "pop",
+            "motion": "none"
+          },
+          {
+            "emoji": "prohibited",
+            "x": 540,
+            "y": 1150,
+            "size": 520,
+            "enter": "pop",
+            "motion": "pulse",
+            "delay": 5
+          }
+        ]
+      }
+    },
+    {
+      "say": "Around 1940, Coca-Cola's German branch had a problem.",
+      "visual": {
+        "type": "stick",
+        "background": "office",
+        "figures": [
+          {
+            "pose": "think",
+            "x": 400,
+            "color": "#ffd9a0",
+            "thought": {
+              "emoji": "red-question-mark"
+            }
+          }
+        ],
+        "actors": [
+          {
+            "emoji": "office-building",
+            "x": 820,
+            "y": 1080,
+            "size": 280,
+            "enter": "pop",
+            "motion": "none"
+          }
+        ],
+        "callout": "GERMANY, c. 1940"
+      }
+    },
+    {
+      "say": "The war cut off its Coke syrup.",
+      "visual": {
+        "type": "actors",
+        "background": "night",
+        "label": "NO SYRUP",
+        "actors": [
+          {
+            "emoji": "ship",
+            "x": 320,
+            "y": 1150,
+            "size": 320,
+            "enter": "left",
+            "motion": "float"
+          },
+          {
+            "emoji": "cross-mark",
+            "x": 770,
+            "y": 1100,
+            "size": 300,
+            "enter": "pop",
+            "motion": "shake",
+            "delay": 5
+          }
+        ]
+      }
+    },
+    {
+      "say": "No syrup meant no Coke to sell.",
+      "visual": {
+        "type": "stick",
+        "background": "warehouse",
+        "figures": [
+          {
+            "pose": "sad",
+            "x": 380,
+            "color": "#ffd9a0"
+          }
+        ],
+        "actors": [
+          {
+            "emoji": "package",
+            "x": 800,
+            "y": 1100,
+            "size": 260,
+            "enter": "pop",
+            "motion": "none"
+          },
+          {
+            "emoji": "chart-decreasing",
+            "x": 800,
+            "y": 820,
+            "size": 200,
+            "enter": "drop",
+            "motion": "pulse",
+            "delay": 5
+          }
+        ]
+      }
+    },
+    {
+      "say": "So boss Max Keith invented a new drink.",
+      "visual": {
+        "type": "stick",
+        "background": "factory",
+        "figures": [
+          {
+            "pose": "hold",
+            "x": 380,
+            "color": "#ffd9a0",
+            "mood": "happy",
+            "prop": {
+              "emoji": "test-tube",
+              "size": 200
+            }
+          }
+        ],
+        "actors": [
+          {
+            "emoji": "light-bulb",
+            "x": 820,
+            "y": 1050,
+            "size": 260,
+            "enter": "pop",
+            "motion": "pulse"
+          }
+        ],
+        "callout": "MAX KEITH",
+        "sfx": "whoosh"
+      }
+    },
+    {
+      "say": "From whey and apple scraps.",
+      "visual": {
+        "type": "compare",
+        "left": {
+          "emoji": "cheese-wedge",
+          "label": "WHEY"
+        },
+        "right": {
+          "emoji": "red-apple",
+          "label": "APPLE POMACE"
+        },
+        "background": "wood"
+      }
+    },
+    {
+      "say": "He called them the leftovers of leftovers.",
+      "visual": {
+        "type": "stick",
+        "background": "factory",
+        "figures": [
+          {
+            "pose": "shrug",
+            "x": 330,
+            "color": "#ffd9a0",
+            "talk": true
+          },
+          {
+            "pose": "shock",
+            "x": 770,
+            "face": "left",
+            "color": "#9fe0c8"
+          }
+        ],
+        "actors": [
+          {
+            "emoji": "wastebasket",
+            "x": 550,
+            "y": 880,
+            "size": 200,
+            "enter": "pop",
+            "motion": "swing"
+          }
+        ]
+      }
+    },
+    {
+      "say": "He told his team: use your imagination.",
+      "visual": {
+        "type": "stick",
+        "background": "meeting",
+        "figures": [
+          {
+            "pose": "point",
+            "x": 320,
+            "color": "#ffd9a0",
+            "talk": true
+          },
+          {
+            "pose": "think",
+            "x": 770,
+            "face": "left",
+            "color": "#9fe0c8",
+            "thought": {
+              "emoji": "light-bulb"
+            }
+          }
+        ],
+        "actors": []
+      }
+    },
+    {
+      "say": "In German, that's Fantasie. A salesman shouted: Fanta!",
+      "visual": {
+        "type": "document",
+        "title": "The name",
+        "text": "Fantasie: German for imagination. Salesman Joe Knipp answered: \"Fanta!\"",
+        "highlight": [
+          "Fanta!"
+        ],
+        "footer": "Coca-Cola Deutschland",
+        "style": "old",
+        "background": "wood"
+      }
+    },
+    {
+      "say": "By 1943, it sold three million cases.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 3,
+        "prefix": "",
+        "suffix": "M",
+        "label": "CASES SOLD IN GERMANY, 1943",
+        "emoji": "cup-with-straw",
+        "background": "warm"
+      }
+    },
+    {
+      "say": "But here's the twist.",
+      "visual": {
+        "type": "stick",
+        "background": "factory",
+        "figures": [
+          {
+            "pose": "point",
+            "x": 540,
+            "char": "nova",
+            "mood": "happy",
+            "scale": 2.1
+          }
+        ],
+        "actors": [],
+        "burst": true,
+        "sfx": "riser"
+      }
+    },
+    {
+      "say": "After the war, Coca-Cola took the brand back.",
+      "visual": {
+        "type": "stick",
+        "background": "bank",
+        "figures": [
+          {
+            "pose": "walk",
+            "x": 860,
+            "walk_to": 520,
+            "face": "left",
+            "color": "#9fe0c8",
+            "prop": {
+              "emoji": "briefcase",
+              "size": 200
+            }
+          }
+        ],
+        "actors": [
+          {
+            "emoji": "cup-with-straw",
+            "x": 260,
+            "y": 1050,
+            "size": 260,
+            "enter": "pop",
+            "motion": "float"
+          }
+        ],
+        "callout": "BACK TO ATLANTA HQ",
+        "burst": true,
+        "sfx": "hit"
+      }
+    },
+    {
+      "say": "And then stopped making it.",
+      "visual": {
+        "type": "stamp",
+        "sign_title": "FANTA, 1949",
+        "sign": "Original recipe",
+        "stamp": "DISCONTINUED",
+        "background": "bokeh"
+      }
+    },
+    {
+      "say": "In 1955, it returned in Naples, Italy.",
+      "visual": {
+        "type": "stick",
+        "background": "street",
+        "figures": [
+          {
+            "pose": "walk",
+            "x": 180,
+            "walk_to": 600,
+            "mood": "happy",
+            "prop": {
+              "emoji": "cup-with-straw",
+              "size": 200
+            }
+          }
+        ],
+        "actors": [
+          {
+            "emoji": "pizza",
+            "x": 860,
+            "y": 1100,
+            "size": 240,
+            "enter": "pop",
+            "motion": "float"
+          }
+        ],
+        "callout": "NAPLES, 1955"
+      }
+    },
+    {
+      "say": "This time with real local oranges.",
+      "visual": {
+        "type": "actors",
+        "background": "warm",
+        "label": "REAL ORANGES",
+        "actors": [
+          {
+            "emoji": "tangerine",
+            "x": 300,
+            "y": 1150,
+            "size": 300,
+            "enter": "drop",
+            "motion": "bounce"
+          },
+          {
+            "emoji": "tangerine",
+            "x": 560,
+            "y": 1000,
+            "size": 240,
+            "enter": "drop",
+            "motion": "bounce",
+            "delay": 3
+          },
+          {
+            "emoji": "cup-with-straw",
+            "x": 800,
+            "y": 1150,
+            "size": 300,
+            "enter": "pop",
+            "motion": "pulse",
+            "delay": 6
+          }
+        ]
+      }
+    },
+    {
+      "say": "Today it comes in over 200 flavors.",
+      "visual": {
+        "type": "counter",
+        "from": 0,
+        "to": 200,
+        "prefix": "",
+        "suffix": "+",
+        "label": "FLAVORS WORLDWIDE",
+        "emoji": "cup-with-straw",
+        "background": "warm"
+      }
+    },
+    {
+      "say": "My take? A crisis forces your best ideas.",
+      "visual": {
+        "type": "stick",
+        "background": "classroom",
+        "figures": [
+          {
+            "pose": "point",
+            "x": 400,
+            "char": "nova"
+          }
+        ],
+        "actors": [
+          {
+            "emoji": "light-bulb",
+            "x": 820,
+            "y": 1030,
+            "size": 260,
+            "enter": "pop",
+            "motion": "pulse"
+          }
+        ]
+      }
+    },
+    {
+      "say": "No syrup built a second global brand.",
+      "visual": {
+        "type": "stick",
+        "background": "shop",
+        "figures": [
+          {
+            "pose": "celebrate",
+            "x": 380,
+            "color": "#ffd9a0",
+            "prop": {
+              "emoji": "cup-with-straw",
+              "size": 200
+            }
+          }
+        ],
+        "actors": [
+          {
+            "emoji": "globe-showing-europe-africa",
+            "x": 820,
+            "y": 1050,
+            "size": 280,
+            "enter": "pop",
+            "motion": "spin"
+          }
+        ]
+      }
+    },
+    {
+      "say": "All because, in the middle of a war,",
+      "visual": {
+        "type": "stick",
+        "background": "factory",
+        "figures": [
+          {
+            "pose": "think",
+            "x": 400,
+            "thought": {
+              "emoji": "cup-with-straw"
+            }
+          }
+        ],
+        "actors": [
+          {
+            "emoji": "hourglass-done",
+            "x": 830,
+            "y": 1080,
+            "size": 260,
+            "enter": "pop",
+            "motion": "spin"
+          }
+        ]
+      }
+    }
+  ],
+  "title": "Fanta was invented in wartime Germany 🍊",
+  "caption": "Fanta was invented in wartime Germany 🍊\n\nFanta was created around 1940 (Wikipedia gives both 1940 and 1941) by Max Keith, head of Coca-Cola's German subsidiary, after the war cut off Coca-Cola syrup. It was made from whey and apple pomace and sold about 3 million cases in 1943. Production ended in 1949; the orange Fanta sold today began in Naples, Italy, in 1955. The Coca-Cola Company rejects the claim that Fanta was invented by the Nazis. Source: Wikipedia, \"Fanta\"; The Coca-Cola Company; Snopes.\n\nDid you know where Fanta came from? 👇",
+  "hashtags": [
+    "#business",
+    "#fanta",
+    "#history"
+  ]
+}

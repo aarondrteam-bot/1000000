@@ -1,0 +1,446 @@
+{
+ "pillar": "must_know",
+ "topic": "Wrigley: William Wrigley Jr. started in Chicago in 1891 selling soap with free baking powder, then baking powder with free chewing gum; the gum outsold both; Mars bought Wrigley for about $23B in 2008",
+ "template": "T3",
+ "hook_type": "dato chocante",
+ "hook_text": "This gum was a *free gift*",
+ "scenes": [
+  {
+   "say": "Wrigley's gum started as a free gift.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "wrapped-gift",
+       "size": 230
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "candy",
+      "x": 560,
+      "y": 860,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "In 1891, William Wrigley Jr. arrived in Chicago.",
+   "visual": {
+    "type": "map",
+    "country": "United States of America",
+    "label": "CHICAGO, 1891"
+   }
+  },
+  {
+   "say": "With 32 dollars in his pocket.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 32,
+    "prefix": "$",
+    "suffix": "",
+    "label": "TO START A BUSINESS",
+    "emoji": "dollar-banknote",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "His plan: sell soap.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 600,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "soap",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bubbles",
+      "x": 850,
+      "y": 1000,
+      "size": 240,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "WRIGLEY'S SCOURING SOAP"
+   }
+  },
+  {
+   "say": "To move it, he added a free gift.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#ffd9a0",
+      "talk": true,
+      "prop": {
+       "emoji": "soap",
+       "size": 180
+      }
+     },
+     {
+      "pose": "think",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "thought": {
+       "emoji": "wrapped-gift"
+      }
+     }
+    ],
+    "actors": [],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Baking powder with every order.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "FREE BAKING POWDER",
+    "actors": [
+     {
+      "emoji": "soap",
+      "x": 320,
+      "y": 1150,
+      "size": 300,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "canned-food",
+      "x": 770,
+      "y": 1150,
+      "size": 300,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "Customers wanted the baking powder more than the soap.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "canned-food",
+       "size": 190
+      }
+     },
+     {
+      "pose": "sad",
+      "x": 770,
+      "face": "left",
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "soap",
+       "size": 170
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "So he switched. He sold baking powder.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "soap",
+     "label": "OUT: SOAP"
+    },
+    "right": {
+     "emoji": "canned-food",
+     "label": "IN: BAKING POWDER"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "And he added a new free gift.",
+   "visual": {
+    "type": "stick",
+    "background": "warehouse",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "light-bulb"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "wrapped-gift",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Two packs of chewing gum per can.",
+   "visual": {
+    "type": "actors",
+    "background": "plain",
+    "label": "2 FREE PACKS OF GUM",
+    "actors": [
+     {
+      "emoji": "candy",
+      "x": 330,
+      "y": 1150,
+      "size": 300,
+      "enter": "left",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "candy",
+      "x": 750,
+      "y": 1150,
+      "size": 300,
+      "enter": "right",
+      "motion": "bounce",
+      "delay": 4
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "It happened again. People wanted the gum.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "candy",
+       "size": 190
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 770,
+      "face": "left",
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "canned-food",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "THE GIFT WON. AGAIN.",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "So he dropped everything else. Gum only.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "color": "#ffd9a0",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "wastebasket",
+      "x": 820,
+      "y": 1100,
+      "size": 260,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "GUM ONLY"
+   }
+  },
+  {
+   "say": "In 1893 came Juicy Fruit and Spearmint.",
+   "visual": {
+    "type": "document",
+    "title": "Wm. Wrigley Jr. Company",
+    "text": "New chewing gum brands, 1893: Juicy Fruit and Wrigley's Spearmint.",
+    "highlight": [
+     "Juicy Fruit"
+    ],
+    "footer": "Chicago, 1893",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "In 2008, Mars bought Wrigley for 23 billion dollars.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 23,
+    "prefix": "$",
+    "suffix": "B",
+    "label": "ABOUT. MARS BUYS WRIGLEY, 2008",
+    "emoji": "money-bag",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "My take? Watch what customers grab first.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "eyes",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Your real product may be the freebie.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "char": "nova",
+      "mood": "happy",
+      "prop": {
+       "emoji": "wrapped-gift",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "trophy",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "He listened twice. And that's why",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "candy",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "soap"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Wrigley's gum was a free gift 🎁",
+ "caption": "Wrigley's gum was a free gift 🎁\n\nWilliam Wrigley Jr. came to Chicago in 1891 with $32 to sell Wrigley's Scouring Soap, offering baking powder as a premium. He then sold baking powder with two packs of chewing gum per can; the gum outsold it, and he dropped the rest. Juicy Fruit and Spearmint followed in 1893 (sources differ on whether the switch to gum came in 1892 or 1893). Mars announced it would buy Wrigley for about $23 billion in 2008. Source: Wikipedia, \"Wrigley Company\"; Encyclopaedia Britannica, \"William Wrigley, Jr.\".\n\nWhat freebie would you pay for? 👇",
+ "hashtags": [
+  "#business",
+  "#marketing",
+  "#history"
+ ]
+}

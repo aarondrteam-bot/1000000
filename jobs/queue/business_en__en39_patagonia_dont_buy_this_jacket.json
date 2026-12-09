@@ -1,0 +1,517 @@
+{
+ "pillar": "must_know",
+ "topic": "Patagonia 'Don't Buy This Jacket': full-page New York Times ad on Black Friday 2011 asking people to buy less; 2012 sales rose almost a third to $543M (Bloomberg)",
+ "template": "T5",
+ "hook_type": "acusación",
+ "hook_text": "*Don't buy* this jacket",
+ "scenes": [
+  {
+   "say": "Patagonia paid to say: don't buy this.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 330,
+      "color": "#ffd9a0",
+      "talk": true,
+      "prop": {
+       "emoji": "coat",
+       "size": 230
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "prohibited",
+      "x": 560,
+      "y": 860,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Black Friday, 2011. The biggest shopping day.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "run",
+      "x": 180,
+      "walk_to": 620,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "shopping-bags",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "shopping-cart",
+      "x": 860,
+      "y": 1120,
+      "size": 240,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "BLACK FRIDAY, 2011"
+   }
+  },
+  {
+   "say": "Every brand screams: buy more.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "label": "BUY! BUY! BUY!",
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 280,
+      "y": 1100,
+      "size": 300,
+      "enter": "left",
+      "motion": "shake"
+     },
+     {
+      "emoji": "label",
+      "x": 560,
+      "y": 900,
+      "size": 220,
+      "enter": "drop",
+      "motion": "swing",
+      "delay": 3
+     },
+     {
+      "emoji": "megaphone",
+      "x": 820,
+      "y": 1150,
+      "size": 280,
+      "enter": "right",
+      "motion": "shake",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "Patagonia bought a full New York Times page.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "newspaper",
+       "size": 220
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-with-wings",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "FULL-PAGE AD",
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "It showed one of its best-selling fleece jackets.",
+   "visual": {
+    "type": "actors",
+    "background": "plain",
+    "label": "BEST SELLER",
+    "actors": [
+     {
+      "emoji": "coat",
+      "x": 540,
+      "y": 1150,
+      "size": 440,
+      "enter": "pop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "glowing-star",
+      "x": 830,
+      "y": 900,
+      "size": 200,
+      "enter": "pop",
+      "motion": "spin",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "Under four huge words.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 400,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "newspaper",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "red-question-mark"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "eyes",
+      "x": 820,
+      "y": 1050,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "\"Don't buy this jacket.\"",
+   "visual": {
+    "type": "document",
+    "title": "The New York Times, Nov 25, 2011",
+    "text": "DON'T BUY THIS JACKET",
+    "highlight": [
+     "DON'T BUY"
+    ],
+    "footer": "Patagonia, Black Friday ad",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "The ad listed the damage each jacket does.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "color": "#ffd9a0",
+      "talk": true,
+      "prop": {
+       "emoji": "coat",
+       "size": 180
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "memo",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Water used. Carbon emitted. Waste left behind.",
+   "visual": {
+    "type": "list",
+    "title": "One jacket costs",
+    "items": [
+     {
+      "emoji": "droplet",
+      "text": "135 liters of water"
+     },
+     {
+      "emoji": "cloud",
+      "text": "Carbon emissions"
+     },
+     {
+      "emoji": "wastebasket",
+      "text": "2/3 of its weight in waste"
+     }
+    ],
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Its message: buy less, repair more.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "prop": {
+       "emoji": "sewing-needle",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "coat",
+      "x": 820,
+      "y": 1080,
+      "size": 280,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ],
+    "callout": "REPAIR IT"
+   }
+  },
+  {
+   "say": "A company telling customers to stay away.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#ffd9a0",
+      "talk": true
+     },
+     {
+      "pose": "walk",
+      "x": 620,
+      "walk_to": 900,
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "no-entry",
+      "x": 470,
+      "y": 860,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "People bought more. A lot more.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "shopping-bags",
+       "size": 200
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 770,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [],
+    "callout": "SALES WENT UP",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "In 2012, sales rose almost a third.",
+   "visual": {
+    "type": "chart",
+    "title": "Patagonia sales vs 2011",
+    "unit": "%",
+    "bars": [
+     {
+      "label": "2011",
+      "value": 100
+     },
+     {
+      "label": "2012",
+      "value": 130
+     }
+    ],
+    "background": "meeting"
+   }
+  },
+  {
+   "say": "To 543 million dollars, Bloomberg reported.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 543,
+    "prefix": "$",
+    "suffix": "M",
+    "label": "2012 SALES (BLOOMBERG)",
+    "emoji": "money-bag",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "And the company opened 14 new stores.",
+   "visual": {
+    "type": "actors",
+    "background": "city",
+    "label": "+14 STORES",
+    "actors": [
+     {
+      "emoji": "convenience-store",
+      "x": 300,
+      "y": 1150,
+      "size": 300,
+      "enter": "pop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "convenience-store",
+      "x": 760,
+      "y": 1150,
+      "size": 300,
+      "enter": "pop",
+      "motion": "bounce",
+      "delay": 4
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Honesty is the rarest ad there is.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "When everyone shouts buy, trust is what sells.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-heart",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And it worked so well because",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "coat",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "newspaper"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "The ad that said \"don't buy this\" 🧥",
+ "caption": "The ad that said \"don't buy this\" 🧥\n\nOn Black Friday, November 25, 2011, Patagonia ran a full-page New York Times ad headlined \"Don't Buy This Jacket\", listing the environmental cost of one of its best-selling fleeces (135 liters of water, waste equal to two-thirds of its weight) and asking people to buy less and repair more. Bloomberg Businessweek reported that 2012 sales rose almost one-third to $543 million as 14 stores opened, so the ad was not the only cause. Source: Patagonia, \"Don't Buy This Jacket, Black Friday and the New York Times\"; Bloomberg Businessweek (Aug 2013).\n\nHonest message or clever marketing? 👇",
+ "hashtags": [
+  "#marketing",
+  "#patagonia",
+  "#business"
+ ]
+}

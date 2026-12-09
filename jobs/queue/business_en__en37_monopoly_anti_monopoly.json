@@ -1,0 +1,504 @@
+{
+ "pillar": "must_know",
+ "topic": "Monopoly: derived from Lizzie Magie's anti-monopoly 'The Landlord's Game' (patented 1904); Charles Darrow sold it to Parker Brothers in 1935; Magie reportedly got $500",
+ "template": "T5",
+ "hook_type": "acusación",
+ "hook_text": "Monopoly was *anti-monopoly*",
+ "scenes": [
+  {
+   "say": "Monopoly was invented to attack monopolies.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 330,
+      "color": "#9fe0c8",
+      "talk": true,
+      "prop": {
+       "emoji": "game-die",
+       "size": 220
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "top-hat",
+      "x": 560,
+      "y": 860,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "In 1904, Lizzie Magie patented The Landlord's Game.",
+   "visual": {
+    "type": "document",
+    "title": "U.S. Patent 748,626",
+    "text": "Game board. Elizabeth J. Magie. Patented January 5, 1904.",
+    "highlight": [
+     "Elizabeth J. Magie"
+    ],
+    "footer": "The Landlord's Game",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Her goal: show how landlords get rich.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "money-bag",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "houses",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "LANDLORDS WIN"
+   }
+  },
+  {
+   "say": "While their renters go broke.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 380,
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-with-wings",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "RENTERS LOSE"
+   }
+  },
+  {
+   "say": "It was a protest you could play.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "A PROTEST IN A BOX",
+    "actors": [
+     {
+      "emoji": "game-die",
+      "x": 320,
+      "y": 1150,
+      "size": 300,
+      "enter": "drop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "megaphone",
+      "x": 770,
+      "y": 1100,
+      "size": 300,
+      "enter": "right",
+      "motion": "swing",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "For 30 years, people copied it by hand.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 320,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "pencil",
+       "size": 170
+      }
+     },
+     {
+      "pose": "sit",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "game-die",
+      "x": 540,
+      "y": 900,
+      "size": 180,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "HOMEMADE BOARDS"
+   }
+  },
+  {
+   "say": "One of them was Charles Darrow.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "money-bag"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "game-die",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ],
+    "callout": "CHARLES DARROW"
+   }
+  },
+  {
+   "say": "In 1935, he sold it to Parker Brothers.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#ffd9a0",
+      "talk": true,
+      "prop": {
+       "emoji": "package",
+       "size": 200
+      }
+     },
+     {
+      "pose": "celebrate",
+      "x": 770,
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 545,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "1935",
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "As his own invention: Monopoly.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "\"INVENTED BY CHARLES DARROW\"",
+    "sign": "MONOPOLY",
+    "stamp": "MYTH",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "Parker Brothers found Magie's patent.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 380,
+      "prop": {
+       "emoji": "page-facing-up",
+       "size": 180
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "magnifying-glass-tilted-left",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "SHE WAS FIRST",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "And bought it for a reported 500 dollars.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 500,
+    "prefix": "$",
+    "suffix": "",
+    "label": "PAID TO LIZZIE MAGIE (REPORTED)",
+    "emoji": "dollar-banknote",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "Darrow got royalties and the fame.",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "money-bag",
+       "size": 200
+      }
+     },
+     {
+      "pose": "sad",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "crown",
+      "x": 330,
+      "y": 700,
+      "size": 160,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "By 1937, about six million copies were out.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 6,
+    "prefix": "",
+    "suffix": "M",
+    "label": "ABOUT, BY 1937 (TIME ESTIMATE)",
+    "emoji": "game-die",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "Her name vanished for decades.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 400,
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cloud",
+      "x": 820,
+      "y": 900,
+      "size": 280,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "FORGOTTEN"
+   }
+  },
+  {
+   "say": "Until a 1970s lawsuit dug up the truth.",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "color": "#ffd9a0",
+      "talk": true,
+      "prop": {
+       "emoji": "page-facing-up",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "balance-scale",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ],
+    "callout": "ANTI-MONOPOLY CASE"
+   }
+  },
+  {
+   "say": "My take? The best idea doesn't always win.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "light-bulb",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The best story does.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova",
+      "prop": {
+       "emoji": "open-book",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "trophy",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And the irony is perfect, because",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "game-die",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "top-hat"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Monopoly was made to attack monopolies 🎲",
+ "caption": "Monopoly was made to attack monopolies 🎲\n\nLizzie Magie patented The Landlord's Game on January 5, 1904 (U.S. Patent 748,626) to show the harm of land monopolies. Homemade versions spread for decades until Charles Darrow sold his as Monopoly to Parker Brothers in 1935. Magie reportedly received $500 for her patent; sources differ on which of her two patents was sold. Her role resurfaced during Ralph Anspach's Anti-Monopoly lawsuit in the 1970s. Source: Wikipedia, \"Lizzie Magie\" and \"History of Monopoly\"; Mary Pilon, \"The Monopolists\" (Smithsonian excerpt).\n\nWho really deserves the credit? 👇",
+ "hashtags": [
+  "#business",
+  "#history",
+  "#monopoly"
+ ]
+}

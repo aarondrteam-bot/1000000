@@ -1,0 +1,478 @@
+{
+ "pillar": "must_know",
+ "topic": "Huy Fong Sriracha: founded 1980 by refugee David Tran, never advertised, over $150M revenue; Tran never trademarked the word 'sriracha' and calls imitators free advertising",
+ "template": "T2",
+ "hook_type": "cifra absurda",
+ "hook_text": "*Zero ads*, $150 million",
+ "scenes": [
+  {
+   "say": "This sauce never ran a single ad.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "hot-pepper",
+       "size": 240
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 560,
+      "y": 860,
+      "size": 200,
+      "enter": "pop",
+      "motion": "none",
+      "delay": 0
+     },
+     {
+      "emoji": "prohibited",
+      "x": 560,
+      "y": 860,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 3
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "No ads. No marketing budget.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "HUY FONG FOODS",
+    "sign": "Marketing budget",
+    "stamp": "$0",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Yet it sells over 150 million dollars a year.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 150,
+    "prefix": "$",
+    "suffix": "M+",
+    "label": "REVENUE (REPORTED, 2022)",
+    "emoji": "hot-pepper",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "It started with a refugee from Vietnam.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "label": "LEAVING VIETNAM",
+    "actors": [
+     {
+      "emoji": "ship",
+      "x": 540,
+      "y": 1150,
+      "size": 400,
+      "enter": "left",
+      "motion": "float"
+     },
+     {
+      "emoji": "crescent-moon",
+      "x": 830,
+      "y": 850,
+      "size": 180,
+      "enter": "pop",
+      "motion": "none",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "David Tran reached Los Angeles in 1980.",
+   "visual": {
+    "type": "map",
+    "country": "United States of America",
+    "label": "LOS ANGELES, 1980"
+   }
+  },
+  {
+   "say": "Within weeks, he started a hot sauce company.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "hot-pepper",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "jar",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "DAVID TRAN",
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "He named it after his refugee ship: Huey Fong.",
+   "visual": {
+    "type": "document",
+    "title": "Huy Fong Foods",
+    "text": "Named after the Huey Fong, the freighter that carried David Tran out of Vietnam.",
+    "highlight": [
+     "Huey Fong"
+    ],
+    "footer": "Incorporated February 1980",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "The rooster? His Chinese zodiac sign.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "color": "#ffd9a0",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "rooster",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "YEAR OF THE ROOSTER"
+   }
+  },
+  {
+   "say": "Fans spread it by word of mouth.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#9fe0c8",
+      "talk": true,
+      "prop": {
+       "emoji": "hot-pepper",
+       "size": 170
+      }
+     },
+     {
+      "pose": "celebrate",
+      "x": 770,
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "speech-balloon",
+      "x": 545,
+      "y": 860,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "By 2010: 20 million bottles a year.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 20,
+    "prefix": "",
+    "suffix": "M",
+    "label": "BOTTLES IN ONE YEAR (2010)",
+    "emoji": "hot-pepper",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "He never trademarked the word sriracha.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "registered",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "cross-mark",
+      "x": 820,
+      "y": 1050,
+      "size": 340,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ],
+    "callout": "NO TRADEMARK",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Anyone can use it. Even Tabasco does.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "SRIRACHA, BY EVERYONE",
+    "actors": [
+     {
+      "emoji": "jar",
+      "x": 250,
+      "y": 1150,
+      "size": 240,
+      "enter": "left",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "hot-pepper",
+      "x": 540,
+      "y": 1100,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce",
+      "delay": 3
+     },
+     {
+      "emoji": "jar",
+      "x": 830,
+      "y": 1150,
+      "size": 240,
+      "enter": "right",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "He protected only the rooster and the bottle.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "rooster",
+     "label": "LOGO: TRADEMARKED"
+    },
+    "right": {
+     "emoji": "label",
+     "label": "THE NAME: FREE"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Rivals copied the name everywhere.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "run",
+      "x": 860,
+      "walk_to": 480,
+      "face": "left",
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "jar",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "shopping-cart",
+      "x": 260,
+      "y": 1100,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Tran just called it free advertising.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ],
+    "callout": "\"FREE ADVERTISING\""
+   }
+  },
+  {
+   "say": "My take? He let the whole market promote him.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The copycats became his billboard.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "rooster",
+      "x": 820,
+      "y": 1030,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And that's why, to this day,",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "hot-pepper",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "megaphone"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "The hot sauce that never advertised 🌶️",
+ "caption": "The hot sauce that never advertised 🌶️\n\nDavid Tran, a refugee from Vietnam, incorporated Huy Fong Foods in Los Angeles in February 1980 and named it after the Huey Fong, the freighter he left on. The company has never advertised, made 20 million bottles in 2010 and reported over $150 million in revenue as of 2022. Tran never trademarked the word \"sriracha\" (only the rooster logo and bottle) and told the Los Angeles Times that rival srirachas are free advertising. Source: Wikipedia, \"Huy Fong Foods\"; Los Angeles Times (2015); Fortune (2024).\n\nMistake or genius move? 👇",
+ "hashtags": [
+  "#business",
+  "#marketing",
+  "#sriracha"
+ ]
+}

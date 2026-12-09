@@ -1,0 +1,559 @@
+{
+ "pillar": "comparisons",
+ "topic": "Whittier, Alaska: about 270 people, nearly all in the 14-story Begich Towers (1957), reached by road only through a one-lane 2.5-mile tunnel shared with trains that closes at night",
+ "template": "T1",
+ "hook_type": "dato chocante",
+ "hook_text": "A town in *one building*",
+ "scenes": [
+  {
+   "say": "Almost this whole town lives in one building.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -148.68,
+     60.77
+    ],
+    "zoom": 30,
+    "countries": [
+     {
+      "name": "United States of America",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -148.68,
+       60.77
+      ],
+      "emoji": "office-building",
+      "size": 250,
+      "delay": 0,
+      "label": "Whittier"
+     }
+    ],
+    "from": {
+     "center": [
+      -150,
+      62
+     ],
+     "zoom": 3
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "This is Whittier, Alaska.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "snow-capped-mountain",
+      "x": 780,
+      "y": 1100,
+      "size": 340,
+      "enter": "bottom",
+      "motion": "none"
+     },
+     {
+      "emoji": "ship",
+      "x": 780,
+      "y": 1480,
+      "size": 220,
+      "enter": "right",
+      "motion": "float",
+      "delay": 6
+     }
+    ],
+    "callout": "WHITTIER, ALASKA"
+   }
+  },
+  {
+   "say": "About 270 people live here.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 272,
+    "prefix": "",
+    "suffix": "",
+    "label": "residents (2020 census)",
+    "emoji": "houses",
+    "background": "street"
+   }
+  },
+  {
+   "say": "And nearly all of them share fourteen floors.",
+   "visual": {
+    "type": "actors",
+    "background": "street",
+    "actors": [
+     {
+      "emoji": "office-building",
+      "x": 540,
+      "y": 1100,
+      "size": 460,
+      "enter": "bottom",
+      "motion": "none"
+     },
+     {
+      "emoji": "people-hugging",
+      "x": 270,
+      "y": 1480,
+      "size": 200,
+      "enter": "left",
+      "motion": "bounce",
+      "delay": 5
+     },
+     {
+      "emoji": "house",
+      "x": 830,
+      "y": 1480,
+      "size": 190,
+      "enter": "right",
+      "motion": "pulse",
+      "delay": 8
+     }
+    ],
+    "label": "14 FLOORS"
+   }
+  },
+  {
+   "say": "The building is called Begich Towers.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "WHITTIER, ALASKA",
+    "sign": "Begich Towers",
+    "stamp": "HOME",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "The Army finished it in 1957.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 340,
+      "color": "#3ecf8e",
+      "prop": {
+       "emoji": "hammer",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "building-construction",
+      "x": 790,
+      "y": 1150,
+      "size": 330,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "1957"
+   }
+  },
+  {
+   "say": "Inside: a post office and a general store.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "post-office",
+     "label": "Post office"
+    },
+    "right": {
+     "emoji": "convenience-store",
+     "label": "General store"
+    },
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "A laundromat. Even a small church.",
+   "visual": {
+    "type": "actors",
+    "background": "home",
+    "actors": [
+     {
+      "emoji": "church",
+      "x": 540,
+      "y": 1050,
+      "size": 380,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "soap",
+      "x": 270,
+      "y": 1450,
+      "size": 200,
+      "enter": "left",
+      "motion": "bounce",
+      "delay": 5
+     },
+     {
+      "emoji": "basket",
+      "x": 830,
+      "y": 1450,
+      "size": 200,
+      "enter": "right",
+      "motion": "bounce",
+      "delay": 8
+     }
+    ],
+    "label": "ALL INDOORS"
+   }
+  },
+  {
+   "say": "The school connects through a tunnel.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 240,
+      "color": "#ffd23f",
+      "prop": {
+       "emoji": "backpack",
+       "size": 150
+      },
+      "walk_to": 440
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "school",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "SCHOOL TUNNEL"
+   }
+  },
+  {
+   "say": "Kids can reach class without stepping outside.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#ffd23f"
+     },
+     {
+      "pose": "celebrate",
+      "x": 600,
+      "color": "#9ad0ff",
+      "scale": 0.8
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "door",
+      "x": 860,
+      "y": 1200,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It snows about twenty-two feet a year.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 340,
+      "color": "#ffd9a0",
+      "shiver": true,
+      "thought": {
+       "emoji": "snowflake"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cloud-with-snow",
+      "x": 800,
+      "y": 950,
+      "size": 280,
+      "enter": "top",
+      "motion": "float"
+     },
+     {
+      "emoji": "snowman",
+      "x": 800,
+      "y": 1350,
+      "size": 240,
+      "enter": "pop",
+      "motion": "none",
+      "delay": 6
+     }
+    ],
+    "callout": "268 IN / YEAR"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "mood": "happy",
+      "char": "atlas",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "The only road in is a tunnel.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "actors": [
+     {
+      "emoji": "mountain",
+      "x": 540,
+      "y": 1050,
+      "size": 440,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "automobile",
+      "x": 300,
+      "y": 1450,
+      "size": 240,
+      "enter": "left",
+      "motion": "shake",
+      "delay": 5
+     },
+     {
+      "emoji": "right-arrow",
+      "x": 620,
+      "y": 1450,
+      "size": 170,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 9
+     }
+    ],
+    "label": "ONE WAY IN",
+    "sfx": "hit",
+    "impact": true
+   }
+  },
+  {
+   "say": "Two and a half miles. One lane.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 13300,
+    "prefix": "",
+    "suffix": " ft",
+    "label": "feet of tunnel (2.5 mi), one lane",
+    "emoji": "motorway",
+    "background": "night"
+   }
+  },
+  {
+   "say": "Cars share it with trains.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "automobile",
+     "label": "Cars"
+    },
+    "right": {
+     "emoji": "locomotive",
+     "label": "Trains"
+    },
+    "background": "factory"
+   }
+  },
+  {
+   "say": "And it closes every night.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "TUNNEL TO WHITTIER",
+    "sign": "Open overnight",
+    "stamp": "CLOSED",
+    "background": "water"
+   }
+  },
+  {
+   "say": "Miss the last opening, and you're stuck till morning.",
+   "visual": {
+    "type": "stick",
+    "background": "night",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 330,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "key",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "automobile",
+      "x": 780,
+      "y": 1300,
+      "size": 300,
+      "enter": "left",
+      "motion": "shake"
+     },
+     {
+      "emoji": "crescent-moon",
+      "x": 840,
+      "y": 850,
+      "size": 200,
+      "enter": "top",
+      "motion": "float",
+      "delay": 6
+     }
+    ],
+    "callout": "TOO LATE"
+   }
+  },
+  {
+   "say": "It only opened to cars in 2000.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "automobile",
+      "x": 780,
+      "y": 1250,
+      "size": 300,
+      "enter": "left",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "check-mark-button",
+      "x": 860,
+      "y": 900,
+      "size": 170,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 6
+     }
+    ],
+    "callout": "JUNE 2000"
+   }
+  },
+  {
+   "say": "My take? You'd better like your neighbors.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "people-hugging",
+      "x": 820,
+      "y": 1150,
+      "size": 290,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Because in Whittier,",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -148.68,
+     60.77
+    ],
+    "zoom": 7,
+    "countries": [
+     {
+      "name": "United States of America",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -148.68,
+       60.77
+      ],
+      "emoji": "office-building",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      -148.68,
+      60.77
+     ],
+     "zoom": 30
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "The town that lives in one building 🏢",
+ "caption": "The town that lives in one building 🏢\n\nWhittier, Alaska had 272 residents at the 2020 census, and nearly all of them live in Begich Towers, a 14-story building completed in 1957 for the U.S. Army. It holds a post office, a general store, a laundromat and a small church, and a tunnel links it to the school. Whittier averages about 268 inches of snow a year. The only road in is the Anton Anderson Memorial Tunnel: 13,300 ft (2.5 mi), one lane shared with the railroad, opened to cars on June 7, 2000, and closed overnight. Source: Wikipedia, \"Whittier, Alaska\", \"Begich Towers\", \"Portage Glacier Highway\".\n\nCould you live there, yes or no? 👇",
+ "hashtags": [
+  "#geography",
+  "#alaska",
+  "#remoteplaces"
+ ]
+}

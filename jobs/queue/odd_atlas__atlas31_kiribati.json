@@ -1,0 +1,542 @@
+{
+ "pillar": "comparisons",
+ "topic": "Kiribati: the only country with land in all four hemispheres, and how it moved the International Date Line in 1995 so the whole country shares one date (UTC+14, first into 2000)",
+ "template": "T1",
+ "hook_type": "dato chocante",
+ "hook_text": "In *all four* hemispheres",
+ "scenes": [
+  {
+   "say": "This country is in all four hemispheres.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     170,
+     0
+    ],
+    "zoom": 6,
+    "countries": [
+     {
+      "name": "Kiribati",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       173.0,
+       1.4
+      ],
+      "emoji": "desert-island",
+      "size": 250,
+      "delay": 0,
+      "label": "Kiribati"
+     }
+    ],
+    "from": {
+     "center": [
+      150,
+      0
+     ],
+     "zoom": 1.5
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's called Kiribati. You say it Kiribass.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "desert-island",
+      "x": 780,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "\"KIRR-I-BASS\""
+   }
+  },
+  {
+   "say": "Thirty-three islands scattered across the Pacific.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 33,
+    "prefix": "",
+    "suffix": "",
+    "label": "islands: 32 atolls and Banaba",
+    "emoji": "desert-island",
+    "background": "water"
+   }
+  },
+  {
+   "say": "Just 811 square kilometers of land.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 811,
+    "prefix": "",
+    "suffix": " km²",
+    "label": "square kilometers of land (313 sq mi)",
+    "emoji": "palm-tree",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "Spread across ocean the size of the mainland U.S.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "water-wave",
+     "label": "Kiribati's ocean"
+    },
+    "right": {
+     "emoji": "world-map",
+     "label": "Contiguous U.S."
+    },
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "It crosses the equator.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 240,
+      "color": "#ffd9a0",
+      "walk_to": 460
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "up-arrow",
+      "x": 800,
+      "y": 950,
+      "size": 200,
+      "enter": "bottom",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "down-arrow",
+      "x": 800,
+      "y": 1350,
+      "size": 200,
+      "enter": "top",
+      "motion": "bounce",
+      "delay": 5
+     }
+    ],
+    "callout": "EQUATOR"
+   }
+  },
+  {
+   "say": "And the 180th meridian.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "left-arrow",
+      "x": 660,
+      "y": 1150,
+      "size": 200,
+      "enter": "right",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "right-arrow",
+      "x": 900,
+      "y": 1150,
+      "size": 200,
+      "enter": "left",
+      "motion": "bounce",
+      "delay": 5
+     }
+    ],
+    "callout": "180°"
+   }
+  },
+  {
+   "say": "North, south, east, west. All four.",
+   "visual": {
+    "type": "list",
+    "title": "All four hemispheres",
+    "items": [
+     {
+      "emoji": "up-arrow",
+      "text": "North"
+     },
+     {
+      "emoji": "down-arrow",
+      "text": "South"
+     },
+     {
+      "emoji": "right-arrow",
+      "text": "East"
+     },
+     {
+      "emoji": "left-arrow",
+      "text": "West"
+     }
+    ],
+    "background": "water"
+   }
+  },
+  {
+   "say": "But that caused a strange problem.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 340,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "calendar"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "warning",
+      "x": 800,
+      "y": 1100,
+      "size": 280,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "The date line cut the country in two.",
+   "visual": {
+    "type": "actors",
+    "background": "water",
+    "actors": [
+     {
+      "emoji": "desert-island",
+      "x": 280,
+      "y": 1150,
+      "size": 300,
+      "enter": "left",
+      "motion": "float"
+     },
+     {
+      "emoji": "desert-island",
+      "x": 810,
+      "y": 1150,
+      "size": 300,
+      "enter": "right",
+      "motion": "float"
+     },
+     {
+      "emoji": "minus",
+      "x": 540,
+      "y": 1150,
+      "size": 200,
+      "enter": "drop",
+      "motion": "shake",
+      "delay": 6
+     }
+    ],
+    "label": "DATE LINE",
+    "sfx": "hit",
+    "impact": true
+   }
+  },
+  {
+   "say": "One side was always a day ahead.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "calendar",
+     "label": "West: today"
+    },
+    "right": {
+     "emoji": "calendar",
+     "label": "East: yesterday"
+    },
+    "background": "office"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "mood": "happy",
+      "char": "atlas",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "In 1995, Kiribati moved the date line.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "INTERNATIONAL DATE LINE",
+    "sign": "Moved by Kiribati",
+    "stamp": "1995",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "It pushed it about a thousand kilometers east.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 1000,
+    "prefix": "",
+    "suffix": " km",
+    "label": "kilometers east (about 620 mi)",
+    "emoji": "right-arrow",
+    "background": "water"
+   }
+  },
+  {
+   "say": "Its eastern islands skipped a whole day.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "tear-off-calendar",
+      "x": 790,
+      "y": 1100,
+      "size": 320,
+      "enter": "pop",
+      "motion": "shake"
+     },
+     {
+      "emoji": "cross-mark",
+      "x": 790,
+      "y": 1100,
+      "size": 220,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 7
+     }
+    ],
+    "callout": "1 DAY GONE"
+   }
+  },
+  {
+   "say": "Now the whole country shares one date.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 320,
+      "color": "#ff6b4a"
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "color": "#9ad0ff",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "calendar",
+      "x": 540,
+      "y": 950,
+      "size": 240,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "ONE DATE"
+   }
+  },
+  {
+   "say": "And it has the earliest time zone on Earth.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -157.4,
+     1.9
+    ],
+    "zoom": 6,
+    "countries": [
+     {
+      "name": "Kiribati",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -157.4,
+       1.9
+      ],
+      "emoji": "alarm-clock",
+      "size": 240,
+      "delay": 0,
+      "label": "UTC+14"
+     }
+    ],
+    "from": {
+     "center": [
+      -150,
+      0
+     ],
+     "zoom": 2
+    }
+   }
+  },
+  {
+   "say": "So it welcomed the year 2000 first.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "actors": [
+     {
+      "emoji": "fireworks",
+      "x": 540,
+      "y": 1050,
+      "size": 440,
+      "enter": "pop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "party-popper",
+      "x": 270,
+      "y": 1450,
+      "size": 210,
+      "enter": "left",
+      "motion": "bounce",
+      "delay": 5
+     },
+     {
+      "emoji": "sunrise",
+      "x": 830,
+      "y": 1450,
+      "size": 210,
+      "enter": "right",
+      "motion": "pulse",
+      "delay": 8
+     }
+    ],
+    "label": "FIRST INTO 2000",
+    "burst": true
+   }
+  },
+  {
+   "say": "My take? Don't like the calendar? Move the line.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "calendar",
+      "x": 820,
+      "y": 1150,
+      "size": 290,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And it only happened because",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     170,
+     0
+    ],
+    "zoom": 2.5,
+    "countries": [
+     {
+      "name": "Kiribati",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       173.0,
+       1.4
+      ],
+      "emoji": "desert-island",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      170,
+      0
+     ],
+     "zoom": 6
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "The country in all four hemispheres 🌏",
+ "caption": "The country in all four hemispheres 🌏\n\nKiribati (pronounced \"KIRR-i-bass\") is 32 atolls and one raised island, with just 811 km² of land spread over an area of ocean comparable to the contiguous United States. It straddles both the equator and the 180th meridian, which makes it the only country with land in all four hemispheres. Until the end of 1994 the date line split it, with the western islands almost a full day ahead of the eastern ones. Kiribati then moved its eastern islands to UTC+13 and UTC+14, shifting the date line about 1,000 km east, and its Line Islands were the first place to start the year 2000. Source: Wikipedia, \"Geography of Kiribati\", \"Time in Kiribati\".\n\nWould you move a date line, yes or no? 👇",
+ "hashtags": [
+  "#geography",
+  "#kiribati",
+  "#timezones"
+ ]
+}

@@ -1,0 +1,476 @@
+{
+ "pillar": "must_know",
+ "topic": "Post-it: Spencer Silver's weak adhesive (1968), Art Fry's hymn-book bookmark (1974), failed 1977 'Press 'n Peel' test, 1978 Boise free samples (90%+ would buy), US launch 1980",
+ "template": "T3",
+ "hook_type": "dato chocante",
+ "hook_text": "Post-it was a *failed glue*",
+ "scenes": [
+  {
+   "say": "The Post-it began as a failed glue.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "memo",
+       "size": 240
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cross-mark",
+      "x": 560,
+      "y": 860,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "In 1968, a 3M scientist wanted a super-strong adhesive.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "test-tube",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "microscope",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "3M LAB, 1968"
+   }
+  },
+  {
+   "say": "Spencer Silver got the opposite.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-question-mark",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ],
+    "callout": "SPENCER SILVER"
+   }
+  },
+  {
+   "say": "A glue so weak it peeled right off.",
+   "visual": {
+    "type": "actors",
+    "background": "plain",
+    "label": "BARELY STICKS",
+    "actors": [
+     {
+      "emoji": "page-facing-up",
+      "x": 540,
+      "y": 1150,
+      "size": 400,
+      "enter": "pop",
+      "motion": "swing"
+     },
+     {
+      "emoji": "dashing-away",
+      "x": 820,
+      "y": 950,
+      "size": 220,
+      "enter": "right",
+      "motion": "float",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "For five years he pitched it inside 3M.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#9fe0c8",
+      "talk": true
+     },
+     {
+      "pose": "sit",
+      "x": 770,
+      "face": "left",
+      "color": "#ffd9a0",
+      "mood": "sad"
+     }
+    ],
+    "actors": [],
+    "callout": "5 YEARS"
+   }
+  },
+  {
+   "say": "Nobody knew what to do with it.",
+   "visual": {
+    "type": "actors",
+    "background": "office",
+    "label": "A SOLUTION WITH NO PROBLEM",
+    "actors": [
+     {
+      "emoji": "man-shrugging",
+      "x": 300,
+      "y": 1150,
+      "size": 300,
+      "enter": "left",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "woman-shrugging",
+      "x": 780,
+      "y": 1150,
+      "size": 300,
+      "enter": "right",
+      "motion": "bounce",
+      "delay": 4
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then in 1974, colleague Art Fry got annoyed.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 400,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bookmark",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "ART FRY, 1974",
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "His bookmarks kept falling out of his hymn book.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "sad",
+      "prop": {
+       "emoji": "open-book",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "musical-notes",
+      "x": 780,
+      "y": 850,
+      "size": 200,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "bookmark",
+      "x": 850,
+      "y": 1150,
+      "size": 200,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "Weak glue. Paper. A bookmark that stays.",
+   "visual": {
+    "type": "list",
+    "title": "The idea",
+    "items": [
+     {
+      "emoji": "test-tube",
+      "text": "Weak glue"
+     },
+     {
+      "emoji": "page-facing-up",
+      "text": "Paper"
+     },
+     {
+      "emoji": "bookmark",
+      "text": "It stays"
+     }
+    ],
+    "background": "wood"
+   }
+  },
+  {
+   "say": "In 1977, 3M tested it in four cities.",
+   "visual": {
+    "type": "map",
+    "country": "United States of America",
+    "label": "4 CITIES, 1977"
+   }
+  },
+  {
+   "say": "As Press 'n Peel. Results: disappointing.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "TEST MARKET, 1977",
+    "sign": "Press 'n Peel",
+    "stamp": "FLOP",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "In 1978, 3M stopped selling. It gave them away.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "talk": true,
+      "prop": {
+       "emoji": "wrapped-gift",
+       "size": 200
+      }
+     },
+     {
+      "pose": "celebrate",
+      "x": 770,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [],
+    "callout": "FREE SAMPLES",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Free samples flooded offices in Boise, Idaho.",
+   "visual": {
+    "type": "map",
+    "country": "United States of America",
+    "label": "BOISE, IDAHO, 1978"
+   }
+  },
+  {
+   "say": "Over 90 percent said they'd buy.",
+   "visual": {
+    "type": "chart",
+    "title": "Boise offices that tried it",
+    "unit": "%",
+    "bars": [
+     {
+      "label": "Would buy",
+      "value": 90
+     },
+     {
+      "label": "Would not",
+      "value": 10
+     }
+    ],
+    "background": "meeting"
+   }
+  },
+  {
+   "say": "In 1980, Post-it launched across America.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "memo",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "rocket",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "1980"
+   }
+  },
+  {
+   "say": "My take? Some products can't be explained.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "speech-balloon",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They have to be tried.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova",
+      "mood": "happy",
+      "prop": {
+       "emoji": "memo",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "check-mark-button",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And remember, before all those sticky notes,",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "memo",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "test-tube"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "The Post-it was a failed glue 📝",
+ "caption": "The Post-it was a failed glue 📝\n\nIn 1968, 3M scientist Spencer Silver tried to make a super-strong adhesive and got a weak, reusable one. In 1974 colleague Art Fry used it to hold bookmarks in his hymn book. A 1977 test as \"Press 'n Peel\" in four cities disappointed, but in the 1978 \"Boise Blitz\" free samples went to offices in Boise, Idaho, and more than 90% said they would buy it. It launched across the US in 1980. Source: Wikipedia, \"Post-it note\"; 3M.\n\nWould you have bought it without trying it? 👇",
+ "hashtags": [
+  "#business",
+  "#marketing",
+  "#innovation"
+ ]
+}

@@ -1,0 +1,603 @@
+{
+ "pillar": "borders",
+ "topic": "Baarle-Nassau / Baarle-Hertog: 22 Belgian enclaves inside the Netherlands with Dutch counter-enclaves inside them, the front door rule, and the house with two addresses",
+ "template": "T2",
+ "hook_type": "look at the map",
+ "hook_text": "A border *through houses*",
+ "scenes": [
+  {
+   "say": "This border runs straight through people's houses.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     4.93,
+     51.44
+    ],
+    "zoom": 45,
+    "countries": [
+     {
+      "name": "Netherlands",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Belgium",
+      "color": "#ffd23f"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       4.93,
+       51.44
+      ],
+      "emoji": "house",
+      "size": 250,
+      "delay": 0,
+      "label": "Baarle"
+     }
+    ],
+    "border": [
+     "Netherlands",
+     "Belgium"
+    ],
+    "from": {
+     "center": [
+      5,
+      51
+     ],
+     "zoom": 4
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "Welcome to Baarle.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "houses",
+      "x": 780,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "BAARLE"
+   }
+  },
+  {
+   "say": "One town, split between Belgium and the Netherlands.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "house",
+     "label": "Baarle-Hertog (Belgium)"
+    },
+    "right": {
+     "emoji": "house",
+     "label": "Baarle-Nassau (Netherlands)"
+    },
+    "background": "street"
+   }
+  },
+  {
+   "say": "Twenty-two pieces of Belgium sit inside the Netherlands.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 22,
+    "prefix": "",
+    "suffix": "",
+    "label": "Belgian enclaves inside the Netherlands",
+    "emoji": "round-pushpin",
+    "background": "street"
+   }
+  },
+  {
+   "say": "And inside those, more pieces of the Netherlands.",
+   "visual": {
+    "type": "actors",
+    "background": "bokeh",
+    "actors": [
+     {
+      "emoji": "world-map",
+      "x": 540,
+      "y": 1100,
+      "size": 420,
+      "enter": "pop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "round-pushpin",
+      "x": 400,
+      "y": 950,
+      "size": 150,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 4
+     },
+     {
+      "emoji": "round-pushpin",
+      "x": 660,
+      "y": 1050,
+      "size": 150,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 7
+     },
+     {
+      "emoji": "round-pushpin",
+      "x": 540,
+      "y": 1250,
+      "size": 150,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 10
+     }
+    ],
+    "label": "ENCLAVES IN ENCLAVES"
+   }
+  },
+  {
+   "say": "It started with medieval land deals.",
+   "visual": {
+    "type": "document",
+    "title": "Medieval land deals",
+    "text": "From 1198: the Dukes of Brabant and the Lords of Breda divide the land around Baarle parcel by parcel.",
+    "highlight": [
+     "parcel by parcel"
+    ],
+    "footer": "Brabant, from 1198 (summary)",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "A duke and a lord swapped fields.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#ffd23f",
+      "mood": "happy"
+     },
+     {
+      "pose": "stand",
+      "x": 760,
+      "color": "#ff6b4a",
+      "face": "left",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "crown",
+      "x": 320,
+      "y": 760,
+      "size": 180,
+      "enter": "drop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "handshake",
+      "x": 540,
+      "y": 950,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "An 1843 treaty confirmed the patchwork.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "TREATY OF MAASTRICHT",
+    "sign": "The Baarle enclaves",
+    "stamp": "1843",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "So the border cuts through shops and living rooms.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 300,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "couch-and-lamp",
+      "x": 760,
+      "y": 1250,
+      "size": 340,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "down-arrow",
+      "x": 760,
+      "y": 850,
+      "size": 190,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ],
+    "callout": "BORDER",
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "It's marked right on the pavement.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 240,
+      "color": "#9ad0ff",
+      "walk_to": 440
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "plus",
+      "x": 700,
+      "y": 1500,
+      "size": 150,
+      "enter": "pop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "plus",
+      "x": 900,
+      "y": 1500,
+      "size": 150,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ],
+    "callout": "NL | B"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "mood": "happy",
+      "char": "atlas",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "Your country depends on your front door.",
+   "visual": {
+    "type": "actors",
+    "background": "street",
+    "actors": [
+     {
+      "emoji": "door",
+      "x": 540,
+      "y": 1100,
+      "size": 440,
+      "enter": "pop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "round-pushpin",
+      "x": 840,
+      "y": 800,
+      "size": 180,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ],
+    "label": "FRONT DOOR RULE",
+    "burst": true,
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Door in Belgium? You're in Belgium.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 340,
+      "color": "#ffd23f",
+      "prop": {
+       "emoji": "key",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "door",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "check-mark-button",
+      "x": 800,
+      "y": 800,
+      "size": 170,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 7
+     }
+    ],
+    "callout": "BELGIUM"
+   }
+  },
+  {
+   "say": "One front door sits exactly on the line.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 330,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "door",
+      "x": 790,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "shake"
+     },
+     {
+      "emoji": "red-question-mark",
+      "x": 790,
+      "y": 780,
+      "size": 180,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "That house has two addresses, one per country.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "house",
+     "label": "Loveren 2 (Belgium)"
+    },
+    "right": {
+     "emoji": "house",
+     "label": "Loveren 19 (Netherlands)"
+    },
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "The town has two mayors and two councils.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#ffd23f",
+      "mood": "happy"
+     },
+     {
+      "pose": "stand",
+      "x": 760,
+      "color": "#ff6b4a",
+      "face": "left",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "classical-building",
+      "x": 540,
+      "y": 950,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "2 MAYORS"
+   }
+  },
+  {
+   "say": "Fireworks rules are looser on the Belgian side.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "actors": [
+     {
+      "emoji": "fireworks",
+      "x": 540,
+      "y": 1050,
+      "size": 440,
+      "enter": "pop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "sparkler",
+      "x": 270,
+      "y": 1450,
+      "size": 200,
+      "enter": "left",
+      "motion": "shake",
+      "delay": 5
+     },
+     {
+      "emoji": "firecracker",
+      "x": 830,
+      "y": 1450,
+      "size": 200,
+      "enter": "right",
+      "motion": "shake",
+      "delay": 8
+     }
+    ],
+    "label": "BELGIAN SIDE"
+   }
+  },
+  {
+   "say": "So Dutch shoppers cross the street for them.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 240,
+      "color": "#ff6b4a",
+      "prop": {
+       "emoji": "shopping-bags",
+       "size": 150
+      },
+      "walk_to": 460
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "convenience-store",
+      "x": 810,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Never has a door mattered more.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "door",
+      "x": 820,
+      "y": 1150,
+      "size": 290,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "All because, in Baarle,",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     4.93,
+     51.44
+    ],
+    "zoom": 10,
+    "countries": [
+     {
+      "name": "Netherlands",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Belgium",
+      "color": "#ffd23f"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       4.93,
+       51.44
+      ],
+      "emoji": "house",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "border": [
+     "Netherlands",
+     "Belgium"
+    ],
+    "from": {
+     "center": [
+      4.93,
+      51.44
+     ],
+     "zoom": 45
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "The border that runs through houses 🚪",
+ "caption": "The border that runs through houses 🚪\n\nBaarle is one town in two countries: Baarle-Hertog (Belgium) and Baarle-Nassau (Netherlands). There are 22 Belgian enclaves inside the Netherlands and 8 Dutch enclaves on the Belgian side, 7 of them inside those Belgian enclaves. The patchwork goes back to medieval land deals between the Dukes of Brabant and the Lords of Breda (from 1198) and was confirmed after the 1843 Treaty of Maastricht. Under the \"front door rule\", a split building belongs to the country its front door is in; one house on Loveren has its door on the line and two numbers. Source: Wikipedia, \"Baarle-Hertog\", \"Baarle-Nassau\", \"Baarle\".\n\nWhich side for your door: Belgium or the Netherlands? 👇",
+ "hashtags": [
+  "#geography",
+  "#borders",
+  "#netherlands"
+ ]
+}

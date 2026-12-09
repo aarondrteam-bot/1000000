@@ -1,0 +1,566 @@
+{
+ "pillar": "borders",
+ "topic": "Bir Tawil: 2,060 km2 between Egypt and Sudan that neither claims, because the 1899 and 1902 British lines make claiming it mean giving up the Halaib Triangle; the 2014 'princess' flag",
+ "template": "T1",
+ "hook_type": "dato chocante",
+ "hook_text": "The land *nobody* wants",
+ "scenes": [
+  {
+   "say": "No country on Earth wants this land.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     33.7,
+     21.87
+    ],
+    "zoom": 14,
+    "countries": [
+     {
+      "name": "Egypt",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Sudan",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       33.7,
+       21.87
+      ],
+      "emoji": "red-question-mark",
+      "size": 250,
+      "delay": 0,
+      "label": "Bir Tawil"
+     }
+    ],
+    "from": {
+     "center": [
+      25,
+      15
+     ],
+     "zoom": 2.5
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's called Bir Tawil.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "OWNER",
+    "sign": "Bir Tawil",
+    "stamp": "UNCLAIMED",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "About eight hundred square miles of desert.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 2060,
+    "prefix": "",
+    "suffix": " km²",
+    "label": "square kilometers (about 800 sq mi)",
+    "emoji": "desert",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "It sits between Egypt and Sudan.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     33.7,
+     21.87
+    ],
+    "zoom": 9,
+    "countries": [
+     {
+      "name": "Egypt",
+      "color": "#ffd23f",
+      "label": "Egypt"
+     },
+     {
+      "name": "Sudan",
+      "color": "#ff6b4a",
+      "label": "Sudan"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       33.7,
+       21.87
+      ],
+      "emoji": "round-pushpin",
+      "size": 200,
+      "delay": 0,
+      "label": "Bir Tawil"
+     }
+    ],
+    "border": [
+     "Egypt",
+     "Sudan"
+    ]
+   }
+  },
+  {
+   "say": "Neither one claims it. Here's why.",
+   "visual": {
+    "type": "stick",
+    "background": "warm",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 320,
+      "color": "#ffd23f"
+     },
+     {
+      "pose": "shrug",
+      "x": 760,
+      "color": "#ff6b4a",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cactus",
+      "x": 540,
+      "y": 1000,
+      "size": 240,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 1899, Britain drew a straight border.",
+   "visual": {
+    "type": "document",
+    "title": "Agreement of 1899",
+    "text": "19 January 1899: Sudan is defined as the territories south of the 22nd parallel.",
+    "highlight": [
+     "22nd parallel"
+    ],
+    "footer": "United Kingdom - Egypt (summary)",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "In 1902, it drew a second one.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 340,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "pencil",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "world-map",
+      "x": 790,
+      "y": 1100,
+      "size": 320,
+      "enter": "pop",
+      "motion": "swing"
+     },
+     {
+      "emoji": "straight-ruler",
+      "x": 790,
+      "y": 1450,
+      "size": 200,
+      "enter": "right",
+      "motion": "shake",
+      "delay": 6
+     }
+    ],
+    "callout": "1902"
+   }
+  },
+  {
+   "say": "Egypt insists on the first line.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 340,
+      "color": "#ffd23f"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "scroll",
+      "x": 800,
+      "y": 1100,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "1899 LINE"
+   }
+  },
+  {
+   "say": "Sudan insists on the second.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 740,
+      "color": "#ff6b4a",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "scroll",
+      "x": 290,
+      "y": 1100,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "1902 LINE"
+   }
+  },
+  {
+   "say": "Each wants the bigger prize next door: Halaib.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     35.5,
+     22.5
+    ],
+    "zoom": 12,
+    "countries": [
+     {
+      "name": "Egypt",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Sudan",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       35.6,
+       22.5
+      ],
+      "emoji": "gem-stone",
+      "size": 220,
+      "delay": 0,
+      "label": "Halaib Triangle"
+     },
+     {
+      "at": [
+       33.7,
+       21.87
+      ],
+      "emoji": "round-pushpin",
+      "size": 150,
+      "delay": 8,
+      "label": "Bir Tawil"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's ten times larger, with a coastline.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "gem-stone",
+     "label": "Halaib: 20,580 km²"
+    },
+    "right": {
+     "emoji": "desert",
+     "label": "Bir Tawil: 2,060 km²"
+    },
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "warm",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "mood": "happy",
+      "char": "atlas",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "Claiming Bir Tawil means giving up Halaib.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "actors": [
+     {
+      "emoji": "balance-scale",
+      "x": 540,
+      "y": 1100,
+      "size": 420,
+      "enter": "drop",
+      "motion": "swing"
+     },
+     {
+      "emoji": "desert",
+      "x": 250,
+      "y": 1480,
+      "size": 200,
+      "enter": "left",
+      "motion": "none",
+      "delay": 5
+     },
+     {
+      "emoji": "gem-stone",
+      "x": 840,
+      "y": 1480,
+      "size": 200,
+      "enter": "right",
+      "motion": "pulse",
+      "delay": 8
+     }
+    ],
+    "label": "PICK ONE",
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "So both countries say: not ours.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 300,
+      "color": "#ffd23f"
+     },
+     {
+      "pose": "angry",
+      "x": 780,
+      "color": "#ff6b4a",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "prohibited",
+      "x": 540,
+      "y": 950,
+      "size": 230,
+      "enter": "drop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "NOT OURS"
+   }
+  },
+  {
+   "say": "No permanent towns. Only nomads pass through.",
+   "visual": {
+    "type": "stick",
+    "background": "warm",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 240,
+      "color": "#ffd9a0",
+      "walk_to": 420
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "camel",
+      "x": 780,
+      "y": 1250,
+      "size": 320,
+      "enter": "right",
+      "motion": "walk"
+     },
+     {
+      "emoji": "sun",
+      "x": 860,
+      "y": 800,
+      "size": 200,
+      "enter": "top",
+      "motion": "spin",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 2014, an American planted a flag there.",
+   "visual": {
+    "type": "stick",
+    "background": "sunset",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 340,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "triangular-flag",
+      "x": 780,
+      "y": 1100,
+      "size": 320,
+      "enter": "drop",
+      "motion": "swing"
+     }
+    ],
+    "callout": "2014"
+   }
+  },
+  {
+   "say": "He wanted his daughter to be a princess.",
+   "visual": {
+    "type": "actors",
+    "background": "sunset",
+    "actors": [
+     {
+      "emoji": "princess",
+      "x": 540,
+      "y": 1100,
+      "size": 420,
+      "enter": "pop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "crown",
+      "x": 830,
+      "y": 800,
+      "size": 190,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 6
+     }
+    ],
+    "label": "\"KINGDOM OF NORTH SUDAN\"",
+    "burst": true
+   }
+  },
+  {
+   "say": "No government recognized it.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "KINGDOM OF NORTH SUDAN",
+    "sign": "Official recognition",
+    "stamp": "NONE",
+    "background": "water"
+   }
+  },
+  {
+   "say": "My take? The only border fight about losing.",
+   "visual": {
+    "type": "stick",
+    "background": "warm",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "world-map",
+      "x": 820,
+      "y": 1150,
+      "size": 290,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And that's exactly why",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     33.7,
+     21.87
+    ],
+    "zoom": 5,
+    "countries": [
+     {
+      "name": "Egypt",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Sudan",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       33.7,
+       21.87
+      ],
+      "emoji": "red-question-mark",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      33.7,
+      21.87
+     ],
+     "zoom": 14
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "The land no country wants ❓",
+ "caption": "The land no country wants ❓\n\nBir Tawil is about 2,060 km² (roughly 800 sq mi) of desert between Egypt and Sudan. Egypt defends the 1899 border along the 22nd parallel, Sudan the 1902 administrative boundary; each line gives its backer the Halaib Triangle (20,580 km², on the Red Sea) and leaves Bir Tawil to the other. So claiming one means giving up the other, and neither state claims Bir Tawil. It has no permanent settlements. In 2014 the American Jeremiah Heaton planted a flag there and declared a \"Kingdom of North Sudan\" so his daughter could be a princess; no government recognized it. Source: Wikipedia, \"Bir Tawil\", \"Halaib Triangle\"; CBS News / Time (July 2014).\n\nWould you claim it, yes or no? 👇",
+ "hashtags": [
+  "#geography",
+  "#borders",
+  "#egypt"
+ ]
+}
