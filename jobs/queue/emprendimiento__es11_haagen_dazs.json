@@ -1,0 +1,482 @@
+{
+ "pillar": "must_know",
+ "topic": "Häagen-Dazs: nombre inventado con sonido danés, nacido en el Bronx (1960); demandó a Frusen Glädjé en 1980 por su imagen escandinava y perdió",
+ "template": "T3",
+ "hook_type": "acusación",
+ "hook_text": "ESTE NOMBRE NO SIGNIFICA *NADA*",
+ "scenes": [
+  {
+   "say": "Häagen-Dazs no es una palabra real.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 240
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-question-mark",
+      "x": 800,
+      "y": 1000,
+      "size": 300,
+      "enter": "pop",
+      "motion": "swing",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Ni en danés. Ni en ningún idioma.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "HÄAGEN-DAZS",
+    "sign": "\"Es una palabra danesa\"",
+    "stamp": "FALSO",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Coges una tarrina porque suena europea.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 620,
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "shopping-cart",
+      "x": 860,
+      "y": 1150,
+      "size": 240,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Nombre elegante, dos puntitos: será importada.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 460,
+      "thought": {
+       "emoji": "castle"
+      },
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "¿IMPORTADA?"
+   }
+  },
+  {
+   "say": "Nació en el Bronx.",
+   "visual": {
+    "type": "map",
+    "country": "United States of America",
+    "label": "EL BRONX, NUEVA YORK"
+   }
+  },
+  {
+   "say": "En 1960, Reuben Mattus vendía helados allí.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "soft-ice-cream",
+       "size": 220
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "delivery-truck",
+      "x": 820,
+      "y": 1100,
+      "size": 300,
+      "enter": "right",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "1960"
+   }
+  },
+  {
+   "say": "Así que se inventó un nombre que sonara danés.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 360,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "memo",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "light-bulb",
+      "x": 820,
+      "y": 1000,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Y le imprimió un mapa de Dinamarca.",
+   "visual": {
+    "type": "map",
+    "country": "Denmark",
+    "label": "DINAMARCA"
+   }
+  },
+  {
+   "say": "El danés ni siquiera usa esos dos puntitos.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "books",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "EN DANÉS NO HAY \"Ä\""
+   }
+  },
+  {
+   "say": "Funcionó. La gente pagó precios premium.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 200
+      }
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-with-wings",
+      "x": 540,
+      "y": 880,
+      "size": 220,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero aquí viene el giro.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": true
+   }
+  },
+  {
+   "say": "En 1980 apareció un rival: Frusen Glädjé.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 880,
+      "walk_to": 520,
+      "face": "left",
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "1980"
+   }
+  },
+  {
+   "say": "También americano. También disfrazado de escandinavo.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "prop": {
+       "emoji": "soft-ice-cream",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "snowflake",
+      "x": 820,
+      "y": 1000,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Häagen-Dazs los demandó por eso.",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 320,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "page-facing-up",
+       "size": 170
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 760,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "balance-scale",
+      "x": 540,
+      "y": 880,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y perdió.",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 340,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "hit",
+    "callout": "JUICIO PERDIDO"
+   }
+  },
+  {
+   "say": "Las dos marcas siguieron con su disfraz nórdico.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 200
+      }
+     },
+     {
+      "pose": "hold",
+      "x": 760,
+      "face": "left",
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "soft-ice-cream",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "snowflake",
+      "x": 540,
+      "y": 860,
+      "size": 200,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Mi opinión? Un acento extranjero es el lujo más barato.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "crown",
+      "x": 820,
+      "y": 1020,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y contigo sigue funcionando.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 420,
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 200
+      },
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "television",
+      "x": 840,
+      "y": 1100,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Así que cuando una etiqueta suene importada, recuerda:",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "prop": {
+       "emoji": "magnifying-glass-tilted-left",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "ice-cream",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Häagen-Dazs es una palabra inventada 🍨",
+ "caption": "Häagen-Dazs es una palabra inventada 🍨\n\nReuben Mattus la lanzó en el Bronx en 1960 con un nombre inventado que sonaba danés y un mapa de Dinamarca en la etiqueta. En 1980 la empresa demandó a su rival Frusen Glädjé por su imagen escandinava, y perdió. Fuente: Wikipedia, «Häagen-Dazs» (Häagen-Dazs v. Frusen Glädjé, S.D.N.Y. 1980); Atlas Obscura.\n\n¿Tú pensabas que era europea? 👇",
+ "hashtags": [
+  "#emprendimiento",
+  "#marketing",
+  "#branding"
+ ]
+}

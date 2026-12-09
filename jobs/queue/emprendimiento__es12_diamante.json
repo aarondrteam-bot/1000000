@@ -1,0 +1,590 @@
+{
+ "pillar": "must_know",
+ "topic": "De Beers / N.W. Ayer: «Un diamante es para siempre» (Frances Gerety, 1947) convirtió el anillo de compromiso con diamante en tradición",
+ "template": "T5",
+ "hook_type": "acusación",
+ "hook_text": "UN *ANUNCIO* ELIGIÓ TU ANILLO",
+ "scenes": [
+  {
+   "say": "Un anuncio te dijo que compraras ese diamante.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "prop": {
+       "emoji": "ring",
+       "size": 240
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "gem-stone",
+      "x": 560,
+      "y": 850,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "\"Un anillo necesita un diamante.\"",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 300,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "talk": true
+     },
+     {
+      "pose": "stand",
+      "x": 760,
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "gem-stone",
+      "x": 540,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "\"¿Quién lo dice?\"",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 300,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "shrug",
+      "x": 760,
+      "face": "left",
+      "talk": true
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "\"La empresa que los vende.\"",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 320,
+      "color": "#ffd9a0",
+      "talk": true
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-bag",
+      "x": 550,
+      "y": 900,
+      "size": 220,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "En 1938, De Beers tenía un problema.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "gem-stone",
+      "x": 760,
+      "y": 1150,
+      "size": 240,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "chart-decreasing",
+      "x": 860,
+      "y": 950,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ],
+    "callout": "1938"
+   }
+  },
+  {
+   "say": "Uno de cada diez anillos de compromiso llevaba diamante.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "1 DE CADA 10",
+    "actors": [
+     {
+      "emoji": "ring",
+      "x": 300,
+      "y": 1100,
+      "size": 300,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "gem-stone",
+      "x": 760,
+      "y": 1100,
+      "size": 300,
+      "enter": "drop",
+      "motion": "shake",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "Así que contrató una agencia de publicidad.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "briefcase",
+       "size": 200
+      }
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 540,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "N.W. AYER"
+   }
+  },
+  {
+   "say": "En 1947, la redactora Frances Gerety trabajaba hasta tarde.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 420,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "pencil",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "crescent-moon",
+      "x": 840,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "memo",
+      "x": 800,
+      "y": 1200,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "Garabateó una frase.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#9fe0c8",
+      "thought": {
+       "emoji": "light-bulb"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "memo",
+      "x": 820,
+      "y": 1100,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "\"Un diamante es para siempre.\"",
+   "visual": {
+    "type": "document",
+    "title": "De Beers",
+    "text": "Un diamante es para siempre",
+    "highlight": [
+     "para siempre"
+    ],
+    "footer": "N.W. Ayer & Son, 1947",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Pero aquí viene el giro.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": true
+   }
+  },
+  {
+   "say": "Frances Gerety nunca se casó.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 400,
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "ring",
+      "x": 800,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "prohibited",
+      "x": 800,
+      "y": 1030,
+      "size": 340,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ],
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Escribió anuncios para De Beers más de 25 años.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 380,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "pencil",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "calendar",
+      "x": 820,
+      "y": 1040,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "+25 AÑOS"
+   }
+  },
+  {
+   "say": "Su frase salió en todos y cada uno.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 600,
+      "prop": {
+       "emoji": "newspaper",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 840,
+      "y": 1000,
+      "size": 240,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ad Age la nombró después eslogan del siglo.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "AD AGE, 1999",
+    "sign": "Un diamante es para siempre",
+    "stamp": "ESLOGAN DEL SIGLO",
+    "background": "bokeh",
+    "sfx": "none"
+   }
+  },
+  {
+   "say": "Décadas después, ocho de cada diez llevaban diamante.",
+   "visual": {
+    "type": "chart",
+    "title": "Anillos de compromiso con diamante",
+    "unit": "%",
+    "bars": [
+     {
+      "label": "Antes de la II GM",
+      "value": 10
+     },
+     {
+      "label": "Décadas después",
+      "value": 80
+     }
+    ],
+    "background": "meeting"
+   }
+  },
+  {
+   "say": "\"¿Entonces no fue idea mía?\"",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 300,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     },
+     {
+      "pose": "shock",
+      "x": 760,
+      "face": "left",
+      "prop": {
+       "emoji": "ring",
+       "size": 160
+      },
+      "talk": true
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "\"Fue nuestra. De nada.\"",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "talk": true
+     },
+     {
+      "pose": "sad",
+      "x": 780,
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "gem-stone",
+      "x": 550,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Mi opinión? Los mejores anuncios no venden productos.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Venden tradiciones.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 320,
+      "color": "#9fe0c8"
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "face": "left",
+      "prop": {
+       "emoji": "ring",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-heart",
+      "x": 540,
+      "y": 860,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Así que si crees que fue idea tuya,",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "thought": {
+       "emoji": "gem-stone"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "ring",
+      "x": 820,
+      "y": 1080,
+      "size": 280,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "El anuncio que inventó el anillo de diamantes 💍",
+ "caption": "El anuncio que inventó el anillo de diamantes 💍\n\nDe Beers contrató a la agencia N.W. Ayer en 1938. En 1947 la redactora Frances Gerety, que nunca se casó, escribió «A Diamond Is Forever» (un diamante es para siempre). Los anillos de compromiso con diamante pasaron de un 10 % antes de la Segunda Guerra Mundial a cerca de un 80 %. Fuente: The New York Times («How Diamonds Became Forever», 2013); Sotheby's; Ad Age (1999).\n\n¿Tradición o marketing? 👇",
+ "hashtags": [
+  "#emprendimiento",
+  "#marketing",
+  "#publicidad"
+ ]
+}

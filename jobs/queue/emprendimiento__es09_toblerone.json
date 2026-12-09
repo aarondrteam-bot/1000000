@@ -1,0 +1,478 @@
+{
+ "pillar": "must_know",
+ "topic": "Toblerone 2016 en Reino Unido, reduflación: más huecos, de 400 g a 360 g, marcha atrás en 2018",
+ "template": "T3",
+ "hook_type": "acusación",
+ "hook_text": "A ESTA TABLETA LE *FALTA CHOCOLATE*",
+ "scenes": [
+  {
+   "say": "A esta tableta de chocolate le falta chocolate.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "prop": {
+       "emoji": "chocolate-bar",
+       "size": 230
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "magnifying-glass-tilted-left",
+      "x": 800,
+      "y": 1000,
+      "size": 300,
+      "enter": "pop",
+      "motion": "swing",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Y tú pagaste los huecos.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 360,
+      "prop": {
+       "emoji": "chocolate-bar",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-with-wings",
+      "x": 820,
+      "y": 1000,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "En 2016, Toblerone tenía un problema en Reino Unido.",
+   "visual": {
+    "type": "map",
+    "country": "United Kingdom",
+    "label": "REINO UNIDO, 2016"
+   }
+  },
+  {
+   "say": "Los ingredientes se encarecían.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "receipt",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-increasing",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "SUBEN LOS COSTES"
+   }
+  },
+  {
+   "say": "Tenían dos opciones.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 540,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "balance-scale"
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Subir el precio, y lo notarías.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 360
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-increasing",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "¿SUBIR EL PRECIO?"
+   }
+  },
+  {
+   "say": "O hacer algo más retorcido.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 420,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "smiling-face-with-horns",
+      "x": 820,
+      "y": 1000,
+      "size": 260,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Dejaron la caja del mismo tamaño.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "package",
+       "size": 220
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "check-mark-button",
+      "x": 820,
+      "y": 1000,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dejaron el mismo precio.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "prop": {
+       "emoji": "label",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "check-mark-button",
+      "x": 820,
+      "y": 1000,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y separaron más los triángulos.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "chocolate-bar",
+     "label": "Antes"
+    },
+    "right": {
+     "emoji": "left-right-arrow",
+     "label": "Más huecos"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "La tableta pasó de 400 gramos a 360.",
+   "visual": {
+    "type": "chart",
+    "title": "Misma caja, menos chocolate",
+    "unit": "g",
+    "bars": [
+     {
+      "label": "Antes",
+      "value": 400
+     },
+     {
+      "label": "Después",
+      "value": 360
+     }
+    ],
+    "background": "meeting"
+   }
+  },
+  {
+   "say": "Un diez por ciento menos. Mismo precio.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chocolate-bar",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "-10 %",
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Se llama reduflación. Y suele funcionar.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 200,
+      "walk_to": 700,
+      "prop": {
+       "emoji": "shopping-cart",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "REDUFLACIÓN"
+   }
+  },
+  {
+   "say": "Pero aquí viene el giro.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": true
+   }
+  },
+  {
+   "say": "Esta vez, la gente lo notó.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 400,
+      "prop": {
+       "emoji": "mobile-phone",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "camera-with-flash",
+      "x": 820,
+      "y": 1000,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Las fotos corrieron por todas partes. Los fans, furiosos.",
+   "visual": {
+    "type": "phone",
+    "mode": "notifications",
+    "title": "Notificaciones",
+    "notifications": [
+     {
+      "emoji": "pouting-face",
+      "text": "¡¿Dónde está mi chocolate?!"
+     },
+     {
+      "emoji": "camera",
+      "text": "Mira qué huecos"
+     },
+     {
+      "emoji": "broken-heart",
+      "text": "No lo vuelvo a comprar"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dos años después, volvió la forma original.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 360,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chocolate-bar",
+      "x": 800,
+      "y": 1050,
+      "size": 320,
+      "enter": "drop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "2018"
+   }
+  },
+  {
+   "say": "¿Mi opinión? La gente perdona una subida de precio.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 420,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "No perdona un engaño.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 360
+     },
+     {
+      "pose": "sad",
+      "x": 760,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Así que mira los gramos, no la caja, o",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "prop": {
+       "emoji": "magnifying-glass-tilted-left",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chocolate-bar",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Los huecos del Toblerone eran una trampa 🍫",
+ "caption": "Los huecos del Toblerone eran una trampa 🍫\n\nEn 2016 Toblerone separó más los triángulos de sus tabletas en Reino Unido: de 400 g a 360 g, en una caja del mismo tamaño y al mismo precio. Tras las críticas, la forma original volvió en 2018. Fuente: BBC News (2016, 2018).\n\n¿Tú te habrías dado cuenta? 👇",
+ "hashtags": [
+  "#emprendimiento",
+  "#marketing",
+  "#reduflacion"
+ ]
+}

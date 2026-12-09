@@ -1,0 +1,561 @@
+{
+ "pillar": "must_know",
+ "topic": "Guía Michelin: el librito gratis de 1900 de una marca de neumáticos para que la gente condujera más acabó siendo el mayor premio de la restauración",
+ "template": "T2",
+ "hook_type": "creencia rota",
+ "hook_text": "UNA MARCA DE *NEUMÁTICOS* PUNTÚA TU CENA",
+ "scenes": [
+  {
+   "say": "Una marca de neumáticos decide los mejores restaurantes del mundo.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "prop": {
+       "emoji": "wheel",
+       "size": 240
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "glowing-star",
+      "x": 800,
+      "y": 1000,
+      "size": 300,
+      "enter": "pop",
+      "motion": "spin",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Sí. Esa Michelin.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "wheel",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "fork-and-knife-with-plate",
+      "x": 820,
+      "y": 1030,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "En 1900, Francia tenía menos de 3.000 coches.",
+   "visual": {
+    "type": "map",
+    "country": "France",
+    "label": "FRANCIA, 1900"
+   }
+  },
+  {
+   "say": "Dos hermanos vendían neumáticos allí.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "wheel",
+       "size": 200
+      }
+     },
+     {
+      "pose": "stand",
+      "x": 740,
+      "color": "#ffd9a0",
+      "face": "left"
+     }
+    ],
+    "actors": [],
+    "callout": "LOS MICHELIN"
+   }
+  },
+  {
+   "say": "Pocos coches, pocos neumáticos vendidos.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-decreasing",
+      "x": 820,
+      "y": 1040,
+      "size": 280,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Así que imprimieron una pequeña guía gratis.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 400,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "closed-book",
+       "size": 220
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "GRATIS"
+   }
+  },
+  {
+   "say": "Mapas, mecánicos, hoteles y sitios para comer.",
+   "visual": {
+    "type": "list",
+    "title": "Dentro",
+    "items": [
+     {
+      "emoji": "world-map",
+      "text": "Mapas"
+     },
+     {
+      "emoji": "wrench",
+      "text": "Mecánicos"
+     },
+     {
+      "emoji": "hotel",
+      "text": "Hoteles"
+     },
+     {
+      "emoji": "fork-and-knife",
+      "text": "Restaurantes"
+     }
+    ],
+    "background": "wood"
+   }
+  },
+  {
+   "say": "¿El objetivo? Que la gente condujera más lejos.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 200,
+      "walk_to": 620,
+      "prop": {
+       "emoji": "closed-book",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "automobile",
+      "x": 800,
+      "y": 1080,
+      "size": 320,
+      "enter": "left",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "La regalaron durante veinte años.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 300,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "closed-book",
+       "size": 200
+      }
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "face": "left"
+     }
+    ],
+    "actors": [],
+    "callout": "1900-1920"
+   }
+  },
+  {
+   "say": "Más kilómetros, más neumáticos gastados.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 360,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "wheel",
+      "x": 700,
+      "y": 1050,
+      "size": 240,
+      "enter": "drop",
+      "motion": "spin"
+     },
+     {
+      "emoji": "money-bag",
+      "x": 900,
+      "y": 1100,
+      "size": 220,
+      "enter": "pop",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero aquí viene el giro.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": true
+   }
+  },
+  {
+   "say": "Un día André Michelin visitó un taller de neumáticos.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 560,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "wheel",
+      "x": 860,
+      "y": 1100,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sus guías calzaban un banco de trabajo.",
+   "visual": {
+    "type": "stick",
+    "background": "warehouse",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 340,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "books",
+      "x": 800,
+      "y": 1150,
+      "size": 300,
+      "enter": "drop",
+      "motion": "shake"
+     },
+     {
+      "emoji": "hammer-and-wrench",
+      "x": 800,
+      "y": 900,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ],
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "La gente solo respeta lo que paga.",
+   "visual": {
+    "type": "document",
+    "title": "André Michelin",
+    "text": "El hombre solo respeta de verdad lo que paga.",
+    "highlight": [
+     "lo que paga"
+    ],
+    "footer": "Historia de la Guía Michelin",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Así que la cobró a siete francos.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 360,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "closed-book",
+       "size": 200
+      }
+     },
+     {
+      "pose": "hold",
+      "x": 760,
+      "face": "left",
+      "prop": {
+       "emoji": "coin",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "7 FRANCOS"
+   }
+  },
+  {
+   "say": "En 1926 añadió una estrella para la alta cocina.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "glowing-star",
+      "x": 800,
+      "y": 1000,
+      "size": 320,
+      "enter": "drop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "1926",
+    "burst": "#ffd34d"
+   }
+  },
+  {
+   "say": "En 1931 ya eran tres.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "label": "1931",
+    "actors": [
+     {
+      "emoji": "glowing-star",
+      "x": 280,
+      "y": 1150,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "glowing-star",
+      "x": 540,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "bounce",
+      "delay": 5
+     },
+     {
+      "emoji": "glowing-star",
+      "x": 800,
+      "y": 1150,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce",
+      "delay": 10
+     }
+    ]
+   }
+  },
+  {
+   "say": "Tres estrellas: \"merece un viaje especial\".",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 200,
+      "walk_to": 600,
+      "prop": {
+       "emoji": "luggage",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "automobile",
+      "x": 820,
+      "y": 1080,
+      "size": 300,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "SIGUE CONDUCIENDO"
+   }
+  },
+  {
+   "say": "¿Mi opinión? Es el mejor anuncio de la historia.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Los chefs todavía lloran por ella.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 340,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "fork-and-knife",
+       "size": 150
+      }
+     },
+     {
+      "pose": "celebrate",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "glowing-star",
+      "x": 780,
+      "y": 800,
+      "size": 180,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Así que cuando veas tres estrellas, recuerda:",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "thought": {
+       "emoji": "wheel"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "fork-and-knife-with-plate",
+      "x": 820,
+      "y": 1080,
+      "size": 280,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Las estrellas Michelin nacieron como un anuncio de neumáticos 🛞",
+ "caption": "Las estrellas Michelin nacieron como un anuncio de neumáticos 🛞\n\nEn 1900 Francia tenía menos de 3.000 coches, así que los hermanos Michelin regalaron casi 35.000 guías para que la gente condujera más (y gastara neumáticos). Las estrellas llegaron en 1926 y la escala de tres estrellas en 1931. Fuente: guide.michelin.com (historia de la Guía MICHELIN); Wikipedia, «Michelin Guide».\n\n¿Marketing genial o pura suerte? 👇",
+ "hashtags": [
+  "#emprendimiento",
+  "#marketing",
+  "#michelin"
+ ]
+}
