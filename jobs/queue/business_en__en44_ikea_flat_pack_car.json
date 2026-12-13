@@ -1,0 +1,492 @@
+{
+ "pillar": "must_know",
+ "topic": "IKEA flat-pack: founded 1943 by 17-year-old Ingvar Kamprad; name = his initials + Elmtaryd + Agunnaryd; per IKEA lore, in 1956 designer Gillis Lundgren took the legs off the Lövet table to fit it in his car, IKEA's first flat-pack piece",
+ "template": "T3",
+ "hook_type": "story",
+ "hook_text": "Flat-pack began with *a car*",
+ "scenes": [
+  {
+   "say": "IKEA's flat-pack started with a car.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 300,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "automobile",
+      "x": 760,
+      "y": 1150,
+      "size": 360,
+      "enter": "right",
+      "motion": "shake",
+      "delay": 0
+     },
+     {
+      "emoji": "chair",
+      "x": 560,
+      "y": 880,
+      "size": 200,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 3
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Sweden, 1943. A 17-year-old starts a mail-order business.",
+   "visual": {
+    "type": "map",
+    "country": "Sweden",
+    "label": "SMÅLAND, SWEDEN, 1943"
+   }
+  },
+  {
+   "say": "His name: Ingvar Kamprad.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "envelope",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "package",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "AGE 17"
+   }
+  },
+  {
+   "say": "The name? His initials, his farm, his village.",
+   "visual": {
+    "type": "list",
+    "title": "I-K-E-A",
+    "items": [
+     {
+      "emoji": "man",
+      "text": "Ingvar Kamprad"
+     },
+     {
+      "emoji": "house",
+      "text": "Elmtaryd"
+     },
+     {
+      "emoji": "houses",
+      "text": "Agunnaryd"
+     }
+    ],
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Five years later, he added furniture.",
+   "visual": {
+    "type": "stick",
+    "background": "warehouse",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 200,
+      "walk_to": 600,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "chair",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "couch-and-lamp",
+      "x": 850,
+      "y": 1080,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "1948"
+   }
+  },
+  {
+   "say": "But furniture is bulky to ship.",
+   "visual": {
+    "type": "stick",
+    "background": "warehouse",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 360,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "delivery-truck",
+      "x": 800,
+      "y": 1080,
+      "size": 320,
+      "enter": "right",
+      "motion": "shake"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Then, in 1956, came a photo shoot.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "camera",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "camera-with-flash",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "CATALOG PHOTOS"
+   }
+  },
+  {
+   "say": "Designer Gillis Lundgren had a table to move.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 200,
+      "walk_to": 560,
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "maple-leaf",
+      "x": 840,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "GILLIS LUNDGREN"
+   }
+  },
+  {
+   "say": "It didn't fit in his car.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 320,
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "automobile",
+      "x": 780,
+      "y": 1120,
+      "size": 340,
+      "enter": "pop",
+      "motion": "shake"
+     },
+     {
+      "emoji": "cross-mark",
+      "x": 780,
+      "y": 860,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "As IKEA lore goes, he took the legs off.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 360,
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "prop": {
+       "emoji": "carpentry-saw",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "automobile",
+      "x": 800,
+      "y": 1120,
+      "size": 320,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "LEGS OFF",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Flat, it fit. And an idea clicked.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 380,
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "thought": {
+       "emoji": "light-bulb"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "package",
+      "x": 820,
+      "y": 1100,
+      "size": 280,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Sell it flat. Let the buyer build it.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "couch-and-lamp",
+     "label": "BUILT: BULKY"
+    },
+    "right": {
+     "emoji": "package",
+     "label": "FLAT: EASY"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "That leaf-shaped table became IKEA's first flat-pack.",
+   "visual": {
+    "type": "document",
+    "title": "IKEA catalog",
+    "text": "LÖVET: a small leaf-shaped side table, sold in pieces for the buyer to assemble.",
+    "highlight": [
+     "LÖVET"
+    ],
+    "footer": "1956",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Lundgren later designed the Billy bookcase.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 360,
+      "color": "#9fe0c8",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "books",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "BILLY"
+   }
+  },
+  {
+   "say": "More than 140 million have been made.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 140,
+    "prefix": "",
+    "suffix": "M+",
+    "label": "BILLY BOOKCASES PRODUCED",
+    "emoji": "books",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "Today IKEA has over 500 stores.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 500,
+    "prefix": "",
+    "suffix": "+",
+    "label": "STORES IN 60 COUNTRIES",
+    "emoji": "department-store",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "My take? Limits make the best ideas.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "light-bulb",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A car too small built a giant.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "automobile",
+      "x": 820,
+      "y": 1080,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So next time you build a shelf, remember:",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "wrench",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "automobile"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "IKEA flat-pack began with a car 🚗",
+ "caption": "IKEA flat-pack began with a car 🚗\n\nIngvar Kamprad founded IKEA in 1943, aged 17, as a mail-order business; the name combines his initials with Elmtaryd (the family farm) and Agunnaryd (his village). Furniture came five years later. According to IKEA lore, in 1956 designer Gillis Lundgren could not fit the leaf-shaped LÖVET table into his car for a photo shoot, so he took the legs off; LÖVET is described as IKEA's first flat-pack piece (the car story is company legend, and one newspaper dates the table to 1959). Lundgren later designed the Billy bookcase, with over 140 million produced. IKEA has more than 500 stores in 60 countries. Source: Wikipedia, \"IKEA\" and \"Gillis Lundgren\"; Wallpaper; Dezeen.\n\nLove or hate building it yourself? 👇",
+ "hashtags": [
+  "#business",
+  "#ikea",
+  "#innovation"
+ ]
+}

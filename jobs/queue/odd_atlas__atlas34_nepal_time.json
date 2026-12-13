@@ -1,0 +1,589 @@
+{
+ "pillar": "comparisons",
+ "topic": "Nepal Standard Time, UTC+5:45: one of only three 45-minute time zones, 15 minutes ahead of India since 1986, with a standard meridian through Gaurishankar mountain",
+ "template": "T4",
+ "hook_type": "dato chocante",
+ "hook_text": "Clocks *15 minutes* off",
+ "scenes": [
+  {
+   "say": "In Nepal, the clocks are fifteen minutes off.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     84.1,
+     28.3
+    ],
+    "zoom": 14,
+    "countries": [
+     {
+      "name": "Nepal",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       85.32,
+       27.71
+      ],
+      "emoji": "alarm-clock",
+      "size": 250,
+      "delay": 0,
+      "label": "Nepal"
+     }
+    ],
+    "from": {
+     "center": [
+      84,
+      25
+     ],
+     "zoom": 2.5
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "Most time zones jump by whole hours.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "one-oclock",
+      "x": 700,
+      "y": 1050,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "two-oclock",
+      "x": 900,
+      "y": 1300,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ],
+    "callout": "+1 HOUR"
+   }
+  },
+  {
+   "say": "A few use half hours, like India.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 330,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "watch"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "twelve-thirty",
+      "x": 800,
+      "y": 1150,
+      "size": 300,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "UTC+5:30"
+   }
+  },
+  {
+   "say": "But Nepal is UTC plus five forty-five.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "NEPAL STANDARD TIME",
+    "sign": "UTC +5:45",
+    "stamp": "REAL",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "Cross the border from India,",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     84.1,
+     27.6
+    ],
+    "zoom": 12,
+    "countries": [
+     {
+      "name": "India",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Nepal",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       83.4,
+       27.5
+      ],
+      "emoji": "person-walking",
+      "size": 220,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      82,
+      25
+     ],
+     "zoom": 4
+    },
+    "border": [
+     "India",
+     "Nepal"
+    ]
+   }
+  },
+  {
+   "say": "and your watch is wrong by fifteen minutes.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "watch",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "stopwatch",
+      "x": 800,
+      "y": 1150,
+      "size": 300,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "+15 MIN"
+   }
+  },
+  {
+   "say": "Only three time zones on Earth do this.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 3,
+    "prefix": "",
+    "suffix": "",
+    "label": "time zones with a 45-minute offset",
+    "emoji": "globe-showing-asia-australia",
+    "background": "space"
+   }
+  },
+  {
+   "say": "New Zealand's Chatham Islands.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -176.5,
+     -44.0
+    ],
+    "zoom": 8,
+    "countries": [
+     {
+      "name": "New Zealand",
+      "color": "#3ecf8e"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -176.5,
+       -44.0
+      ],
+      "emoji": "desert-island",
+      "size": 240,
+      "delay": 0,
+      "label": "UTC+12:45"
+     }
+    ],
+    "from": {
+     "center": [
+      -176.5,
+      -44.0
+     ],
+     "zoom": 3
+    }
+   }
+  },
+  {
+   "say": "A few tiny towns in Australia.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     128.9,
+     -31.7
+    ],
+    "zoom": 5,
+    "countries": [
+     {
+      "name": "Australia",
+      "color": "#ffd23f"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       128.9,
+       -31.7
+      ],
+      "emoji": "motorway",
+      "size": 240,
+      "delay": 0,
+      "label": "UTC+8:45"
+     }
+    ],
+    "from": {
+     "center": [
+      134,
+      -25
+     ],
+     "zoom": 2
+    }
+   }
+  },
+  {
+   "say": "And one entire country: Nepal.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 320,
+      "color": "#ff6b4a"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "snow-capped-mountain",
+      "x": 790,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "A WHOLE COUNTRY"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "mood": "happy",
+      "char": "atlas",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "Nepal's time is set by a mountain.",
+   "visual": {
+    "type": "actors",
+    "background": "nature",
+    "actors": [
+     {
+      "emoji": "snow-capped-mountain",
+      "x": 540,
+      "y": 1100,
+      "size": 460,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "alarm-clock",
+      "x": 540,
+      "y": 1520,
+      "size": 230,
+      "enter": "drop",
+      "motion": "shake",
+      "delay": 5
+     }
+    ],
+    "label": "MOUNTAIN TIME",
+    "sfx": "hit",
+    "impact": true
+   }
+  },
+  {
+   "say": "Not Everest. One called Gaurishankar.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "cross-mark",
+     "label": "Everest"
+    },
+    "right": {
+     "emoji": "snow-capped-mountain",
+     "label": "Gaurishankar"
+    },
+    "background": "nature"
+   }
+  },
+  {
+   "say": "Its peak is 100 kilometers east of Kathmandu.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     85.8,
+     27.8
+    ],
+    "zoom": 40,
+    "countries": [
+     {
+      "name": "Nepal",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       85.32,
+       27.71
+      ],
+      "emoji": "round-pushpin",
+      "size": 200,
+      "delay": 0,
+      "label": "Kathmandu"
+     },
+     {
+      "at": [
+       86.33,
+       27.95
+      ],
+      "emoji": "snow-capped-mountain",
+      "size": 240,
+      "delay": 0,
+      "label": "Gaurishankar"
+     }
+    ],
+    "from": {
+     "center": [
+      84.1,
+      28.3
+     ],
+     "zoom": 14
+    }
+   }
+  },
+  {
+   "say": "Nepal's time meridian runs right through it.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "snow-capped-mountain",
+      "x": 790,
+      "y": 1250,
+      "size": 300,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "down-arrow",
+      "x": 790,
+      "y": 880,
+      "size": 190,
+      "enter": "top",
+      "motion": "bounce",
+      "delay": 5
+     }
+    ],
+    "callout": "STANDARD MERIDIAN"
+   }
+  },
+  {
+   "say": "Before 1986, Nepal used India's time.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "calendar",
+     "label": "1920 to 1985: UTC+5:30"
+    },
+    "right": {
+     "emoji": "calendar",
+     "label": "Since 1986: UTC+5:45"
+    },
+    "background": "office"
+   }
+  },
+  {
+   "say": "Then it pushed its clocks forward fifteen minutes.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#ff6b4a",
+      "prop": {
+       "emoji": "alarm-clock",
+       "size": 160
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "right-arrow",
+      "x": 790,
+      "y": 1150,
+      "size": 280,
+      "enter": "left",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "1 JAN 1986"
+   }
+  },
+  {
+   "say": "That's closer to Kathmandu's real solar time.",
+   "visual": {
+    "type": "actors",
+    "background": "sunset",
+    "actors": [
+     {
+      "emoji": "sun",
+      "x": 540,
+      "y": 1000,
+      "size": 400,
+      "enter": "bottom",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "cityscape",
+      "x": 540,
+      "y": 1480,
+      "size": 300,
+      "enter": "pop",
+      "motion": "none",
+      "delay": 4
+     }
+    ],
+    "label": "SOLAR TIME: +5:41"
+   }
+  },
+  {
+   "say": "My take? Best excuse ever to reset a watch.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "watch",
+      "x": 820,
+      "y": 1150,
+      "size": 290,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Which explains why,",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     84.1,
+     28.3
+    ],
+    "zoom": 5,
+    "countries": [
+     {
+      "name": "Nepal",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       85.32,
+       27.71
+      ],
+      "emoji": "alarm-clock",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      84.1,
+      28.3
+     ],
+     "zoom": 14
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "Why Nepal's clocks are 15 minutes off ⏰",
+ "caption": "Why Nepal's clocks are 15 minutes off ⏰\n\nNepal Standard Time is UTC+05:45, which puts the country 15 minutes ahead of India (UTC+05:30). It is one of only three time zones with a 45-minute offset, alongside New Zealand's Chatham Islands (UTC+12:45) and Australia's unofficial Central Western Time (UTC+08:45). Its standard meridian passes through the peak of Gaurishankar, a mountain about 100 km east of Kathmandu. Nepal kept local solar time until 1920 (Kathmandu was UTC+05:41:16), then used Indian Standard Time, and moved its clocks 15 minutes forward on 1 January 1986. Source: Wikipedia, \"Nepal Standard Time\", \"UTC+05:45\"; timeanddate.com.\n\nWould a 15-minute time change confuse you? 👇",
+ "hashtags": [
+  "#geography",
+  "#timezones",
+  "#nepal"
+ ]
+}

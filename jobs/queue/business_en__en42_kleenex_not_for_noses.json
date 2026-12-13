@@ -1,0 +1,518 @@
+{
+ "pillar": "must_know",
+ "topic": "Kleenex: launched 1924 as a cold cream remover, made from crepe paper first developed as a WWI gas mask filter; customers used it as a disposable handkerchief, and from 1930 the ads switched ('Don't Carry a Cold in Your Pocket')",
+ "template": "T3",
+ "hook_type": "dato chocante",
+ "hook_text": "Kleenex wasn't for *your nose*",
+ "scenes": [
+  {
+   "say": "Kleenex was never meant for your nose.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#9fe0c8",
+      "mood": "sad",
+      "prop": {
+       "emoji": "roll-of-paper",
+       "size": 220
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "nose",
+      "x": 560,
+      "y": 860,
+      "size": 220,
+      "enter": "pop",
+      "motion": "none",
+      "delay": 0
+     },
+     {
+      "emoji": "prohibited",
+      "x": 560,
+      "y": 860,
+      "size": 300,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 3
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "It began as a special crepe paper.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "page-facing-up",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "gear",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ],
+    "callout": "CELLUCOTTON CO."
+   }
+  },
+  {
+   "say": "First made as a filter in World War One.",
+   "visual": {
+    "type": "document",
+    "title": "Cellucotton Company",
+    "text": "A thin crepe paper developed during the First World War as a filter material.",
+    "highlight": [
+     "crepe paper"
+    ],
+    "footer": "1910s",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "In 1924, it reached stores as Kleenex.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "KLEENEX, 1924",
+    "actors": [
+     {
+      "emoji": "package",
+      "x": 540,
+      "y": 1150,
+      "size": 380,
+      "enter": "drop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "sparkles",
+      "x": 830,
+      "y": 880,
+      "size": 180,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "The pitch: wipe off your cold cream.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "prop": {
+       "emoji": "lotion-bottle",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "mirror",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "COLD CREAM REMOVER"
+   }
+  },
+  {
+   "say": "Ads promised the skin secret of movie stars.",
+   "visual": {
+    "type": "document",
+    "title": "Kleenex magazine ad, 1925",
+    "text": "The new secret of keeping a pretty skin as used by famous movie stars.",
+    "highlight": [
+     "famous movie stars"
+    ],
+    "footer": "First magazine ad, 1925",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "It was sold as a beauty product.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 330,
+      "color": "#ffd9a0",
+      "talk": true
+     },
+     {
+      "pose": "hold",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "lipstick",
+       "size": 170
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Then the head researcher had another idea.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "light-bulb"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "microscope",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Sell it for colds and hay fever.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 330,
+      "color": "#ffd9a0",
+      "talk": true,
+      "prop": {
+       "emoji": "roll-of-paper",
+       "size": 170
+      }
+     },
+     {
+      "pose": "think",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "thought": {
+       "emoji": "sneezing-face"
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "The ad chief said no.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "NEW IDEA",
+    "sign": "Tissues for colds",
+    "stamp": "REJECTED",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "He only allowed a small mention.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "newspaper",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "ONE SMALL AD"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "Customers were already blowing their noses in it.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "roll-of-paper",
+       "size": 190
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 770,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "sneezing-face",
+      "x": 550,
+      "y": 860,
+      "size": 220,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "THE REAL USE",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "They wrote letters to say so.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "envelope",
+      "x": 700,
+      "y": 1000,
+      "size": 220,
+      "enter": "top",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "envelope",
+      "x": 880,
+      "y": 1120,
+      "size": 220,
+      "enter": "top",
+      "motion": "bounce",
+      "delay": 4
+     }
+    ]
+   }
+  },
+  {
+   "say": "So in 1930, the ads switched.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "lotion-bottle",
+     "label": "BEFORE: COLD CREAM"
+    },
+    "right": {
+     "emoji": "sneezing-face",
+     "label": "AFTER: COLDS"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "New line: don't carry a cold in your pocket.",
+   "visual": {
+    "type": "document",
+    "title": "Kleenex advertising, 1930s",
+    "text": "Don't Carry a Cold in Your Pocket.",
+    "highlight": [
+     "Cold in Your Pocket"
+    ],
+    "footer": "1930s slogan",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "The side use became the main use.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-increasing",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Customers know your product better.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "speech-balloon",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Watch what they actually do with it.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "char": "nova",
+      "mood": "happy",
+      "thought": {
+       "emoji": "eyes"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "roll-of-paper",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They'll tell you what it's for. After all,",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "roll-of-paper",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "lotion-bottle"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Kleenex wasn't made for noses 🤧",
+ "caption": "Kleenex wasn't made for noses 🤧\n\nKleenex was introduced in 1924 as a cold cream remover, made from a crepe paper the Cellucotton Company had developed during the First World War as a gas mask filter. Its first magazine ad (1925) promised the skin secret of \"famous movie stars\". A few years later the head researcher pushed to market it for colds and hay fever; the advertising head declined but allowed a small mention. Kimberly-Clark says consumer letters backed the handkerchief use and the advertising switched in 1930; the 1930s slogan was \"Don't Carry a Cold in Your Pocket\". Source: Wikipedia, \"Kleenex\"; Kimberly-Clark / Kleenex brand history.\n\nWhat product do you use the \"wrong\" way? 👇",
+ "hashtags": [
+  "#business",
+  "#marketing",
+  "#history"
+ ]
+}

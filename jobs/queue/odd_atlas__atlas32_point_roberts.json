@@ -1,0 +1,550 @@
+{
+ "pillar": "borders",
+ "topic": "Point Roberts, Washington: US town on the tip of a Canadian peninsula, cut off by the 49th parallel (Oregon Treaty, 1846); 25 miles and two border crossings from the rest of the US; school only to 3rd grade",
+ "template": "T2",
+ "hook_type": "look at the map",
+ "hook_text": "An American town *stuck in Canada*",
+ "scenes": [
+  {
+   "say": "This American town is stuck in Canada.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -123.06,
+     48.99
+    ],
+    "zoom": 40,
+    "countries": [
+     {
+      "name": "United States of America",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Canada",
+      "color": "#ffd23f"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -123.06,
+       48.99
+      ],
+      "emoji": "houses",
+      "size": 250,
+      "delay": 0,
+      "label": "Point Roberts"
+     }
+    ],
+    "from": {
+     "center": [
+      -110,
+      45
+     ],
+     "zoom": 2.5
+    },
+    "border": [
+     "United States of America",
+     "Canada"
+    ],
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's called Point Roberts, Washington.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "houses",
+      "x": 780,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "POINT ROBERTS"
+   }
+  },
+  {
+   "say": "About twelve hundred people live here.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 1191,
+    "prefix": "",
+    "suffix": "",
+    "label": "residents (2020 census)",
+    "emoji": "houses",
+    "background": "street"
+   }
+  },
+  {
+   "say": "On barely five square miles of land.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 4.9,
+    "prefix": "",
+    "suffix": " sq mi",
+    "label": "square miles (12.65 km²)",
+    "emoji": "straight-ruler",
+    "background": "nature"
+   }
+  },
+  {
+   "say": "It hangs off the tip of a Canadian peninsula.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -123.06,
+     48.99
+    ],
+    "zoom": 60,
+    "countries": [
+     {
+      "name": "United States of America",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Canada",
+      "color": "#ffd23f"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -123.06,
+       48.99
+      ],
+      "emoji": "round-pushpin",
+      "size": 240,
+      "delay": 0,
+      "label": "Point Roberts"
+     }
+    ],
+    "from": {
+     "center": [
+      -123.06,
+      48.99
+     ],
+     "zoom": 14
+    },
+    "border": [
+     "United States of America",
+     "Canada"
+    ]
+   }
+  },
+  {
+   "say": "Water on three sides. Canada on the fourth.",
+   "visual": {
+    "type": "list",
+    "title": "What surrounds it",
+    "items": [
+     {
+      "emoji": "water-wave",
+      "text": "Water"
+     },
+     {
+      "emoji": "water-wave",
+      "text": "Water"
+     },
+     {
+      "emoji": "water-wave",
+      "text": "Water"
+     },
+     {
+      "emoji": "maple-leaf",
+      "text": "Canada"
+     }
+    ],
+    "background": "water"
+   }
+  },
+  {
+   "say": "So to reach the rest of America by land,",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 330,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "automobile"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "world-map",
+      "x": 800,
+      "y": 1150,
+      "size": 300,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "you drive twenty-five miles through Canada.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 25,
+    "prefix": "",
+    "suffix": " mi",
+    "label": "miles through British Columbia (40 km)",
+    "emoji": "automobile",
+    "background": "nature"
+   }
+  },
+  {
+   "say": "That means two border crossings each way.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 240,
+      "color": "#9ad0ff",
+      "prop": {
+       "emoji": "identification-card",
+       "size": 150
+      },
+      "walk_to": 460
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "passport-control",
+      "x": 800,
+      "y": 1000,
+      "size": 220,
+      "enter": "drop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "customs",
+      "x": 800,
+      "y": 1350,
+      "size": 220,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 6
+     }
+    ],
+    "callout": "2 BORDERS"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "mood": "happy",
+      "char": "atlas",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "Nobody set out to create this town.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 330,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "world-map",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "red-question-mark",
+      "x": 800,
+      "y": 800,
+      "size": 180,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 1846, a treaty drew the border.",
+   "visual": {
+    "type": "document",
+    "title": "OREGON TREATY",
+    "text": "The boundary between the United States and British territory shall follow the forty-ninth parallel of north latitude.",
+    "highlight": [
+     "forty-ninth parallel"
+    ],
+    "footer": "1846 (paraphrased)",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "A straight line along the 49th parallel.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "straight-ruler",
+      "x": 780,
+      "y": 1150,
+      "size": 340,
+      "enter": "left",
+      "motion": "none"
+     }
+    ],
+    "callout": "49°N"
+   }
+  },
+  {
+   "say": "It sliced off the tip of the peninsula.",
+   "visual": {
+    "type": "actors",
+    "background": "water",
+    "actors": [
+     {
+      "emoji": "mountain",
+      "x": 540,
+      "y": 1050,
+      "size": 380,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "scissors",
+      "x": 540,
+      "y": 1420,
+      "size": 260,
+      "enter": "left",
+      "motion": "shake",
+      "delay": 5
+     }
+    ],
+    "label": "CUT OFF",
+    "sfx": "hit",
+    "impact": true
+   }
+  },
+  {
+   "say": "That little tip landed on the American side.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "maple-leaf",
+     "label": "North of 49°: Canada"
+    },
+    "right": {
+     "emoji": "statue-of-liberty",
+     "label": "The tip: USA"
+    },
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Today the local school stops at third grade.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#ffd23f",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "school",
+      "x": 780,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "K TO GRADE 3"
+   }
+  },
+  {
+   "say": "Older kids ride a bus through Canada.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 240,
+      "color": "#9ad0ff",
+      "prop": {
+       "emoji": "backpack",
+       "size": 150
+      },
+      "walk_to": 440
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bus",
+      "x": 800,
+      "y": 1180,
+      "size": 340,
+      "enter": "right",
+      "motion": "shake"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Forty minutes, two borders, every school day.",
+   "visual": {
+    "type": "list",
+    "title": "The school run",
+    "items": [
+     {
+      "emoji": "stopwatch",
+      "text": "40 minutes"
+     },
+     {
+      "emoji": "passport-control",
+      "text": "Into Canada"
+     },
+     {
+      "emoji": "customs",
+      "text": "Back into USA"
+     }
+    ],
+    "background": "street"
+   }
+  },
+  {
+   "say": "My take? That's one serious school run.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bus",
+      "x": 820,
+      "y": 1150,
+      "size": 290,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "All because, on the map,",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -123.06,
+     48.99
+    ],
+    "zoom": 14,
+    "countries": [
+     {
+      "name": "United States of America",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Canada",
+      "color": "#ffd23f"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       -123.06,
+       48.99
+      ],
+      "emoji": "houses",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      -123.06,
+      48.99
+     ],
+     "zoom": 60
+    },
+    "border": [
+     "United States of America",
+     "Canada"
+    ],
+    "instant": true
+   }
+  }
+ ],
+ "title": "The American town stuck in Canada 🚧",
+ "caption": "The American town stuck in Canada 🚧\n\nPoint Roberts, Washington, sits on the southern tip of the Tsawwassen peninsula: 4.884 square miles (12.65 km²) and 1,191 residents at the 2020 census. The Oregon Treaty of 1846 fixed the US-British boundary along the 49th parallel, and the tip of the peninsula falls just south of that line. By land it can only be reached from the rest of the United States by driving about 25 miles (40 km) through British Columbia, with two international border crossings. The local primary school covers kindergarten to 3rd grade; from 4th grade, pupils take a roughly 40-minute ride through Canada to school on the US mainland. Source: Wikipedia, \"Point Roberts, Washington\", \"Oregon Treaty\".\n\nTwo borders before first period: would you do it? 👇",
+ "hashtags": [
+  "#geography",
+  "#borders",
+  "#pointroberts"
+ ]
+}

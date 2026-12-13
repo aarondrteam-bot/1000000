@@ -1,0 +1,538 @@
+{
+ "pillar": "borders",
+ "topic": "Llívia: Spanish town of 12.9 km² fully surrounded by France, because the 1659 Treaty of the Pyrenees ceded only 'villages' (33 of them) and Llívia had town status; confirmed in the 1660 Treaty of Llívia",
+ "template": "T2",
+ "hook_type": "look at the map",
+ "hook_text": "*One word* kept it Spanish",
+ "scenes": [
+  {
+   "say": "One word kept this town in Spain.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     1.98,
+     42.465
+    ],
+    "zoom": 45,
+    "countries": [
+     {
+      "name": "Spain",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "France",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       1.98,
+       42.465
+      ],
+      "emoji": "houses",
+      "size": 250,
+      "delay": 0,
+      "label": "Llívia"
+     }
+    ],
+    "from": {
+     "center": [
+      2,
+      44
+     ],
+     "zoom": 4
+    },
+    "border": [
+     "Spain",
+     "France"
+    ],
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's called Llívia, high in the Pyrenees.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "houses",
+      "x": 780,
+      "y": 1200,
+      "size": 320,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "snow-capped-mountain",
+      "x": 800,
+      "y": 850,
+      "size": 220,
+      "enter": "pop",
+      "motion": "none",
+      "delay": 4
+     }
+    ],
+    "callout": "LLÍVIA"
+   }
+  },
+  {
+   "say": "It's Spanish soil, completely surrounded by France.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "LLÍVIA",
+    "sign": "Spain, inside France",
+    "stamp": "REAL",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "About fifteen hundred people live here.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 1562,
+    "prefix": "",
+    "suffix": "",
+    "label": "residents (2025 register)",
+    "emoji": "houses",
+    "background": "street"
+   }
+  },
+  {
+   "say": "On just thirteen square kilometers.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 12.9,
+    "prefix": "",
+    "suffix": " km²",
+    "label": "square kilometers (about 5 sq mi)",
+    "emoji": "straight-ruler",
+    "background": "nature"
+   }
+  },
+  {
+   "say": "The rest of Spain is under two kilometers away.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 330,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "house"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "motorway",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "1.6 KM"
+   }
+  },
+  {
+   "say": "But France sits in between.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 330,
+      "color": "#ffd23f"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "stop-sign",
+      "x": 800,
+      "y": 1150,
+      "size": 300,
+      "enter": "drop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "FRANCE"
+   }
+  },
+  {
+   "say": "In 1659, Spain and France ended a long war.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#ffd23f",
+      "mood": "happy"
+     },
+     {
+      "pose": "stand",
+      "x": 760,
+      "color": "#9ad0ff",
+      "face": "left",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 540,
+      "y": 950,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "1659"
+   }
+  },
+  {
+   "say": "Spain agreed to hand over 33 villages.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 33,
+    "prefix": "",
+    "suffix": "",
+    "label": "villages of northern Cerdanya, to France",
+    "emoji": "houses",
+    "background": "nature"
+   }
+  },
+  {
+   "say": "Llívia sat right in the middle of them.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     1.98,
+     42.465
+    ],
+    "zoom": 60,
+    "countries": [
+     {
+      "name": "Spain",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "France",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       1.98,
+       42.465
+      ],
+      "emoji": "round-pushpin",
+      "size": 240,
+      "delay": 0,
+      "label": "Llívia"
+     }
+    ],
+    "from": {
+     "center": [
+      1.98,
+      42.465
+     ],
+     "zoom": 20
+    },
+    "border": [
+     "Spain",
+     "France"
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "mood": "happy",
+      "char": "atlas",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "The treaty only said \"villages\".",
+   "visual": {
+    "type": "document",
+    "title": "TREATY OF THE PYRENEES",
+    "text": "Only the villages of the valley were to be ceded to France.",
+    "highlight": [
+     "villages"
+    ],
+    "footer": "1659 (paraphrased)",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "And Llívia was officially a town.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "LLÍVIA",
+    "sign": "A village?",
+    "stamp": "FALSE",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "It was the ancient capital of the region.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 320,
+      "color": "#ffd23f"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "castle",
+      "x": 790,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "crown",
+      "x": 790,
+      "y": 800,
+      "size": 180,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ],
+    "callout": "CAPITAL OF CERDANYA"
+   }
+  },
+  {
+   "say": "Not a village, so not part of the deal.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "houses",
+     "label": "33 villages: France"
+    },
+    "right": {
+     "emoji": "castle",
+     "label": "1 town: Spain"
+    },
+    "background": "meeting"
+   }
+  },
+  {
+   "say": "In 1660, a second treaty confirmed it.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#9ad0ff",
+      "prop": {
+       "emoji": "fountain-pen",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "scroll",
+      "x": 790,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "check-mark-button",
+      "x": 790,
+      "y": 800,
+      "size": 170,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 6
+     }
+    ],
+    "callout": "TREATY OF LLÍVIA"
+   }
+  },
+  {
+   "say": "A neutral road once linked it to Spain.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 240,
+      "color": "#ffd23f",
+      "walk_to": 460
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "motorway",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "NEUTRAL ROAD"
+   }
+  },
+  {
+   "say": "And the town has stayed Spanish ever since.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 320,
+      "color": "#ffd23f"
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "color": "#ff6b4a",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "houses",
+      "x": 540,
+      "y": 950,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "STILL SPAIN"
+   }
+  },
+  {
+   "say": "My take? Always read the fine print.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "scroll",
+      "x": 820,
+      "y": 1150,
+      "size": 290,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Because in these mountains,",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     1.98,
+     42.465
+    ],
+    "zoom": 8,
+    "countries": [
+     {
+      "name": "Spain",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "France",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       1.98,
+       42.465
+      ],
+      "emoji": "houses",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      1.98,
+      42.465
+     ],
+     "zoom": 45
+    },
+    "border": [
+     "Spain",
+     "France"
+    ],
+    "instant": true
+   }
+  }
+ ],
+ "title": "The Spanish town trapped inside France 🏘️",
+ "caption": "The Spanish town trapped inside France 🏘️\n\nLlívia is a Spanish municipality of 12.9 km² and 1,562 residents (2025 register) entirely surrounded by French territory; a corridor about 1.6 km wide separates it from the rest of Spain. The Treaty of the Pyrenees (1659) gave France the villages of northern Cerdanya, 33 in all, but Llívia held the status of a town (\"vila\"), as the ancient capital of Cerdanya, so it stayed Spanish. That was confirmed in the Treaty of Llívia in 1660 (sources give 12 or 22 November). Before the Schengen era, the road to Spain was treated as a customs-free \"neutral road\". Source: Wikipedia, \"Llívia\", \"Treaty of the Pyrenees\"; CNN Travel.\n\nVillage or town: does one word matter that much? 👇",
+ "hashtags": [
+  "#geography",
+  "#borders",
+  "#spain"
+ ]
+}

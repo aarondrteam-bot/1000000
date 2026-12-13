@@ -1,0 +1,536 @@
+{
+ "pillar": "must_know",
+ "topic": "Ben & Jerry's: founders split a $5 Penn State correspondence course on ice cream making, started with $12,000 ($4,000 borrowed) in a renovated gas station in Burlington, Vermont (1978); Ben's anosmia led to the chunks; sold to Unilever for $326M in 2000",
+ "template": "T2",
+ "hook_type": "cifra absurda",
+ "hook_text": "A *$5 class* built Ben & Jerry's",
+ "scenes": [
+  {
+   "say": "A 5 dollar class built Ben & Jerry's.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 230
+      }
+     },
+     {
+      "pose": "hold",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "prop": {
+       "emoji": "dollar-banknote",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "graduation-cap",
+      "x": 560,
+      "y": 860,
+      "size": 220,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Ben Cohen and Jerry Greenfield were childhood friends.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     },
+     {
+      "pose": "stand",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 550,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "BEN & JERRY"
+   }
+  },
+  {
+   "say": "They wanted a food business. First idea: bagels.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "bagel"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bagel",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But the bagel equipment cost too much.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "PLAN A",
+    "sign": "A bagel business",
+    "stamp": "TOO PRICEY",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Ice cream was cheaper.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "bagel",
+     "label": "BAGELS: EXPENSIVE"
+    },
+    "right": {
+     "emoji": "ice-cream",
+     "label": "ICE CREAM: CHEAPER"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "One problem: they had to learn how.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 330,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "shrug",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-question-mark",
+      "x": 550,
+      "y": 860,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "So they split a Penn State mail course.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "envelope",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "books",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "BY MAIL"
+   }
+  },
+  {
+   "say": "Price: 5 dollars. For both.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 5,
+    "prefix": "$",
+    "suffix": "",
+    "label": "ICE CREAM MAKING COURSE",
+    "emoji": "graduation-cap",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "The tests were open book.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     },
+     {
+      "pose": "sit",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "open-book",
+      "x": 550,
+      "y": 1000,
+      "size": 220,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They scraped together 12,000 dollars.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 12000,
+    "prefix": "$",
+    "suffix": "",
+    "label": "STARTING MONEY",
+    "emoji": "money-bag",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "A third of it borrowed from a bank.",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "dollar-banknote",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bank",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "$4,000 LOAN"
+   }
+  },
+  {
+   "say": "In 1978, they opened in an old gas station.",
+   "visual": {
+    "type": "map",
+    "country": "United States of America",
+    "label": "BURLINGTON, VERMONT, 1978"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "Ben has almost no sense of smell.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "nose",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "cross-mark",
+      "x": 820,
+      "y": 1050,
+      "size": 320,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ],
+    "callout": "ANOSMIA",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "So he judged ice cream by texture.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "spoon",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "ice-cream",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "MOUTHFEEL"
+   }
+  },
+  {
+   "say": "That's why it's packed with big chunks.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "BIG CHUNKS",
+    "actors": [
+     {
+      "emoji": "ice-cream",
+      "x": 540,
+      "y": 1180,
+      "size": 380,
+      "enter": "pop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "cookie",
+      "x": 250,
+      "y": 950,
+      "size": 200,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 3
+     },
+     {
+      "emoji": "chocolate-bar",
+      "x": 830,
+      "y": 950,
+      "size": 200,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "His weakness became the signature.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "trophy",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 2000, Unilever paid 326 million dollars.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 326,
+    "prefix": "$",
+    "suffix": "M",
+    "label": "UNILEVER BUYS BEN & JERRY'S, 2000",
+    "emoji": "money-bag",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "My take? You don't need a big start.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "seedling",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "You need a cheap first step.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 250,
+      "walk_to": 520,
+      "char": "nova",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "dollar-banknote",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Not bad for two friends, considering",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "graduation-cap"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "A $5 class built Ben & Jerry's 🍦",
+ "caption": "A $5 class built Ben & Jerry's 🍦\n\nChildhood friends Ben Cohen and Jerry Greenfield first considered bagels, but the equipment cost too much. They split a $5 Penn State correspondence course on ice cream making (open-book tests), put together $12,000, of which $4,000 was a bank loan, and opened on May 5, 1978 in a renovated gas station in Burlington, Vermont. Cohen has severe anosmia and relies on texture, which led to the brand's big chunks. Unilever bought the company for $326 million in April 2000. Source: CNBC (2019); Wikipedia, \"Ben & Jerry's\".\n\nWhat would you learn for $5? 👇",
+ "hashtags": [
+  "#business",
+  "#entrepreneur",
+  "#startup"
+ ]
+}

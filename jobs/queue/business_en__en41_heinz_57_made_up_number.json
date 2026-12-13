@@ -1,0 +1,477 @@
+{
+ "pillar": "must_know",
+ "topic": "Heinz 57: Henry J. Heinz coined '57 varieties' in 1896 after seeing a '21 styles' shoe ad on a New York elevated train; the company already sold more than 60 products; 5 and 7 were his and his wife's lucky numbers",
+ "template": "T2",
+ "hook_type": "creencia rota",
+ "hook_text": "Heinz never had *57 varieties*",
+ "scenes": [
+  {
+   "say": "Heinz never had 57 varieties.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "jar",
+       "size": 240
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-question-mark",
+      "x": 560,
+      "y": 860,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Henry Heinz was riding a New York train.",
+   "visual": {
+    "type": "map",
+    "country": "United States of America",
+    "label": "NEW YORK CITY"
+   }
+  },
+  {
+   "say": "He spotted a shoe store ad.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 360,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "mans-shoe",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "SEEN FROM THE TRAIN"
+   }
+  },
+  {
+   "say": "It bragged about 21 styles.",
+   "visual": {
+    "type": "document",
+    "title": "Seen from the train",
+    "text": "A shoe store advertisement boasting 21 styles.",
+    "highlight": [
+     "21 styles"
+    ],
+    "footer": "New York elevated train, 1890s",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "He loved it. A number sticks.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "thought": {
+       "emoji": "light-bulb"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "input-numbers",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "So he wanted one for his own company.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 200,
+      "walk_to": 620,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "jar",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "factory",
+      "x": 850,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Heinz already sold more than 60 products.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 60,
+    "prefix": "",
+    "suffix": "+",
+    "label": "HEINZ PRODUCTS IN 1896",
+    "emoji": "jar",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "Pickles, horseradish, vinegar, sauerkraut.",
+   "visual": {
+    "type": "list",
+    "title": "On sale",
+    "items": [
+     {
+      "emoji": "cucumber",
+      "text": "Pickles"
+     },
+     {
+      "emoji": "jar",
+      "text": "Horseradish"
+     },
+     {
+      "emoji": "droplet",
+      "text": "Vinegar"
+     },
+     {
+      "emoji": "leafy-green",
+      "text": "Sauerkraut"
+     }
+    ],
+    "background": "wood"
+   }
+  },
+  {
+   "say": "The honest number was 60-plus.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "THE REAL COUNT",
+    "sign": "More than 60 products",
+    "stamp": "REAL",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "He picked 57 anyway.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "label",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "57 VARIETIES, 1896",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Five was his lucky number.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "four-leaf-clover",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "5 = HIS"
+   }
+  },
+  {
+   "say": "Seven was his wife's.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 330,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "celebrate",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "four-leaf-clover",
+      "x": 550,
+      "y": 860,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "7 = HERS"
+   }
+  },
+  {
+   "say": "Not a count. Just a number he liked.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "clipboard",
+     "label": "REAL: 60+"
+    },
+    "right": {
+     "emoji": "glowing-star",
+     "label": "CHOSEN: 57"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "The first product sold under it? Horseradish.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "talk": true,
+      "prop": {
+       "emoji": "jar",
+       "size": 200
+      }
+     },
+     {
+      "pose": "think",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "thought": {
+       "emoji": "red-question-mark"
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "By 1940, Heinz 57 was its own sauce.",
+   "visual": {
+    "type": "document",
+    "title": "H. J. Heinz Company",
+    "text": "The slogan became so famous that it turned into a product name: Heinz 57 steak sauce.",
+    "highlight": [
+     "Heinz 57"
+    ],
+    "footer": "By 1940",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "And 57 is still printed on the bottle.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "tomato",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "magnifying-glass-tilted-left",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ],
+    "callout": "STILL THERE"
+   }
+  },
+  {
+   "say": "My take? A made-up number beat the real one.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "input-numbers",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Specific sounds true. Even when it isn't.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 400,
+      "char": "nova",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bullseye",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Count them yourself, and you'll see why",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "jar",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "input-numbers"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Heinz never had 57 varieties 🍅",
+ "caption": "Heinz never had 57 varieties 🍅\n\nHenry J. Heinz introduced the \"57 varieties\" slogan in 1896. He later said the idea came from a shoe store ad boasting \"21 styles\" that he saw while riding an elevated train in New York City. His company was already selling more than 60 products; he said he chose 5 because it was his lucky number and 7 because it was his wife's. The first product promoted under the slogan was prepared horseradish, and by 1940 \"Heinz 57\" was used as the name of a steak sauce. Source: Wikipedia, \"Heinz 57\" and \"Henry J. Heinz\".\n\nWould the real number have worked as well? 👇",
+ "hashtags": [
+  "#business",
+  "#marketing",
+  "#branding"
+ ]
+}

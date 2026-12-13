@@ -1,0 +1,510 @@
+{
+ "pillar": "comparisons",
+ "topic": "Point Nemo, the oceanic pole of inaccessibility: 2,688 km from the nearest land, ISS crews are sometimes the closest humans, and it is the centre of the spacecraft cemetery (263+ craft, Mir in 2001)",
+ "template": "T1",
+ "hook_type": "dato chocante",
+ "hook_text": "Closest humans? *Astronauts*",
+ "scenes": [
+  {
+   "say": "The closest humans to this spot? Astronauts.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -123.39,
+     -48.88
+    ],
+    "zoom": 3,
+    "countries": [],
+    "markers": [
+     {
+      "at": [
+       -123.39,
+       -48.88
+      ],
+      "emoji": "round-pushpin",
+      "size": 250,
+      "delay": 0,
+      "label": "Point Nemo"
+     }
+    ],
+    "from": {
+     "center": [
+      -150,
+      -20
+     ],
+     "zoom": 1.2
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "This is Point Nemo, in the South Pacific.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "water-wave",
+      "x": 780,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "POINT NEMO"
+   }
+  },
+  {
+   "say": "It's the ocean's farthest point from any land.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "POINT NEMO",
+    "sign": "Farthest point in the ocean from land",
+    "stamp": "TRUE",
+    "background": "water"
+   }
+  },
+  {
+   "say": "The nearest land is 2,688 kilometers away.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 2688,
+    "prefix": "",
+    "suffix": " km",
+    "label": "kilometers to the nearest land (1,670 mi)",
+    "emoji": "water-wave",
+    "background": "water"
+   }
+  },
+  {
+   "say": "In three different directions.",
+   "visual": {
+    "type": "actors",
+    "background": "water",
+    "actors": [
+     {
+      "emoji": "up-arrow",
+      "x": 540,
+      "y": 900,
+      "size": 220,
+      "enter": "bottom",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "right-arrow",
+      "x": 830,
+      "y": 1150,
+      "size": 220,
+      "enter": "left",
+      "motion": "bounce",
+      "delay": 4
+     },
+     {
+      "emoji": "down-arrow",
+      "x": 540,
+      "y": 1420,
+      "size": 220,
+      "enter": "top",
+      "motion": "bounce",
+      "delay": 8
+     },
+     {
+      "emoji": "round-pushpin",
+      "x": 540,
+      "y": 1150,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "label": "3 DIRECTIONS"
+   }
+  },
+  {
+   "say": "An islet near Pitcairn. One by Easter Island.",
+   "visual": {
+    "type": "list",
+    "title": "Nearest land",
+    "items": [
+     {
+      "emoji": "desert-island",
+      "text": "Ducie Island"
+     },
+     {
+      "emoji": "moai",
+      "text": "Motu Nui"
+     },
+     {
+      "emoji": "ice",
+      "text": "Maher Island"
+     }
+    ],
+    "background": "water"
+   }
+  },
+  {
+   "say": "And one off Antarctica.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 330,
+      "color": "#9ad0ff",
+      "thought": {
+       "emoji": "penguin"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "ice",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "cold-face",
+      "x": 800,
+      "y": 800,
+      "size": 170,
+      "enter": "drop",
+      "motion": "shake",
+      "delay": 6
+     }
+    ],
+    "callout": "ANTARCTICA"
+   }
+  },
+  {
+   "say": "Nobody lives on any of them.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 330,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "desert-island",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "prohibited",
+      "x": 800,
+      "y": 1150,
+      "size": 220,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 6
+     }
+    ],
+    "callout": "0 PEOPLE"
+   }
+  },
+  {
+   "say": "The space station orbits 400 kilometers up.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 400,
+    "prefix": "",
+    "suffix": " km",
+    "label": "kilometers up (about 250 mi)",
+    "emoji": "satellite",
+    "background": "space"
+   }
+  },
+  {
+   "say": "So when it flies over, its crew is closer.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "astronaut",
+     "label": "ISS crew: ~400 km"
+    },
+    "right": {
+     "emoji": "desert-island",
+     "label": "Land: 2,688 km"
+    },
+    "background": "space"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "space",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "mood": "happy",
+      "char": "atlas",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "This empty spot is also a graveyard.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "actors": [
+     {
+      "emoji": "headstone",
+      "x": 540,
+      "y": 1100,
+      "size": 400,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "water-wave",
+      "x": 540,
+      "y": 1500,
+      "size": 300,
+      "enter": "bottom",
+      "motion": "float",
+      "delay": 4
+     }
+    ],
+    "label": "SPACECRAFT CEMETERY",
+    "sfx": "hit",
+    "impact": true
+   }
+  },
+  {
+   "say": "Space agencies crash old spacecraft here on purpose.",
+   "visual": {
+    "type": "stick",
+    "background": "space",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "satellite",
+      "x": 760,
+      "y": 950,
+      "size": 260,
+      "enter": "top",
+      "motion": "shake"
+     },
+     {
+      "emoji": "water-wave",
+      "x": 800,
+      "y": 1450,
+      "size": 280,
+      "enter": "pop",
+      "motion": "float",
+      "delay": 6
+     }
+    ],
+    "callout": "ON PURPOSE"
+   }
+  },
+  {
+   "say": "More than 263 came down between 1971 and 2016.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 263,
+    "prefix": "+",
+    "suffix": "",
+    "label": "spacecraft, 1971 to 2016 (at least)",
+    "emoji": "satellite",
+    "background": "space"
+   }
+  },
+  {
+   "say": "Even Russia's Mir space station, in 2001.",
+   "visual": {
+    "type": "document",
+    "title": "SPACECRAFT CEMETERY",
+    "text": "Mir, Russia's space station, was brought down into the South Pacific in March 2001.",
+    "highlight": [
+     "March 2001"
+    ],
+    "footer": "Source: Wikipedia",
+    "style": "old",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Out here, falling debris is unlikely to hit anyone.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 320,
+      "color": "#3ecf8e"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "comet",
+      "x": 780,
+      "y": 1000,
+      "size": 280,
+      "enter": "top",
+      "motion": "shake"
+     },
+     {
+      "emoji": "check-mark-button",
+      "x": 800,
+      "y": 1450,
+      "size": 170,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 7
+     }
+    ]
+   }
+  },
+  {
+   "say": "A Croatian engineer located the point in 1992.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 320,
+      "color": "#ffd23f",
+      "prop": {
+       "emoji": "laptop",
+       "size": 160
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "world-map",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "1992"
+   }
+  },
+  {
+   "say": "He named it after Jules Verne's Captain Nemo.",
+   "visual": {
+    "type": "document",
+    "title": "TWENTY THOUSAND LEAGUES UNDER THE SEAS",
+    "text": "Captain Nemo. In Latin, \"nemo\" means \"nobody\".",
+    "highlight": [
+     "\"nobody\""
+    ],
+    "footer": "Jules Verne, 1870",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "My take? Nobody is the perfect name.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "water-wave",
+      "x": 820,
+      "y": 1150,
+      "size": 290,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Which is exactly why",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     -123.39,
+     -48.88
+    ],
+    "zoom": 1.2,
+    "countries": [],
+    "markers": [
+     {
+      "at": [
+       -123.39,
+       -48.88
+      ],
+      "emoji": "round-pushpin",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      -123.39,
+      -48.88
+     ],
+     "zoom": 3
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "Where astronauts are the closest humans 🛰️",
+ "caption": "Where astronauts are the closest humans 🛰️\n\nPoint Nemo, the oceanic pole of inaccessibility (about 48°52.6′S 123°23.6′W), is the place in the ocean farthest from land: roughly 2,688 km (1,670 mi) from Ducie Island in the Pitcairn group, Motu Nui off Easter Island and Maher Island off Antarctica, all uninhabited. The International Space Station orbits at about 400 km, so when it passes overhead its crew are sometimes the nearest people. Survey engineer Hrvoje Lukatela calculated the point in 1992 and named it after Jules Verne's Captain Nemo (\"nemo\" is Latin for \"nobody\"). The surrounding area is the \"spacecraft cemetery\": more than 263 spacecraft were disposed of there between 1971 and 2016, including Mir in March 2001. Source: Wikipedia, \"Pole of inaccessibility\", \"Spacecraft cemetery\"; BBC Sky at Night Magazine.\n\nCould you handle being that far from everyone? 👇",
+ "hashtags": [
+  "#geography",
+  "#pointnemo",
+  "#ocean"
+ ]
+}

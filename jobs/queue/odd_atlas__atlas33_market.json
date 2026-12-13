@@ -1,0 +1,560 @@
+{
+ "pillar": "borders",
+ "topic": "Märket: 3.3-hectare skerry split between Sweden and Finland since 1809; the 1885 lighthouse was built on the Swedish side, so in 1985 the border was redrawn as an inverted S with no net land transfer",
+ "template": "T1",
+ "hook_type": "dato chocante",
+ "hook_text": "A rock with a *zigzag border*",
+ "scenes": [
+  {
+   "say": "This tiny rock has a zigzag border.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     19.13,
+     60.3
+    ],
+    "zoom": 30,
+    "countries": [
+     {
+      "name": "Sweden",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Finland",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       19.13,
+       60.3
+      ],
+      "emoji": "rock",
+      "size": 250,
+      "delay": 0,
+      "label": "Märket"
+     }
+    ],
+    "from": {
+     "center": [
+      18,
+      60
+     ],
+     "zoom": 3
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's called Märket, in the Baltic Sea.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "rock",
+      "x": 780,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "MÄRKET"
+   }
+  },
+  {
+   "say": "Sweden owns one half. Finland owns the other.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "rock",
+     "label": "West: Sweden"
+    },
+    "right": {
+     "emoji": "rock",
+     "label": "East: Finland"
+    },
+    "background": "water"
+   }
+  },
+  {
+   "say": "It's only 350 meters long.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 350,
+    "prefix": "",
+    "suffix": " m",
+    "label": "meters long, 150 wide (about 1,150 x 490 ft)",
+    "emoji": "straight-ruler",
+    "background": "water"
+   }
+  },
+  {
+   "say": "The whole thing is about eight acres.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 8.2,
+    "prefix": "",
+    "suffix": " acres",
+    "label": "acres (3.3 hectares)",
+    "emoji": "rock",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "It's the smallest sea island two countries share.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "MÄRKET",
+    "sign": "Smallest sea island shared by two countries",
+    "stamp": "TRUE",
+    "background": "water"
+   }
+  },
+  {
+   "say": "Nobody lives here. Just a lighthouse.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "actors": [
+     {
+      "emoji": "rock",
+      "x": 540,
+      "y": 1380,
+      "size": 420,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "tokyo-tower",
+      "x": 540,
+      "y": 1020,
+      "size": 380,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 4
+     }
+    ],
+    "label": "LIGHTHOUSE ONLY"
+   }
+  },
+  {
+   "say": "Since 1809, the border ran straight across.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "straight-ruler",
+      "x": 780,
+      "y": 1150,
+      "size": 340,
+      "enter": "left",
+      "motion": "none"
+     }
+    ],
+    "callout": "1809"
+   }
+  },
+  {
+   "say": "Then, in 1885, Finland built that lighthouse.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#9ad0ff",
+      "prop": {
+       "emoji": "hammer",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "tokyo-tower",
+      "x": 790,
+      "y": 1120,
+      "size": 340,
+      "enter": "bottom",
+      "motion": "none"
+     },
+     {
+      "emoji": "building-construction",
+      "x": 790,
+      "y": 1500,
+      "size": 180,
+      "enter": "pop",
+      "motion": "shake",
+      "delay": 6
+     }
+    ],
+    "callout": "1885"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "mood": "happy",
+      "char": "atlas",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "They built it on the Swedish side.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "tokyo-tower",
+      "x": 790,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "shake"
+     },
+     {
+      "emoji": "cross-mark",
+      "x": 790,
+      "y": 800,
+      "size": 180,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 6
+     }
+    ],
+    "callout": "WRONG SIDE",
+    "sfx": "hit",
+    "impact": true
+   }
+  },
+  {
+   "say": "And it stayed that way for a century.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 100,
+    "prefix": "",
+    "suffix": " yrs",
+    "label": "years on the wrong side (1885 to 1985)",
+    "emoji": "hourglass-done",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "In 1985, the two countries fixed it.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#ffd23f",
+      "mood": "happy"
+     },
+     {
+      "pose": "stand",
+      "x": 760,
+      "color": "#9ad0ff",
+      "face": "left",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 540,
+      "y": 950,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "1985"
+   }
+  },
+  {
+   "say": "But neither side wanted to lose any land.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 320,
+      "color": "#ffd23f"
+     },
+     {
+      "pose": "think",
+      "x": 760,
+      "color": "#9ad0ff",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "balance-scale",
+      "x": 540,
+      "y": 950,
+      "size": 260,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "So they bent the border into an S.",
+   "visual": {
+    "type": "actors",
+    "background": "water",
+    "actors": [
+     {
+      "emoji": "rock",
+      "x": 540,
+      "y": 1150,
+      "size": 460,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "counterclockwise-arrows-button",
+      "x": 540,
+      "y": 1150,
+      "size": 220,
+      "enter": "drop",
+      "motion": "spin",
+      "delay": 5
+     }
+    ],
+    "label": "S-SHAPED BORDER",
+    "burst": true
+   }
+  },
+  {
+   "say": "Finland got the lighthouse. Sweden got equal land back.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 320,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "tokyo-tower",
+      "x": 790,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "check-mark-button",
+      "x": 790,
+      "y": 800,
+      "size": 170,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "The coastline stayed put, to protect fishing rights.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#ffd23f",
+      "prop": {
+       "emoji": "fishing-pole",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "fish",
+      "x": 800,
+      "y": 1250,
+      "size": 260,
+      "enter": "bottom",
+      "motion": "float"
+     }
+    ],
+    "callout": "FISHING RIGHTS"
+   }
+  },
+  {
+   "say": "Now the line zigzags across bare rock.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 240,
+      "color": "#ffd9a0",
+      "walk_to": 460
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "right-arrow",
+      "x": 720,
+      "y": 1000,
+      "size": 170,
+      "enter": "left",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "left-arrow",
+      "x": 860,
+      "y": 1200,
+      "size": 170,
+      "enter": "right",
+      "motion": "bounce",
+      "delay": 4
+     },
+     {
+      "emoji": "right-arrow",
+      "x": 720,
+      "y": 1400,
+      "size": 170,
+      "enter": "left",
+      "motion": "bounce",
+      "delay": 8
+     }
+    ]
+   }
+  },
+  {
+   "say": "My take? Easier than moving a whole lighthouse.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "tokyo-tower",
+      "x": 820,
+      "y": 1150,
+      "size": 290,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And that's exactly why",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     19.13,
+     60.3
+    ],
+    "zoom": 3,
+    "countries": [
+     {
+      "name": "Sweden",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Finland",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       19.13,
+       60.3
+      ],
+      "emoji": "rock",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      19.13,
+      60.3
+     ],
+     "zoom": 30
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "The tiny rock with a zigzag border 🪨",
+ "caption": "The tiny rock with a zigzag border 🪨\n\nMärket is an uninhabited 3.3-hectare (8.2-acre) skerry in the Baltic, about 350 m long and 150 m wide, divided between Sweden and Finland (Åland) since the Treaty of Fredrikshamn in 1809. In 1885 the Grand Duchy of Finland, then part of the Russian Empire, built a lighthouse on it, on what was the Swedish part of the rock. The border was adjusted in 1985 so the lighthouse stands on Finnish territory: it now runs in an inverted S about 480 m long, with no net transfer of territory, and the ownership of the coastline was left unchanged to protect each country's fishing rights. The lighthouse has been automated since 1979. Wikipedia describes Märket as the smallest sea island shared by two countries. Source: Wikipedia, \"Märket\".\n\nRedraw the border or move the lighthouse? 👇",
+ "hashtags": [
+  "#geography",
+  "#borders",
+  "#finland"
+ ]
+}

@@ -1,0 +1,540 @@
+{
+ "pillar": "must_know",
+ "topic": "Chupa Chups: Enric Bernat took over the company in 1958 and renamed it (from Spanish 'chupar'); Salvador Dalí designed the daisy logo in 1969 and advised putting it on top of the wrapper; sold in over 150 countries",
+ "template": "T2",
+ "hook_type": "dato chocante",
+ "hook_text": "*Dalí* drew this lollipop logo",
+ "scenes": [
+  {
+   "say": "Salvador Dalí designed a lollipop logo.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "lollipop",
+       "size": 240
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "artist-palette",
+      "x": 560,
+      "y": 860,
+      "size": 230,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Yes, the melting clocks painter.",
+   "visual": {
+    "type": "actors",
+    "background": "sunset",
+    "label": "SALVADOR DALÍ",
+    "actors": [
+     {
+      "emoji": "framed-picture",
+      "x": 400,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "alarm-clock",
+      "x": 780,
+      "y": 1150,
+      "size": 260,
+      "enter": "drop",
+      "motion": "swing",
+      "delay": 4
+     }
+    ]
+   }
+  },
+  {
+   "say": "Spain, 1958. Enric Bernat takes over a candy firm.",
+   "visual": {
+    "type": "map",
+    "country": "Spain",
+    "label": "SPAIN, 1958"
+   }
+  },
+  {
+   "say": "His idea: candy on a stick.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "light-bulb"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "lollipop",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "ENRIC BERNAT"
+   }
+  },
+  {
+   "say": "So kids could eat it without sticky hands.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#9fe0c8",
+      "scale": 0.8,
+      "prop": {
+       "emoji": "lollipop",
+       "size": 170
+      }
+     },
+     {
+      "pose": "stand",
+      "x": 770,
+      "face": "left",
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "He named it Chupa Chups.",
+   "visual": {
+    "type": "document",
+    "title": "Chupa Chups",
+    "text": "From the Spanish verb chupar: to suck.",
+    "highlight": [
+     "chupar"
+    ],
+    "footer": "Renamed in 1958",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "By 1969, he wanted a better logo.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "red-question-mark"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "label",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "So he went straight to Dalí.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 600,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "lollipop",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "artist-palette",
+      "x": 850,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They met over coffee.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 330,
+      "color": "#ffd9a0",
+      "talk": true
+     },
+     {
+      "pose": "sit",
+      "x": 770,
+      "face": "left",
+      "color": "#d9b3ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hot-beverage",
+      "x": 550,
+      "y": 1000,
+      "size": 200,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "1969"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "Dalí reportedly sketched it in about an hour.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#d9b3ff",
+      "mood": "happy",
+      "prop": {
+       "emoji": "pencil",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "stopwatch",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "ABOUT 1 HOUR",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "A daisy shape, in red and yellow.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "THE DAISY LOGO",
+    "actors": [
+     {
+      "emoji": "blossom",
+      "x": 540,
+      "y": 1150,
+      "size": 420,
+      "enter": "pop",
+      "motion": "spin"
+     },
+     {
+      "emoji": "pencil",
+      "x": 850,
+      "y": 900,
+      "size": 180,
+      "enter": "right",
+      "motion": "swing",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then he gave one more piece of advice.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "color": "#d9b3ff",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "light-bulb",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Put the logo on top of the wrapper.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 360,
+      "color": "#d9b3ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "lollipop",
+      "x": 820,
+      "y": 1100,
+      "size": 320,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "down-arrow",
+      "x": 820,
+      "y": 830,
+      "size": 180,
+      "enter": "top",
+      "motion": "bounce",
+      "delay": 5
+     }
+    ],
+    "callout": "ON TOP, NOT THE SIDE"
+   }
+  },
+  {
+   "say": "So it's seen whole, from any angle.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 300,
+      "color": "#9fe0c8",
+      "mood": "happy"
+     },
+     {
+      "pose": "stand",
+      "x": 800,
+      "face": "left",
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "lollipop",
+      "x": 550,
+      "y": 1000,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "That logo is still in use today.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "prop": {
+       "emoji": "lollipop",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "check-mark-button",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In more than 150 countries.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 150,
+    "prefix": "",
+    "suffix": "+",
+    "label": "COUNTRIES SELLING CHUPA CHUPS",
+    "emoji": "globe-showing-europe-africa",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "My take? Design is also placement.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "round-pushpin",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Where it sits matters as much as how it looks.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "char": "nova",
+      "mood": "happy",
+      "prop": {
+       "emoji": "lollipop",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "eyes",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Check the top of the next wrapper. Because",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "lollipop",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "artist-palette"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Dalí designed this candy logo 🍭",
+ "caption": "Dalí designed this candy logo 🍭\n\nEnric Bernat took over a Spanish confectionery company in 1958 and renamed it Chupa Chups, from the Spanish verb \"chupar\" (to suck). In 1969 the surrealist painter Salvador Dalí designed its daisy-shaped logo, which is still in use; press accounts say he drew it in about an hour after meeting Bernat over coffee, and that he advised moving it from the side to the top of the wrapper so it is always seen whole. The fee is not documented. Chupa Chups is sold in over 150 countries. Source: Wikipedia, \"Chupa Chups\" and \"Enric Bernat\"; Artnet News; Smithsonian Magazine.\n\nDid you know who drew it? 👇",
+ "hashtags": [
+  "#business",
+  "#branding",
+  "#design"
+ ]
+}

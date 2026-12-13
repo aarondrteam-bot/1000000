@@ -1,0 +1,454 @@
+{
+ "pillar": "must_know",
+ "topic": "Avis 'We Try Harder' (1962, Doyle Dane Bernbach, copywriter Paula Green): admitting to be No. 2 behind Hertz turned a $3.2M loss into a $1.2M profit within a year; share gap 61-29 (1963) to 49-36 (1966); slogan used for 50 years",
+ "template": "T4",
+ "hook_type": "superlativo + giro",
+ "hook_text": "Avis won by being *number two*",
+ "scenes": [
+  {
+   "say": "Avis won by admitting it was number two.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "2nd-place-medal",
+       "size": 220
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "automobile",
+      "x": 560,
+      "y": 880,
+      "size": 230,
+      "enter": "left",
+      "motion": "bounce",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "In 1962, Avis rented cars and lost money.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-decreasing",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "AVIS, 1962"
+   }
+  },
+  {
+   "say": "No profit in more than a decade.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "AVIS RENT A CAR",
+    "sign": "Profit, last 10+ years",
+    "stamp": "$0",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Hertz was the giant. Avis, far behind.",
+   "visual": {
+    "type": "chart",
+    "title": "US car rental share, 1963",
+    "unit": "%",
+    "bars": [
+     {
+      "label": "Hertz",
+      "value": 61
+     },
+     {
+      "label": "Avis",
+      "value": 29
+     }
+    ],
+    "background": "meeting"
+   }
+  },
+  {
+   "say": "So Avis hired the ad agency DDB.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#ffd9a0",
+      "talk": true
+     },
+     {
+      "pose": "think",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 550,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "DOYLE DANE BERNBACH",
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Copywriter Paula Green wrote a strange line.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#d9b3ff",
+      "mood": "happy",
+      "prop": {
+       "emoji": "pencil",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "memo",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "PAULA GREEN"
+   }
+  },
+  {
+   "say": "When you're only number two, you try harder.",
+   "visual": {
+    "type": "document",
+    "title": "Avis advertisement, 1962",
+    "text": "When you're only No. 2, you try harder. Or else.",
+    "highlight": [
+     "you try harder"
+    ],
+    "footer": "Doyle Dane Bernbach, 1962",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "An ad that admits you're behind.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "color": "#9fe0c8"
+     },
+     {
+      "pose": "shrug",
+      "x": 770,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Back then, ads were supposed to brag.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 360,
+      "color": "#9fe0c8",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "swing"
+     },
+     {
+      "emoji": "1st-place-medal",
+      "x": 820,
+      "y": 830,
+      "size": 180,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "Within a year, the losses stopped.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-increasing",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "FIRST PROFIT IN 10+ YEARS",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "From minus 3.2 million to plus 1.2 million dollars.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "money-with-wings",
+     "label": "LOSS: $3.2M"
+    },
+    "right": {
+     "emoji": "money-bag",
+     "label": "PROFIT: $1.2M"
+    },
+    "background": "bank"
+   }
+  },
+  {
+   "say": "By 1966, Avis's share rose from 29 to 36 percent.",
+   "visual": {
+    "type": "chart",
+    "title": "Avis market share",
+    "unit": "%",
+    "bars": [
+     {
+      "label": "1963",
+      "value": 29
+     },
+     {
+      "label": "1966",
+      "value": 36
+     }
+    ],
+    "background": "meeting"
+   }
+  },
+  {
+   "say": "Hertz fell from 61 to 49.",
+   "visual": {
+    "type": "chart",
+    "title": "Hertz market share",
+    "unit": "%",
+    "bars": [
+     {
+      "label": "1963",
+      "value": 61
+     },
+     {
+      "label": "1966",
+      "value": 49
+     }
+    ],
+    "background": "bank"
+   }
+  },
+  {
+   "say": "In 1966, Hertz had to answer back.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 380,
+      "color": "#9fe0c8",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "newspaper",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "HERTZ REPLIES"
+   }
+  },
+  {
+   "say": "Avis kept the slogan for 50 years.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 50,
+    "prefix": "",
+    "suffix": "",
+    "label": "YEARS OF \"WE TRY HARDER\"",
+    "emoji": "calendar",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "My take? Admit a weakness and people trust you.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then they believe your strengths.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-heart",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Second place can sell. Just look how",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "2nd-place-medal",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "automobile"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "The ad that bragged about 2nd place 🥈",
+ "caption": "The ad that bragged about 2nd place 🥈\n\nIn 1962 Avis adopted \"We Try Harder\", created by the agency Doyle Dane Bernbach with copywriter Paula Green: \"When you're only No. 2, you try harder. Or else.\" Within a year Avis went from a $3.2 million loss to a $1.2 million profit, reported as its first profit in more than a decade. From 1963 to 1966 the Hertz-Avis market share gap narrowed from 61-29 to 49-36, and Hertz answered with its own ads in 1966. Avis used the slogan for 50 years, until a 2012 rebrand. Source: Slate (2013); Wikipedia, \"Avis Car Rental\".\n\nWould you admit being number two? 👇",
+ "hashtags": [
+  "#business",
+  "#marketing",
+  "#advertising"
+ ]
+}
