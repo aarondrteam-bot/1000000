@@ -1,0 +1,454 @@
+{
+ "pillar": "must_know",
+ "topic": "Avis «We Try Harder» (1962, Doyle Dane Bernbach, redactora Paula Green): admitir que era la n.º 2 tras Hertz convirtió 3,2 M$ de pérdidas en 1,2 M$ de beneficio en un año; cuota 61-29 (1963) a 49-36 (1966); lema usado 50 años",
+ "template": "T4",
+ "hook_type": "superlativo + giro",
+ "hook_text": "AVIS GANÓ SIENDO *LA NÚMERO DOS*",
+ "scenes": [
+  {
+   "say": "Avis ganó admitiendo que era la número dos.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "2nd-place-medal",
+       "size": 220
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "automobile",
+      "x": 560,
+      "y": 880,
+      "size": 230,
+      "enter": "left",
+      "motion": "bounce",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "En 1962, Avis alquilaba coches y perdía dinero.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-decreasing",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "AVIS, 1962"
+   }
+  },
+  {
+   "say": "Más de diez años sin beneficios.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "AVIS RENT A CAR",
+    "sign": "Beneficios, últimos 10+ años",
+    "stamp": "0 $",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Hertz era el gigante. Avis, muy por detrás.",
+   "visual": {
+    "type": "chart",
+    "title": "Cuota de alquiler de coches en EE. UU., 1963",
+    "unit": "%",
+    "bars": [
+     {
+      "label": "Hertz",
+      "value": 61
+     },
+     {
+      "label": "Avis",
+      "value": 29
+     }
+    ],
+    "background": "meeting"
+   }
+  },
+  {
+   "say": "Así que Avis contrató a la agencia DDB.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#ffd9a0",
+      "talk": true
+     },
+     {
+      "pose": "think",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 550,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "DOYLE DANE BERNBACH",
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "La redactora Paula Green escribió una frase rara.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#d9b3ff",
+      "mood": "happy",
+      "prop": {
+       "emoji": "pencil",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "memo",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "PAULA GREEN"
+   }
+  },
+  {
+   "say": "Cuando solo eres el número dos, te esfuerzas más.",
+   "visual": {
+    "type": "document",
+    "title": "Anuncio de Avis, 1962",
+    "text": "Cuando solo eres el n.º 2, te esfuerzas más. O si no...",
+    "highlight": [
+     "te esfuerzas más"
+    ],
+    "footer": "Doyle Dane Bernbach, 1962",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Un anuncio que admite que vas por detrás.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "color": "#9fe0c8"
+     },
+     {
+      "pose": "shrug",
+      "x": 770,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Entonces los anuncios presumían.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 360,
+      "color": "#9fe0c8",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "megaphone",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "swing"
+     },
+     {
+      "emoji": "1st-place-medal",
+      "x": 820,
+      "y": 830,
+      "size": 180,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero aquí viene el giro.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "En un año, las pérdidas se acabaron.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-increasing",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "PRIMER BENEFICIO EN 10+ AÑOS",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "De perder 3,2 millones a ganar 1,2.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "money-with-wings",
+     "label": "PÉRDIDAS: 3,2 M$"
+    },
+    "right": {
+     "emoji": "money-bag",
+     "label": "BENEFICIO: 1,2 M$"
+    },
+    "background": "bank"
+   }
+  },
+  {
+   "say": "En 1966, Avis había subido del 29 al 36 por ciento.",
+   "visual": {
+    "type": "chart",
+    "title": "Cuota de mercado de Avis",
+    "unit": "%",
+    "bars": [
+     {
+      "label": "1963",
+      "value": 29
+     },
+     {
+      "label": "1966",
+      "value": 36
+     }
+    ],
+    "background": "meeting"
+   }
+  },
+  {
+   "say": "La de Hertz cayó del 61 al 49.",
+   "visual": {
+    "type": "chart",
+    "title": "Cuota de mercado de Hertz",
+    "unit": "%",
+    "bars": [
+     {
+      "label": "1963",
+      "value": 61
+     },
+     {
+      "label": "1966",
+      "value": 49
+     }
+    ],
+    "background": "bank"
+   }
+  },
+  {
+   "say": "Hertz tuvo que responder.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 380,
+      "color": "#9fe0c8",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "newspaper",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "HERTZ RESPONDE, 1966"
+   }
+  },
+  {
+   "say": "Avis mantuvo el lema 50 años.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 50,
+    "prefix": "",
+    "suffix": "",
+    "label": "AÑOS DE \"WE TRY HARDER\"",
+    "emoji": "calendar",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "¿Mi opinión? Admite una debilidad y confiarán en ti.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Después creerán en tus puntos fuertes.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-heart",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "El segundo puesto también vende. Mira cómo",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "2nd-place-medal",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "automobile"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "El anuncio que presumía de ir segundo 🥈",
+ "caption": "El anuncio que presumía de ir segundo 🥈\n\nEn 1962 Avis adoptó «We Try Harder» («Nos esforzamos más»), creado por la agencia Doyle Dane Bernbach con la redactora Paula Green: «Cuando solo eres el n.º 2, te esfuerzas más. O si no...». En un año Avis pasó de perder 3,2 millones de dólares a ganar 1,2 millones, según se publicó su primer beneficio en más de una década. De 1963 a 1966 la distancia de cuota entre Hertz y Avis se redujo de 61-29 a 49-36, y Hertz respondió con sus propios anuncios en 1966. Avis usó el lema 50 años, hasta un cambio de imagen en 2012. Fuente: Slate (2013); Wikipedia, «Avis Car Rental».\n\n¿Tú admitirías ser el número dos? 👇",
+ "hashtags": [
+  "#emprendimiento",
+  "#marketing",
+  "#publicidad"
+ ]
+}

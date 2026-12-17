@@ -1,0 +1,471 @@
+{
+ "pillar": "comparisons",
+ "topic": "Oymyakon, Sakha Republic: coldest permanently inhabited settlement, −67.7 °C on 6 Feb 1933, about 500 residents; record high 34.6 °C (July 2010), a range of over 100 °C; name likely from an Even word for unfrozen water",
+ "template": "T1",
+ "hook_type": "dato chocante",
+ "hook_text": "A village at *minus 67*",
+ "scenes": [
+  {
+   "say": "This village once hit minus 67 Celsius.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     142.79,
+     63.46
+    ],
+    "zoom": 3,
+    "countries": [
+     {
+      "name": "Russia",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       142.79,
+       63.46
+      ],
+      "emoji": "snowflake",
+      "size": 250,
+      "delay": 0,
+      "label": "Oymyakon"
+     }
+    ],
+    "from": {
+     "center": [
+      100,
+      60
+     ],
+     "zoom": 1.2
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's called Oymyakon, in eastern Siberia.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#9ad0ff",
+      "shiver": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "houses",
+      "x": 780,
+      "y": 1200,
+      "size": 320,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "snowflake",
+      "x": 800,
+      "y": 850,
+      "size": 200,
+      "enter": "drop",
+      "motion": "spin",
+      "delay": 4
+     }
+    ],
+    "callout": "OYMYAKON"
+   }
+  },
+  {
+   "say": "It's known as the coldest permanently inhabited place on Earth.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "OYMYAKON",
+    "sign": "Coldest inhabited place on Earth",
+    "stamp": "TRUE",
+    "background": "night"
+   }
+  },
+  {
+   "say": "About five hundred people call it home.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 462,
+    "prefix": "",
+    "suffix": "",
+    "label": "residents (2010 census; about 560 est. in 2021)",
+    "emoji": "houses",
+    "background": "street"
+   }
+  },
+  {
+   "say": "The record came in February 1933.",
+   "visual": {
+    "type": "stick",
+    "background": "night",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 330,
+      "color": "#9ad0ff",
+      "shiver": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "thermometer",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "FEB 1933"
+   }
+  },
+  {
+   "say": "Minus 67.7 degrees Celsius.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 67.7,
+    "prefix": "−",
+    "suffix": " °C",
+    "label": "degrees Celsius below zero (−89.9 °F)",
+    "emoji": "cold-face",
+    "background": "night"
+   }
+  },
+  {
+   "say": "That's almost minus ninety Fahrenheit.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "thermometer",
+     "label": "−67.7 °C"
+    },
+    "right": {
+     "emoji": "cold-face",
+     "label": "−89.9 °F"
+    },
+    "background": "night"
+   }
+  },
+  {
+   "say": "A monument marks an unofficial minus 71 from 1924.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 330,
+      "color": "#9ad0ff",
+      "shiver": true,
+      "thought": {
+       "emoji": "snowflake"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "moai",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "−71.2 °C (UNOFFICIAL)"
+   }
+  },
+  {
+   "say": "The local economy is mostly fur trading and ice fishing.",
+   "visual": {
+    "type": "list",
+    "title": "Local economy",
+    "items": [
+     {
+      "emoji": "coat",
+      "text": "Fur trading"
+     },
+     {
+      "emoji": "fishing-pole",
+      "text": "Ice fishing"
+     }
+    ],
+    "background": "water"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "mood": "happy",
+      "char": "atlas",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "Summers here can be hot.",
+   "visual": {
+    "type": "actors",
+    "background": "sunset",
+    "actors": [
+     {
+      "emoji": "sun",
+      "x": 540,
+      "y": 1050,
+      "size": 420,
+      "enter": "pop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "hot-face",
+      "x": 540,
+      "y": 1500,
+      "size": 240,
+      "enter": "bottom",
+      "motion": "bounce",
+      "delay": 4
+     }
+    ],
+    "label": "HOT SUMMERS",
+    "sfx": "hit",
+    "impact": true
+   }
+  },
+  {
+   "say": "In July 2010, it reached 34.6 degrees.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 34.6,
+    "prefix": "+",
+    "suffix": " °C",
+    "label": "degrees Celsius, 28 July 2010 (94.3 °F)",
+    "emoji": "sun",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "That's a swing of more than one hundred degrees.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "cold-face",
+     "label": "Record low: −67.7 °C"
+    },
+    "right": {
+     "emoji": "hot-face",
+     "label": "Record high: +34.6 °C"
+    },
+    "background": "nature"
+   }
+  },
+  {
+   "say": "And the name? It likely means unfrozen water.",
+   "visual": {
+    "type": "document",
+    "title": "OYMYAKON",
+    "text": "Likely from an Even word for an unfrozen patch of water.",
+    "highlight": [
+     "unfrozen"
+    ],
+    "footer": "Source: Wikipedia",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "A patch where fish spend the winter.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#ffd23f",
+      "prop": {
+       "emoji": "fishing-pole",
+       "size": 160
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "fish",
+      "x": 800,
+      "y": 1150,
+      "size": 300,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "UNFROZEN WATER"
+   }
+  },
+  {
+   "say": "A rival town, Verkhoyansk, also claims the cold title.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     138,
+     65.5
+    ],
+    "zoom": 5,
+    "countries": [
+     {
+      "name": "Russia",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       142.79,
+       63.46
+      ],
+      "emoji": "snowflake",
+      "size": 220,
+      "delay": 0,
+      "label": "Oymyakon"
+     },
+     {
+      "at": [
+       133.39,
+       67.55
+      ],
+      "emoji": "snowflake",
+      "size": 220,
+      "delay": 0,
+      "label": "Verkhoyansk"
+     }
+    ],
+    "from": {
+     "center": [
+      142.79,
+      63.46
+     ],
+     "zoom": 3
+    }
+   }
+  },
+  {
+   "say": "In World War Two, an airfield here ferried Lend-Lease planes.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#3ecf8e",
+      "shiver": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "airplane",
+      "x": 780,
+      "y": 950,
+      "size": 300,
+      "enter": "left",
+      "motion": "float"
+     }
+    ],
+    "callout": "LEND-LEASE ROUTE"
+   }
+  },
+  {
+   "say": "My take? I complain when it hits zero.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cold-face",
+      "x": 820,
+      "y": 1150,
+      "size": 290,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Now imagine a place where",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     142.79,
+     63.46
+    ],
+    "zoom": 1.2,
+    "countries": [
+     {
+      "name": "Russia",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       142.79,
+       63.46
+      ],
+      "emoji": "snowflake",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      142.79,
+      63.46
+     ],
+     "zoom": 3
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "The coldest village on Earth 🥶",
+ "caption": "The coldest village on Earth 🥶\n\nOymyakon, in Russia's Sakha Republic, is described as the coldest permanently inhabited settlement on Earth. Its weather station recorded −67.7 °C (−89.9 °F) on 6 February 1933; a monument marks an unofficial −71.2 °C from 1924. It had 462 residents at the 2010 census. The twist: the record high is 34.6 °C (28 July 2010), a range of more than 100 °C. The name likely comes from an Even word for an unfrozen patch of water where fish spend the winter. Verkhoyansk is the rival \"Pole of Cold\". During World War II an airfield was built here for the route that ferried Lend-Lease aircraft. Source: Wikipedia, \"Oymyakon\"; Atlas Obscura.\n\nMinus 67 or plus 34: which is worse? 👇",
+ "hashtags": [
+  "#geography",
+  "#siberia",
+  "#russia"
+ ]
+}

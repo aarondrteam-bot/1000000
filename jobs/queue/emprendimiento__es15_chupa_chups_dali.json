@@ -1,0 +1,540 @@
+{
+ "pillar": "must_know",
+ "topic": "Chupa Chups: Enric Bernat se puso al frente de la empresa en 1958 y la rebautizó (del verbo «chupar»); Salvador Dalí diseñó el logo de la margarita en 1969 y aconsejó ponerlo en lo alto del envoltorio; se vende en más de 150 países",
+ "template": "T2",
+ "hook_type": "dato chocante",
+ "hook_text": "*DALÍ* DIBUJÓ ESTE LOGO",
+ "scenes": [
+  {
+   "say": "Dalí diseñó el logo de Chupa Chups.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "lollipop",
+       "size": 240
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "artist-palette",
+      "x": 560,
+      "y": 860,
+      "size": 230,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Sí, el pintor de los relojes derretidos.",
+   "visual": {
+    "type": "actors",
+    "background": "sunset",
+    "label": "SALVADOR DALÍ",
+    "actors": [
+     {
+      "emoji": "framed-picture",
+      "x": 400,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "alarm-clock",
+      "x": 780,
+      "y": 1150,
+      "size": 260,
+      "enter": "drop",
+      "motion": "swing",
+      "delay": 4
+     }
+    ]
+   }
+  },
+  {
+   "say": "España, 1958. Enric Bernat toma el mando de una empresa de dulces.",
+   "visual": {
+    "type": "map",
+    "country": "Spain",
+    "label": "ESPAÑA, 1958"
+   }
+  },
+  {
+   "say": "Su idea: un caramelo con palo.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "light-bulb"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "lollipop",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "ENRIC BERNAT"
+   }
+  },
+  {
+   "say": "Un simple caramelo clavado en un palito.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#9fe0c8",
+      "scale": 0.8,
+      "prop": {
+       "emoji": "lollipop",
+       "size": 170
+      }
+     },
+     {
+      "pose": "stand",
+      "x": 770,
+      "face": "left",
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "La rebautizó Chupa Chups. Sí, de chupar.",
+   "visual": {
+    "type": "document",
+    "title": "Chupa Chups",
+    "text": "El nombre viene del verbo chupar.",
+    "highlight": [
+     "chupar"
+    ],
+    "footer": "Rebautizada en 1958",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "En 1969 quería un logo mejor.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "red-question-mark"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "label",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Y fue directo a por Dalí.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 600,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "lollipop",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "artist-palette",
+      "x": 850,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Quedaron para tomar un café.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 330,
+      "color": "#ffd9a0",
+      "talk": true
+     },
+     {
+      "pose": "sit",
+      "x": 770,
+      "face": "left",
+      "color": "#d9b3ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hot-beverage",
+      "x": 550,
+      "y": 1000,
+      "size": 200,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "1969"
+   }
+  },
+  {
+   "say": "Pero aquí viene el giro.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "Cuentan que Dalí lo dibujó en cerca de una hora.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#d9b3ff",
+      "mood": "happy",
+      "prop": {
+       "emoji": "pencil",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "stopwatch",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "UNA HORA, MÁS O MENOS",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Una margarita, en rojo y amarillo.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "LA MARGARITA",
+    "actors": [
+     {
+      "emoji": "blossom",
+      "x": 540,
+      "y": 1150,
+      "size": 420,
+      "enter": "pop",
+      "motion": "spin"
+     },
+     {
+      "emoji": "pencil",
+      "x": 850,
+      "y": 900,
+      "size": 180,
+      "enter": "right",
+      "motion": "swing",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "Y, según cuentan, dio un consejo más.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "color": "#d9b3ff",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "light-bulb",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Poner el logo en lo alto del envoltorio.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 360,
+      "color": "#d9b3ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "lollipop",
+      "x": 820,
+      "y": 1100,
+      "size": 320,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "down-arrow",
+      "x": 820,
+      "y": 830,
+      "size": 180,
+      "enter": "top",
+      "motion": "bounce",
+      "delay": 5
+     }
+    ],
+    "callout": "ARRIBA, NO EN EL LATERAL"
+   }
+  },
+  {
+   "say": "Así se ve entero desde cualquier ángulo.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 300,
+      "color": "#9fe0c8",
+      "mood": "happy"
+     },
+     {
+      "pose": "stand",
+      "x": 800,
+      "face": "left",
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "lollipop",
+      "x": 550,
+      "y": 1000,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ese logo se sigue usando hoy.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "prop": {
+       "emoji": "lollipop",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "check-mark-button",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En más de 150 países.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 150,
+    "prefix": "",
+    "suffix": "+",
+    "label": "PAÍSES DONDE SE VENDE CHUPA CHUPS",
+    "emoji": "globe-showing-europe-africa",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "¿Mi opinión? Diseñar también es saber colocar.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "round-pushpin",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dónde está importa tanto como cómo se ve.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "char": "nova",
+      "mood": "happy",
+      "prop": {
+       "emoji": "lollipop",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "eyes",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Mira lo alto del próximo envoltorio. Porque",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "lollipop",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "artist-palette"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Dalí diseñó el logo de Chupa Chups 🍭",
+ "caption": "Dalí diseñó el logo de Chupa Chups 🍭\n\nEnric Bernat se puso al frente de una empresa española de dulces en 1958 y la rebautizó Chupa Chups, del verbo «chupar». En 1969 el pintor surrealista Salvador Dalí diseñó su logo en forma de margarita, que se sigue usando; según la prensa, lo dibujó en cerca de una hora tras quedar con Bernat para tomar un café, y aconsejó pasarlo del lateral a lo alto del envoltorio para que siempre se viera entero. No está documentado cuánto cobró. Chupa Chups se vende en más de 150 países. Fuente: Wikipedia, «Chupa Chups» y «Enric Bernat»; Artnet News; Smithsonian Magazine.\n\n¿Sabías quién lo dibujó? 👇",
+ "hashtags": [
+  "#emprendimiento",
+  "#marketing",
+  "#diseño"
+ ]
+}

@@ -1,0 +1,518 @@
+{
+ "pillar": "must_know",
+ "topic": "Kleenex: lanzado en 1924 para quitar la crema limpiadora, hecho con un papel crepé desarrollado como filtro en la Primera Guerra Mundial; los clientes lo usaban como pañuelo desechable y desde 1930 la publicidad cambió («No lleves un resfriado en el bolsillo»)",
+ "template": "T3",
+ "hook_type": "dato chocante",
+ "hook_text": "KLEENEX NO ERA PARA *TU NARIZ*",
+ "scenes": [
+  {
+   "say": "Kleenex no se inventó para tu nariz.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#9fe0c8",
+      "mood": "sad",
+      "prop": {
+       "emoji": "roll-of-paper",
+       "size": 220
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "nose",
+      "x": 560,
+      "y": 860,
+      "size": 220,
+      "enter": "pop",
+      "motion": "none",
+      "delay": 0
+     },
+     {
+      "emoji": "prohibited",
+      "x": 560,
+      "y": 860,
+      "size": 300,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 3
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Empezó como un papel crepé especial.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "page-facing-up",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "gear",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ],
+    "callout": "CELLUCOTTON CO."
+   }
+  },
+  {
+   "say": "Creado como filtro en la Primera Guerra Mundial.",
+   "visual": {
+    "type": "document",
+    "title": "Cellucotton Company",
+    "text": "Un papel crepé fino desarrollado durante la Primera Guerra Mundial como material de filtro.",
+    "highlight": [
+     "papel crepé"
+    ],
+    "footer": "Década de 1910",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "En 1924 llegó a las tiendas como Kleenex.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "KLEENEX, 1924",
+    "actors": [
+     {
+      "emoji": "package",
+      "x": 540,
+      "y": 1150,
+      "size": 380,
+      "enter": "drop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "sparkles",
+      "x": 830,
+      "y": 880,
+      "size": 180,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Para qué? Para quitarte la crema limpiadora.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "prop": {
+       "emoji": "lotion-bottle",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "mirror",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "PARA QUITAR LA CREMA"
+   }
+  },
+  {
+   "say": "Prometía la piel de las estrellas de cine.",
+   "visual": {
+    "type": "document",
+    "title": "Anuncio de Kleenex en revista, 1925",
+    "text": "El nuevo secreto para una piel bonita que usan las famosas estrellas de cine.",
+    "highlight": [
+     "estrellas de cine"
+    ],
+    "footer": "Primer anuncio en revista, 1925",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Se vendía como producto de belleza.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 330,
+      "color": "#ffd9a0",
+      "talk": true
+     },
+     {
+      "pose": "hold",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "lipstick",
+       "size": 170
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "El jefe de investigación tuvo otra idea.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "light-bulb"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "microscope",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Venderlo para resfriados y alergias.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 330,
+      "color": "#ffd9a0",
+      "talk": true,
+      "prop": {
+       "emoji": "roll-of-paper",
+       "size": 170
+      }
+     },
+     {
+      "pose": "think",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "thought": {
+       "emoji": "sneezing-face"
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Publicidad dijo que no.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "NUEVA IDEA",
+    "sign": "Pañuelos para resfriados",
+    "stamp": "RECHAZADA",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Solo permitió una pequeña mención.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "newspaper",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "UNA MENCIÓN PEQUEÑA"
+   }
+  },
+  {
+   "say": "Pero aquí viene el giro.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "Los clientes ya se sonaban con él.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "roll-of-paper",
+       "size": 190
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 770,
+      "face": "left",
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "sneezing-face",
+      "x": 550,
+      "y": 860,
+      "size": 220,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "EL USO REAL",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Y escribieron cartas para contarlo.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "envelope",
+      "x": 700,
+      "y": 1000,
+      "size": 220,
+      "enter": "top",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "envelope",
+      "x": 880,
+      "y": 1120,
+      "size": 220,
+      "enter": "top",
+      "motion": "bounce",
+      "delay": 4
+     }
+    ]
+   }
+  },
+  {
+   "say": "Así que en 1930 los anuncios cambiaron.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "lotion-bottle",
+     "label": "ANTES: CREMA"
+    },
+    "right": {
+     "emoji": "sneezing-face",
+     "label": "DESPUÉS: RESFRIADOS"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Nuevo lema: no lleves un resfriado en el bolsillo.",
+   "visual": {
+    "type": "document",
+    "title": "Publicidad de Kleenex, años 30",
+    "text": "No lleves un resfriado en el bolsillo.",
+    "highlight": [
+     "resfriado en el bolsillo"
+    ],
+    "footer": "Lema de los años 30",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "El uso secundario pasó a ser el principal.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-increasing",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "¿Mi opinión? Tus clientes conocen mejor tu producto.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "speech-balloon",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Fíjate en qué hacen con él.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "char": "nova",
+      "mood": "happy",
+      "thought": {
+       "emoji": "eyes"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "roll-of-paper",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Ellos te dirán para qué sirve. Porque",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "roll-of-paper",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "lotion-bottle"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Kleenex no se inventó para la nariz 🤧",
+ "caption": "Kleenex no se inventó para la nariz 🤧\n\nKleenex salió en 1924 como producto para quitar la crema limpiadora (cold cream), hecho con un papel crepé que la Cellucotton Company había desarrollado en la Primera Guerra Mundial como filtro para máscaras de gas. Su primer anuncio en revista (1925) prometía el secreto de la piel de las «famosas estrellas de cine». Unos años después el jefe de investigación propuso venderlo para resfriados y alergia al polen; el jefe de publicidad se negó, pero permitió una pequeña mención. Según Kimberly-Clark, las cartas de los consumidores confirmaron el uso como pañuelo y la publicidad cambió en 1930, con el lema «No lleves un resfriado en el bolsillo». Fuente: Wikipedia, «Kleenex»; historia de marca de Kimberly-Clark / Kleenex.\n\n¿Qué producto usas tú «mal»? 👇",
+ "hashtags": [
+  "#emprendimiento",
+  "#marketing",
+  "#historia"
+ ]
+}

@@ -1,0 +1,438 @@
+{
+ "pillar": "must_know",
+ "topic": "FedEx: founded 1971 by Fred Smith; first night April 17, 1973 (186 packages, 14 Falcon jets, 25 cities); losing up to $1M a month; after General Dynamics refused funding, Smith reportedly took the last $5,000 to Las Vegas and won $27,000 at blackjack; profitable in 1976",
+ "template": "T2",
+ "hook_type": "dato chocante",
+ "hook_text": "*Blackjack* once saved FedEx",
+ "scenes": [
+  {
+   "say": "FedEx was once saved by blackjack.",
+   "visual": {
+    "type": "stick",
+    "background": "night",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "color": "#9fe0c8",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "joker",
+      "x": 560,
+      "y": 860,
+      "size": 230,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Fred Smith founded Federal Express in 1971.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "package",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "FRED SMITH, 1971"
+   }
+  },
+  {
+   "say": "The idea: fly packages across America overnight.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "label": "OVERNIGHT DELIVERY",
+    "actors": [
+     {
+      "emoji": "airplane",
+      "x": 540,
+      "y": 1000,
+      "size": 380,
+      "enter": "left",
+      "motion": "float"
+     },
+     {
+      "emoji": "package",
+      "x": 300,
+      "y": 1300,
+      "size": 200,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 4
+     },
+     {
+      "emoji": "crescent-moon",
+      "x": 820,
+      "y": 780,
+      "size": 180,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "First night, April 1973: 186 packages.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 186,
+    "prefix": "",
+    "suffix": "",
+    "label": "PACKAGES, FIRST NIGHT",
+    "emoji": "package",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "14 jets. 25 cities.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "airplane",
+     "label": "14 JETS"
+    },
+    "right": {
+     "emoji": "cityscape",
+     "label": "25 CITIES"
+    },
+    "background": "warehouse"
+   }
+  },
+  {
+   "say": "And it burned through cash fast.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "money-with-wings",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Up to a million dollars a month.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 1,
+    "prefix": "$",
+    "suffix": "M",
+    "label": "LOST PER MONTH (UP TO)",
+    "emoji": "chart-decreasing",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "Then General Dynamics refused more funding.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "FUNDING REQUEST",
+    "sign": "General Dynamics",
+    "stamp": "REFUSED",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "The story goes, only 5,000 dollars was left.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 5000,
+    "prefix": "$",
+    "suffix": "",
+    "label": "LEFT IN THE BANK (AS THE STORY GOES)",
+    "emoji": "bank",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "The fuel bill was about 24,000.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 24000,
+    "prefix": "$",
+    "suffix": "",
+    "label": "FUEL BILL DUE",
+    "emoji": "fuel-pump",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "night",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "Smith flew to Las Vegas instead of home.",
+   "visual": {
+    "type": "stick",
+    "background": "night",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 200,
+      "color": "#ffd9a0",
+      "walk_to": 560
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "airplane",
+      "x": 820,
+      "y": 900,
+      "size": 280,
+      "enter": "left",
+      "motion": "float"
+     }
+    ],
+    "callout": "LAS VEGAS",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "He sat down at a blackjack table.",
+   "visual": {
+    "type": "stick",
+    "background": "night",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "flower-playing-cards",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And won 27,000 dollars.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 27000,
+    "prefix": "$",
+    "suffix": "",
+    "label": "BLACKJACK WINNINGS",
+    "emoji": "money-bag",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "Enough to keep the planes flying another week.",
+   "visual": {
+    "type": "stick",
+    "background": "warehouse",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "airplane",
+      "x": 820,
+      "y": 950,
+      "size": 300,
+      "enter": "left",
+      "motion": "float"
+     }
+    ],
+    "callout": "ONE MORE WEEK"
+   }
+  },
+  {
+   "say": "He called it an omen, not a rescue.",
+   "visual": {
+    "type": "document",
+    "title": "Fred Smith, on the win",
+    "text": "The $27,000 wasn't decisive, but it was an omen that things would get better.",
+    "highlight": [
+     "an omen"
+    ],
+    "footer": "As quoted on Wikipedia, \"FedEx Express\"",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "By 1976, FedEx turned a profit.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-increasing",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "PROFITABLE, 1976"
+   }
+  },
+  {
+   "say": "My take? Don't copy the bet.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "prohibited",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Copy the refusal to quit.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "rocket",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hard to believe now, but",
+   "visual": {
+    "type": "stick",
+    "background": "warehouse",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "package",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "joker"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "FedEx survived on a blackjack win 🃏",
+ "caption": "FedEx survived on a blackjack win 🃏\n\nFred Smith founded Federal Express in 1971. On its first night, April 17, 1973, 14 Dassault Falcon jets linked 25 US cities and carried 186 packages, and the company was soon losing up to $1 million a month. After General Dynamics turned down a funding request, Smith flew to Las Vegas and won $27,000 at blackjack; widely repeated accounts (from early executive Roger Frock) say only about $5,000 was left and a $24,000 fuel bill was due. Smith himself said the money \"wasn't decisive, but it was an omen\". FedEx became profitable in 1976. Source: Wikipedia, \"FedEx Express\" and \"Frederick W. Smith\".\n\nGenius or reckless? 👇",
+ "hashtags": [
+  "#business",
+  "#entrepreneur",
+  "#startup"
+ ]
+}

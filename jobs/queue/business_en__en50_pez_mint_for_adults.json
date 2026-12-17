@@ -1,0 +1,511 @@
+{
+ "pillar": "must_know",
+ "topic": "Pez: created in Vienna in 1927 by Eduard Haas III as a compressed peppermint (name from German 'Pfefferminz'), marketed to adults as an alternative to tobacco; lighter-shaped dispenser 1949; USA 1952; heads on dispensers in 1955 turned it into a children's candy",
+ "template": "T4",
+ "hook_type": "contraintuitivo",
+ "hook_text": "Pez was *not* made for kids",
+ "scenes": [
+  {
+   "say": "Pez was made for adults, not kids.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "candy",
+       "size": 230
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "color": "#9fe0c8",
+      "face": "left",
+      "scale": 0.8
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "prohibited",
+      "x": 560,
+      "y": 860,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Vienna, 1927. Eduard Haas makes a peppermint.",
+   "visual": {
+    "type": "map",
+    "country": "Austria",
+    "label": "VIENNA, AUSTRIA, 1927"
+   }
+  },
+  {
+   "say": "A small, strong, compressed mint.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "PEZ DROPS",
+    "actors": [
+     {
+      "emoji": "candy",
+      "x": 540,
+      "y": 1150,
+      "size": 380,
+      "enter": "pop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "leafy-green",
+      "x": 820,
+      "y": 900,
+      "size": 180,
+      "enter": "pop",
+      "motion": "swing",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "The name comes from Pfefferminz, German for peppermint.",
+   "visual": {
+    "type": "document",
+    "title": "Where the name comes from",
+    "text": "PfeffErminZ: the German word for peppermint.",
+    "highlight": [
+     "PfeffErminZ"
+    ],
+    "footer": "Vienna, 1927",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "P, E, Z.",
+   "visual": {
+    "type": "steps",
+    "steps": [
+     {
+      "emoji": "pencil",
+      "text": "P: first letter"
+     },
+     {
+      "emoji": "pencil",
+      "text": "E: middle letter"
+     },
+     {
+      "emoji": "pencil",
+      "text": "Z: last letter"
+     }
+    ]
+   }
+  },
+  {
+   "say": "It was sold to adults as an alternative to smoking.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "candy",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cigarette",
+      "x": 820,
+      "y": 1050,
+      "size": 240,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "cross-mark",
+      "x": 820,
+      "y": 1050,
+      "size": 320,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ],
+    "callout": "INSTEAD OF TOBACCO",
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "In 1949, it got a dispenser.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "package",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "sparkles",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "VIENNA TRADE FAIR, 1949"
+   }
+  },
+  {
+   "say": "Shaped like a cigarette lighter.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "fire",
+     "label": "A LIGHTER"
+    },
+    "right": {
+     "emoji": "candy",
+     "label": "A PEZ DISPENSER"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "In 1952, Haas took Pez to America.",
+   "visual": {
+    "type": "map",
+    "country": "United States of America",
+    "label": "USA, 1952"
+   }
+  },
+  {
+   "say": "Still as an adult breath mint.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 330,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "stand",
+      "x": 770,
+      "color": "#9fe0c8",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "candy",
+      "x": 550,
+      "y": 1000,
+      "size": 220,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "FOR GROWN-UPS"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "In 1955, Pez put heads on the dispensers.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "clown-face",
+      "x": 820,
+      "y": 1000,
+      "size": 300,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "1955",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Among the first: Santa Claus and Popeye.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "CHARACTER HEADS",
+    "actors": [
+     {
+      "emoji": "santa-claus",
+      "x": 360,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "anchor",
+      "x": 760,
+      "y": 1150,
+      "size": 300,
+      "enter": "pop",
+      "motion": "swing",
+      "delay": 4
+     }
+    ]
+   }
+  },
+  {
+   "say": "The mint for grown-ups became a kids' candy.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#9fe0c8",
+      "scale": 0.8,
+      "prop": {
+       "emoji": "candy",
+       "size": 170
+      }
+     },
+     {
+      "pose": "stand",
+      "x": 770,
+      "color": "#ffd9a0",
+      "face": "left",
+      "mood": "happy"
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Fruit flavors joined the peppermint.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "CHERRY, ORANGE, LEMON",
+    "actors": [
+     {
+      "emoji": "tangerine",
+      "x": 540,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "strawberry",
+      "x": 270,
+      "y": 950,
+      "size": 200,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 3
+     },
+     {
+      "emoji": "leafy-green",
+      "x": 820,
+      "y": 950,
+      "size": 200,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "Billions of Pez candies are eaten in America every year.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "prop": {
+       "emoji": "candy",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "globe-showing-americas",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ],
+    "callout": "BILLIONS A YEAR"
+   }
+  },
+  {
+   "say": "Same product. New customer.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "man-office-worker",
+     "label": "BEFORE: ADULTS"
+    },
+    "right": {
+     "emoji": "teddy-bear",
+     "label": "AFTER: KIDS"
+    },
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "My take? Sometimes the product is fine.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "check-mark-button",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "You're just selling it to the wrong people.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "char": "nova",
+      "mood": "happy",
+      "prop": {
+       "emoji": "candy",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bullseye",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Funny for a candy, since",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "candy",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "man-office-worker"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Pez was a mint for adults 🍬",
+ "caption": "Pez was a mint for adults 🍬\n\nPez was created by Eduard Haas III and first sold in Vienna, Austria, in 1927 as a compressed peppermint; the name abbreviates \"Pfefferminz\", German for peppermint. The first dispensers, introduced at the Vienna Trade Fair in 1949 and shaped like a cigarette lighter, held an adult breath mint marketed as an alternative to tobacco. Haas brought Pez to the United States in 1952, and in 1955 the company put heads on the dispensers, with Santa Claus and Popeye among the first. Billions of Pez candies are now eaten each year in the US alone. Source: Wikipedia, \"Pez\".\n\nWhich Pez head did you have? 👇",
+ "hashtags": [
+  "#business",
+  "#marketing",
+  "#branding"
+ ]
+}

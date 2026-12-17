@@ -1,0 +1,568 @@
+{
+ "pillar": "weird_history",
+ "topic": "Null Island: the fictional island at 0°N 0°E in the Gulf of Guinea, ~600 km off West Africa, where failed geocoding (0,0) piles up; Natural Earth added a 1 m² island there around 2011; a PIRATA weather buoy sat there until 2021",
+ "template": "T1",
+ "hook_type": "imposible",
+ "hook_text": "This island *isn't real*",
+ "scenes": [
+  {
+   "say": "This island only exists inside computers.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     0,
+     0
+    ],
+    "zoom": 5,
+    "countries": [
+     {
+      "name": "Ghana",
+      "color": "#ffd23f"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "emoji": "desert-island",
+      "size": 250,
+      "delay": 0,
+      "label": "Null Island"
+     }
+    ],
+    "from": {
+     "center": [
+      0,
+      15
+     ],
+     "zoom": 1.2
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's called Null Island.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "desert-island",
+      "x": 780,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "NULL ISLAND"
+   }
+  },
+  {
+   "say": "Its address is zero degrees north, zero degrees east.",
+   "visual": {
+    "type": "document",
+    "title": "COORDINATES",
+    "text": "Latitude 0°N. Longitude 0°E.",
+    "highlight": [
+     "0°N",
+     "0°E"
+    ],
+    "footer": "Gulf of Guinea",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "That's where the equator meets the prime meridian.",
+   "visual": {
+    "type": "actors",
+    "background": "water",
+    "actors": [
+     {
+      "emoji": "left-right-arrow",
+      "x": 540,
+      "y": 1150,
+      "size": 420,
+      "enter": "left",
+      "motion": "none"
+     },
+     {
+      "emoji": "up-down-arrow",
+      "x": 540,
+      "y": 1150,
+      "size": 420,
+      "enter": "top",
+      "motion": "none",
+      "delay": 4
+     },
+     {
+      "emoji": "round-pushpin",
+      "x": 540,
+      "y": 1100,
+      "size": 200,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 8
+     }
+    ],
+    "label": "0, 0"
+   }
+  },
+  {
+   "say": "About 600 kilometers off West Africa.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 600,
+    "prefix": "",
+    "suffix": " km",
+    "label": "kilometers south of the West African coast (about 370 mi)",
+    "emoji": "water-wave",
+    "background": "water"
+   }
+  },
+  {
+   "say": "There's no land here. Just deep ocean.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "NULL ISLAND",
+    "sign": "Actual land",
+    "stamp": "NONE",
+    "background": "water"
+   }
+  },
+  {
+   "say": "The seabed is nearly five kilometers down.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 4940,
+    "prefix": "",
+    "suffix": " m",
+    "label": "meters deep (about 16,200 ft)",
+    "emoji": "down-arrow",
+    "background": "water"
+   }
+  },
+  {
+   "say": "For years, a weather buoy floated here.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 330,
+      "color": "#9ad0ff",
+      "thought": {
+       "emoji": "cloud-with-rain"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "ring-buoy",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "WEATHER BUOY"
+   }
+  },
+  {
+   "say": "So why is it on maps?",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 330,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "world-map",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "red-question-mark",
+      "x": 800,
+      "y": 780,
+      "size": 180,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "mood": "happy",
+      "char": "atlas",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "It's a trap for mistakes.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "actors": [
+     {
+      "emoji": "mouse-trap",
+      "x": 540,
+      "y": 1100,
+      "size": 400,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "warning",
+      "x": 540,
+      "y": 1500,
+      "size": 220,
+      "enter": "bottom",
+      "motion": "pulse",
+      "delay": 4
+     }
+    ],
+    "label": "ERROR TRAP",
+    "sfx": "hit",
+    "impact": true
+   }
+  },
+  {
+   "say": "When software can't find a location, it often saves zero, zero.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 320,
+      "color": "#ffd23f",
+      "prop": {
+       "emoji": "laptop",
+       "size": 160
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "cross-mark",
+      "x": 800,
+      "y": 1150,
+      "size": 300,
+      "enter": "drop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "0, 0"
+   }
+  },
+  {
+   "say": "All that lost data piles up here.",
+   "visual": {
+    "type": "actors",
+    "background": "water",
+    "actors": [
+     {
+      "emoji": "round-pushpin",
+      "x": 300,
+      "y": 950,
+      "size": 190,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 0
+     },
+     {
+      "emoji": "round-pushpin",
+      "x": 540,
+      "y": 950,
+      "size": 190,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 2
+     },
+     {
+      "emoji": "round-pushpin",
+      "x": 780,
+      "y": 950,
+      "size": 190,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 4
+     },
+     {
+      "emoji": "round-pushpin",
+      "x": 300,
+      "y": 1210,
+      "size": 190,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 6
+     },
+     {
+      "emoji": "round-pushpin",
+      "x": 540,
+      "y": 1210,
+      "size": 190,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 8
+     },
+     {
+      "emoji": "round-pushpin",
+      "x": 780,
+      "y": 1210,
+      "size": 190,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 10
+     }
+    ],
+    "label": "LOST DATA"
+   }
+  },
+  {
+   "say": "Around 2011, a public map dataset added a fake island.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#3ecf8e",
+      "prop": {
+       "emoji": "pencil",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "desert-island",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "NATURAL EARTH"
+   }
+  },
+  {
+   "say": "Just one square meter.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 1,
+    "prefix": "",
+    "suffix": " m²",
+    "label": "square meter (about 11 sq ft)",
+    "emoji": "straight-ruler",
+    "background": "classroom"
+   }
+  },
+  {
+   "say": "If your data shows up there, something broke.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "color": "#ff6b4a"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "warning",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "BUG FOUND"
+   }
+  },
+  {
+   "say": "Fans even gave it a flag and a history.",
+   "visual": {
+    "type": "stick",
+    "background": "sunset",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 320,
+      "color": "#ffd23f"
+     },
+     {
+      "pose": "celebrate",
+      "x": 760,
+      "color": "#ff6b4a",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "triangular-flag",
+      "x": 540,
+      "y": 950,
+      "size": 260,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ],
+    "callout": "REPUBLIC OF NULL ISLAND"
+   }
+  },
+  {
+   "say": "The buoy was moved away in 2021.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 330,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "ring-buoy",
+      "x": 800,
+      "y": 1150,
+      "size": 300,
+      "enter": "pop",
+      "motion": "float"
+     },
+     {
+      "emoji": "right-arrow",
+      "x": 800,
+      "y": 800,
+      "size": 180,
+      "enter": "left",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ],
+    "callout": "2021"
+   }
+  },
+  {
+   "say": "My take? The world's busiest island isn't real.",
+   "visual": {
+    "type": "stick",
+    "background": "water",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "desert-island",
+      "x": 820,
+      "y": 1150,
+      "size": 290,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Which is fitting, because",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     0,
+     0
+    ],
+    "zoom": 1.5,
+    "countries": [
+     {
+      "name": "Ghana",
+      "color": "#ffd23f"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       0,
+       0
+      ],
+      "emoji": "desert-island",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      0,
+      0
+     ],
+     "zoom": 5
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "The island that only exists in data 🏝️",
+ "caption": "The island that only exists in data 🏝️\n\nNull Island is the nickname for 0°N 0°E, where the equator meets the prime meridian in the Gulf of Guinea, about 600 km off West Africa, over a seabed roughly 4,940 m deep. There is no land. When software fails to geocode something, it often stores \"0,0\", so bad data piles up at this point. Steve Pellegrin coined the joke name in 2008, and the public-domain Natural Earth dataset added a one-square-meter \"island\" there around 2011 so the errors are easy to spot. A PIRATA weather buoy (station 13010, \"Soul\") was moored at the spot until it was relocated in March 2021. Source: Wikipedia, \"Null Island\"; Library of Congress, \"The Geographical Oddity of Null Island\".\n\nHave you ever spotted a pin in the middle of the ocean? 👇",
+ "hashtags": [
+  "#geography",
+  "#maps",
+  "#nullisland"
+ ]
+}

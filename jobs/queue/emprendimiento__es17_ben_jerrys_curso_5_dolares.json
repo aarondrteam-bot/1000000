@@ -1,0 +1,536 @@
+{
+ "pillar": "must_know",
+ "topic": "Ben & Jerry's: los fundadores compartieron un curso por correspondencia de Penn State de 5 $ sobre hacer helado, empezaron con 12.000 $ (4.000 prestados) en una gasolinera reformada en Burlington, Vermont (1978); la anosmia de Ben llevó a los trozos; vendida a Unilever por 326 M$ en 2000",
+ "template": "T2",
+ "hook_type": "cifra absurda",
+ "hook_text": "*5 DÓLARES* CREARON BEN & JERRY'S",
+ "scenes": [
+  {
+   "say": "Un curso de 5 dólares creó Ben & Jerry's.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 230
+      }
+     },
+     {
+      "pose": "hold",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "prop": {
+       "emoji": "dollar-banknote",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "graduation-cap",
+      "x": 560,
+      "y": 860,
+      "size": 220,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Ben Cohen y Jerry Greenfield eran amigos de la infancia.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     },
+     {
+      "pose": "stand",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 550,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "BEN & JERRY"
+   }
+  },
+  {
+   "say": "Querían un negocio de comida. Primera idea: bagels.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "bagel"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bagel",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero la maquinaria costaba demasiado.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "PLAN A",
+    "sign": "Un negocio de bagels",
+    "stamp": "MUY CARO",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "El helado salía más barato.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "bagel",
+     "label": "BAGELS: CAROS"
+    },
+    "right": {
+     "emoji": "ice-cream",
+     "label": "HELADO: MÁS BARATO"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Un problema: no sabían hacerlo.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 330,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "shrug",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-question-mark",
+      "x": 550,
+      "y": 860,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Compartieron un curso por correo de Penn State.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "envelope",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "books",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "POR CORREO"
+   }
+  },
+  {
+   "say": "Precio: 5 dólares. Para los dos.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 5,
+    "prefix": "",
+    "suffix": " $",
+    "label": "CURSO DE ELABORACIÓN DE HELADOS",
+    "emoji": "graduation-cap",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "Los exámenes eran con el libro abierto.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sit",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     },
+     {
+      "pose": "sit",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "open-book",
+      "x": 550,
+      "y": 1000,
+      "size": 220,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Reunieron 12.000 dólares.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 12000,
+    "prefix": "",
+    "suffix": " $",
+    "label": "DINERO INICIAL",
+    "emoji": "money-bag",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "Un tercio, prestado por un banco.",
+   "visual": {
+    "type": "stick",
+    "background": "bank",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "dollar-banknote",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bank",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "PRÉSTAMO DE 4.000 $"
+   }
+  },
+  {
+   "say": "En 1978 abrieron en una vieja gasolinera.",
+   "visual": {
+    "type": "map",
+    "country": "United States of America",
+    "label": "BURLINGTON, VERMONT, 1978"
+   }
+  },
+  {
+   "say": "Pero aquí viene el giro.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "Ben casi no tiene olfato.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "nose",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "cross-mark",
+      "x": 820,
+      "y": 1050,
+      "size": 320,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ],
+    "callout": "ANOSMIA",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Juzgaba el helado por su textura.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "spoon",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "ice-cream",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "TEXTURA"
+   }
+  },
+  {
+   "say": "Por eso va cargado de trozos enormes.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "TROZOS GRANDES",
+    "actors": [
+     {
+      "emoji": "ice-cream",
+      "x": 540,
+      "y": 1180,
+      "size": 380,
+      "enter": "pop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "cookie",
+      "x": 250,
+      "y": 950,
+      "size": 200,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 3
+     },
+     {
+      "emoji": "chocolate-bar",
+      "x": 830,
+      "y": 950,
+      "size": 200,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ]
+   }
+  },
+  {
+   "say": "Su debilidad se convirtió en su sello.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "trophy",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "En 2000, Unilever pagó 326 millones de dólares.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 326,
+    "prefix": "",
+    "suffix": " M$",
+    "label": "UNILEVER COMPRA BEN & JERRY'S, 2000",
+    "emoji": "money-bag",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "¿Mi opinión? No necesitas empezar a lo grande.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "seedling",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Necesitas un primer paso barato.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 250,
+      "walk_to": 520,
+      "char": "nova",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "dollar-banknote",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Nada mal para dos amigos, sabiendo que",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "ice-cream",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "graduation-cap"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Un curso de 5 dólares creó Ben & Jerry's 🍦",
+ "caption": "Un curso de 5 dólares creó Ben & Jerry's 🍦\n\nBen Cohen y Jerry Greenfield, amigos de la infancia, pensaron primero en bagels, pero la maquinaria costaba demasiado. Compartieron un curso por correspondencia de Penn State sobre elaboración de helados por 5 dólares (exámenes con el libro abierto), reunieron 12.000 dólares, de los que 4.000 eran un préstamo bancario, y abrieron el 5 de mayo de 1978 en una gasolinera reformada en Burlington, Vermont. Cohen tiene anosmia severa y se guía por la textura, de ahí los grandes trozos de la marca. Unilever compró la empresa por 326 millones de dólares en abril de 2000. Fuente: CNBC (2019); Wikipedia, «Ben & Jerry's».\n\n¿Qué aprenderías tú por 5 dólares? 👇",
+ "hashtags": [
+  "#emprendimiento",
+  "#marketing",
+  "#startup"
+ ]
+}

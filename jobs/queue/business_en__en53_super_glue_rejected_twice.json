@@ -1,0 +1,490 @@
+{
+ "pillar": "must_know",
+ "topic": "Super Glue: cyanoacrylate found by Harry Coover's team in 1942 during wartime clear-plastics research and rejected as too sticky; retested at Eastman Kodak in 1951 for jet canopies; sold in 1958 as Eastman 910, later Super Glue; spray used in the Vietnam War to stop bleeding; National Medal of Technology and Innovation 2010",
+ "template": "T2",
+ "hook_type": "contraintuitivo",
+ "hook_text": "Super Glue was *too sticky*",
+ "scenes": [
+  {
+   "say": "Super Glue was rejected for being sticky.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 330,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "color": "#9fe0c8",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "droplet",
+      "x": 560,
+      "y": 860,
+      "size": 230,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "1942. Harry Coover's team is working for the war effort.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 330,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "stand",
+      "x": 770,
+      "color": "#9fe0c8",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "military-helmet",
+      "x": 550,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "HARRY COOVER, 1942"
+   }
+  },
+  {
+   "say": "They need a clear plastic.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "magnifying-glass-tilted-left"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "test-tube",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "One formula sticks to everything it touches.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "droplet",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "CYANOACRYLATE"
+   }
+  },
+  {
+   "say": "Useless. They set it aside.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "FORMULA TEST, 1942",
+    "sign": "Sticks to everything",
+    "stamp": "REJECTED",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "1951. Coover is now at Eastman Kodak.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "camera",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "EASTMAN KODAK, 1951",
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "His team tests heat-resistant plastics for jet canopies.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "test-tube",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "airplane",
+      "x": 820,
+      "y": 950,
+      "size": 300,
+      "enter": "left",
+      "motion": "float"
+     }
+    ]
+   }
+  },
+  {
+   "say": "They try the same chemical family again.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 360,
+      "color": "#ffd9a0",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "counterclockwise-arrows-button",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "A chemist accidentally glues an expensive lab instrument together.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 380,
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "microscope",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "STUCK"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "This time, Coover sees it differently.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "light-bulb",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "The problem was the product.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "cross-mark",
+     "label": "1942: A DEFECT"
+    },
+    "right": {
+     "emoji": "check-mark-button",
+     "label": "1951: A GLUE"
+    },
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "A glue that bonds almost instantly.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "droplet",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "high-voltage",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 1958, Kodak sold it as Eastman 910.",
+   "visual": {
+    "type": "document",
+    "title": "Eastman 910",
+    "text": "A new adhesive from Eastman Kodak.",
+    "highlight": [
+     "adhesive"
+    ],
+    "footer": "On sale, 1958",
+    "style": "modern",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Later renamed Super Glue.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#9fe0c8",
+      "mood": "happy",
+      "prop": {
+       "emoji": "label",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "glowing-star",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "SUPER GLUE"
+   }
+  },
+  {
+   "say": "In Vietnam, a spray version helped stop bleeding.",
+   "visual": {
+    "type": "map",
+    "country": "Vietnam",
+    "label": "VIETNAM WAR"
+   }
+  },
+  {
+   "say": "In 2010, Coover received the National Medal of Technology.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "1st-place-medal",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "2010"
+   }
+  },
+  {
+   "say": "My take? A flaw is just a feature in the wrong job.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "light-bulb",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Check your rejects twice.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "wastebasket",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Which is ironic, because",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "droplet",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "cross-mark"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Super Glue was a rejected mistake 🧪",
+ "caption": "Super Glue was a rejected mistake 🧪\n\nIn 1942 a team led by Harry Coover, searching for clear plastics for the war effort, found a formula that stuck to everything and set it aside. In 1951, while Coover oversaw Eastman Kodak chemists testing heat-resistant polymers for jet canopies, cyanoacrylates were tried again; after a chemist accidentally glued an expensive refractometer, Coover saw the value as an adhesive. Kodak put it on sale in 1958 as Eastman 910, later Super Glue. A spray form was used in the Vietnam War to stop bleeding until surgery, and Coover received the National Medal of Technology and Innovation in 2010. Source: Wikipedia, \"Harry Coover\" and \"Cyanoacrylate\".\n\nWhat have you fixed with it? 👇",
+ "hashtags": [
+  "#business",
+  "#invention",
+  "#innovation"
+ ]
+}

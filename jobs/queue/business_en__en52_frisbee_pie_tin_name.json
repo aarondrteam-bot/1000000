@@ -1,0 +1,493 @@
+{
+ "pillar": "must_know",
+ "topic": "Frisbee: Fred Morrison (popcorn lid 1937, cake pan sold for 25 cents on a beach), Flyin-Saucer (1948), Pluto Platter (1955), rights sold to Wham-O on Jan 23, 1957; renamed Frisbee in June 1957 after the Frisbie Pie Company of Connecticut, whose tins Yale students tossed",
+ "template": "T2",
+ "hook_type": "dato chocante",
+ "hook_text": "*Frisbee* was a pie company",
+ "scenes": [
+  {
+   "say": "The Frisbee is named after pie tins.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "color": "#9fe0c8",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "pie",
+      "x": 560,
+      "y": 860,
+      "size": 230,
+      "enter": "left",
+      "motion": "spin",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "1937. Fred Morrison tosses a popcorn can lid.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "popcorn",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "FRED MORRISON, 1937"
+   }
+  },
+  {
+   "say": "Later, a cake pan on a California beach.",
+   "visual": {
+    "type": "stick",
+    "background": "sunset",
+    "figures": [
+     {
+      "pose": "run",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "flying-disc",
+      "x": 820,
+      "y": 900,
+      "size": 260,
+      "enter": "left",
+      "motion": "spin"
+     }
+    ],
+    "callout": "CALIFORNIA"
+   }
+  },
+  {
+   "say": "A stranger offers 25 cents for it.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 25,
+    "prefix": "",
+    "suffix": "¢",
+    "label": "OFFERED FOR THE PAN",
+    "emoji": "coin",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "Morrison sees a business.",
+   "visual": {
+    "type": "stick",
+    "background": "sunset",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "money-bag"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "light-bulb",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "By 1948, he's making plastic discs.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "flying-disc",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "factory",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "1948"
+   }
+  },
+  {
+   "say": "He calls one the Flyin-Saucer.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "label": "FLYIN-SAUCER",
+    "actors": [
+     {
+      "emoji": "flying-saucer",
+      "x": 540,
+      "y": 1100,
+      "size": 400,
+      "enter": "left",
+      "motion": "float"
+     },
+     {
+      "emoji": "star",
+      "x": 820,
+      "y": 800,
+      "size": 160,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 1955, a better one: the Pluto Platter.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "label": "PLUTO PLATTER, 1955",
+    "actors": [
+     {
+      "emoji": "flying-disc",
+      "x": 540,
+      "y": 1150,
+      "size": 380,
+      "enter": "pop",
+      "motion": "spin"
+     },
+     {
+      "emoji": "ringed-planet",
+      "x": 820,
+      "y": 850,
+      "size": 220,
+      "enter": "pop",
+      "motion": "float",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "In January 1957, he sells the rights to Wham-O.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 330,
+      "color": "#ffd9a0",
+      "talk": true
+     },
+     {
+      "pose": "stand",
+      "x": 770,
+      "color": "#9fe0c8",
+      "face": "left",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 550,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "WHAM-O, 1957"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "Yale students were already tossing something.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "run",
+      "x": 330,
+      "color": "#9fe0c8",
+      "mood": "happy"
+     },
+     {
+      "pose": "celebrate",
+      "x": 780,
+      "color": "#d9b3ff",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "graduation-cap",
+      "x": 560,
+      "y": 860,
+      "size": 200,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "YALE",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Empty tins from the Frisbie Pie Company.",
+   "visual": {
+    "type": "actors",
+    "background": "wood",
+    "label": "FRISBIE PIE COMPANY",
+    "actors": [
+     {
+      "emoji": "pie",
+      "x": 540,
+      "y": 1150,
+      "size": 400,
+      "enter": "pop",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "flying-disc",
+      "x": 830,
+      "y": 880,
+      "size": 200,
+      "enter": "right",
+      "motion": "spin",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "A bakery in Connecticut.",
+   "visual": {
+    "type": "map",
+    "country": "United States of America",
+    "label": "CONNECTICUT, USA"
+   }
+  },
+  {
+   "say": "So in June 1957, Wham-O renamed the disc.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 360,
+      "color": "#9fe0c8",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "label",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ],
+    "callout": "JUNE 1957"
+   }
+  },
+  {
+   "say": "Frisbee. With two E's.",
+   "visual": {
+    "type": "document",
+    "title": "New brand name",
+    "text": "Pluto Platter becomes Frisbee.",
+    "highlight": [
+     "Frisbee"
+    ],
+    "footer": "Wham-O, June 1957",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "In 1964, Ed Headrick redesigned it for better control.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#d9b3ff",
+      "mood": "happy",
+      "prop": {
+       "emoji": "flying-disc",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bullseye",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "ED HEADRICK, 1964"
+   }
+  },
+  {
+   "say": "My take? Customers often name things better than you.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "speech-balloon",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Listen to what they already call it.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "ear",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Next time you throw one, remember",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "flying-disc",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "pie"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "The Frisbee is named after pie 🥧",
+ "caption": "The Frisbee is named after pie 🥧\n\nFred Morrison's flying disc began with a popcorn can lid tossed in 1937 and a cake pan a stranger offered 25 cents for on a beach near Los Angeles. He was producing plastic discs by 1948 (the Flyin-Saucer), designed the Pluto Platter in 1955 and sold the rights to Wham-O on January 23, 1957. In June 1957 Wham-O's founders gave it the brand name Frisbee, after the Connecticut-based Frisbie Pie Company, whose tins Yale students had been tossing. Ed Headrick reworked the design in 1964. Source: Wikipedia, \"Frisbee\".\n\nPluto Platter or Frisbee? 👇",
+ "hashtags": [
+  "#business",
+  "#branding",
+  "#marketing"
+ ]
+}

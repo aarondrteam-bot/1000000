@@ -1,0 +1,446 @@
+{
+ "pillar": "must_know",
+ "topic": "Wrigley: William Wrigley Jr. empezó en Chicago en 1891 vendiendo jabón con levadura en polvo de regalo, luego levadura con chicle de regalo; el chicle se vendió más que ambos; Mars compró Wrigley por unos 23.000 M$ en 2008",
+ "template": "T3",
+ "hook_type": "dato chocante",
+ "hook_text": "ESTE CHICLE ERA UN *REGALO*",
+ "scenes": [
+  {
+   "say": "El chicle Wrigley empezó como un regalo.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "wrapped-gift",
+       "size": 230
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "candy",
+      "x": 560,
+      "y": 860,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "En 1891, William Wrigley Jr. llegó a Chicago.",
+   "visual": {
+    "type": "map",
+    "country": "United States of America",
+    "label": "CHICAGO, 1891"
+   }
+  },
+  {
+   "say": "Con 32 dólares en el bolsillo.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 32,
+    "prefix": "",
+    "suffix": " $",
+    "label": "PARA MONTAR UN NEGOCIO",
+    "emoji": "dollar-banknote",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "Su plan: vender jabón.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 180,
+      "walk_to": 600,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "soap",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bubbles",
+      "x": 850,
+      "y": 1000,
+      "size": 240,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "JABÓN WRIGLEY'S"
+   }
+  },
+  {
+   "say": "Para darle salida, añadió un regalo.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#ffd9a0",
+      "talk": true,
+      "prop": {
+       "emoji": "soap",
+       "size": 180
+      }
+     },
+     {
+      "pose": "think",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "thought": {
+       "emoji": "wrapped-gift"
+      }
+     }
+    ],
+    "actors": [],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Levadura en polvo con cada pedido.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "LEVADURA DE REGALO",
+    "actors": [
+     {
+      "emoji": "soap",
+      "x": 320,
+      "y": 1150,
+      "size": 300,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "canned-food",
+      "x": 770,
+      "y": 1150,
+      "size": 300,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "Los clientes querían la levadura más que el jabón.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "canned-food",
+       "size": 190
+      }
+     },
+     {
+      "pose": "sad",
+      "x": 770,
+      "face": "left",
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "soap",
+       "size": 170
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Así que cambió. Pasó a vender levadura.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "soap",
+     "label": "FUERA: JABÓN"
+    },
+    "right": {
+     "emoji": "canned-food",
+     "label": "DENTRO: LEVADURA"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Y añadió un regalo nuevo.",
+   "visual": {
+    "type": "stick",
+    "background": "warehouse",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "light-bulb"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "wrapped-gift",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "drop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Dos paquetes de chicle con cada lata.",
+   "visual": {
+    "type": "actors",
+    "background": "plain",
+    "label": "2 PAQUETES DE CHICLE GRATIS",
+    "actors": [
+     {
+      "emoji": "candy",
+      "x": 330,
+      "y": 1150,
+      "size": 300,
+      "enter": "left",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "candy",
+      "x": 750,
+      "y": 1150,
+      "size": 300,
+      "enter": "right",
+      "motion": "bounce",
+      "delay": 4
+     }
+    ]
+   }
+  },
+  {
+   "say": "Pero aquí viene el giro.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "Volvió a pasar. La gente quería el chicle.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "candy",
+       "size": 190
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 770,
+      "face": "left",
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "canned-food",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [],
+    "callout": "EL REGALO GANÓ. OTRA VEZ.",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "Así que dejó todo lo demás. Solo chicle.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "color": "#ffd9a0",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "wastebasket",
+      "x": 820,
+      "y": 1100,
+      "size": 260,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "SOLO CHICLE"
+   }
+  },
+  {
+   "say": "En 1893 llegaron Juicy Fruit y Spearmint.",
+   "visual": {
+    "type": "document",
+    "title": "Wm. Wrigley Jr. Company",
+    "text": "Nuevas marcas de chicle, 1893: Juicy Fruit y Wrigley's Spearmint.",
+    "highlight": [
+     "Juicy Fruit"
+    ],
+    "footer": "Chicago, 1893",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "En 2008, Mars compró Wrigley por unos 23.000 millones de dólares.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 23000,
+    "prefix": "",
+    "suffix": " M$",
+    "label": "APROX. MARS COMPRA WRIGLEY, 2008",
+    "emoji": "money-bag",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "¿Mi opinión? Fíjate en qué cogen primero tus clientes.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "eyes",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Quizá tu verdadero producto sea el regalo.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "char": "nova",
+      "mood": "happy",
+      "prop": {
+       "emoji": "wrapped-gift",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "trophy",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Escuchó dos veces. Y por eso",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "candy",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "soap"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "El chicle Wrigley empezó como un regalo 🎁",
+ "caption": "El chicle Wrigley empezó como un regalo 🎁\n\nWilliam Wrigley Jr. llegó a Chicago en 1891 con 32 dólares para vender el jabón Wrigley's Scouring Soap, y regalaba levadura en polvo como incentivo. Después vendió levadura con dos paquetes de chicle por lata; el chicle tuvo más éxito y dejó todo lo demás. Juicy Fruit y Spearmint llegaron en 1893 (las fuentes no coinciden en si el salto al chicle fue en 1892 o 1893). Mars anunció la compra de Wrigley por unos 23.000 millones de dólares en 2008. Fuente: Wikipedia, «Wrigley Company»; Encyclopaedia Britannica, «William Wrigley, Jr.».\n\n¿Por qué regalo pagarías tú? 👇",
+ "hashtags": [
+  "#emprendimiento",
+  "#marketing",
+  "#historia"
+ ]
+}

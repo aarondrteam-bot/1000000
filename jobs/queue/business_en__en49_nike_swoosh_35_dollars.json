@@ -1,0 +1,482 @@
+{
+ "pillar": "must_know",
+ "topic": "Nike Swoosh: designed in 1971 by Portland State student Carolyn Davidson for Phil Knight's Blue Ribbon Sports at $2/hour, $35 total (17.5 hours billed); Knight: 'I don't love it, but maybe it will grow on me'; in 1983 she received a gold Swoosh ring with a diamond and 500 Nike shares (since split into 32,000)",
+ "template": "T2",
+ "hook_type": "cifra absurda",
+ "hook_text": "Nike's logo cost *$35*",
+ "scenes": [
+  {
+   "say": "Nike's logo cost just 35 dollars.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "dollar-banknote",
+       "size": 220
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "color": "#9fe0c8",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "running-shoe",
+      "x": 560,
+      "y": 860,
+      "size": 230,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "1971. Phil Knight teaches accounting in Portland.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "color": "#ffd9a0",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "books",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "PHIL KNIGHT, 1971"
+   }
+  },
+  {
+   "say": "His side business is called Blue Ribbon Sports.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "running-shoe",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "package",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "BLUE RIBBON SPORTS"
+   }
+  },
+  {
+   "say": "He overhears a student who needs money.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 330,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "sad",
+      "x": 770,
+      "color": "#d9b3ff",
+      "face": "left",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "speech-balloon",
+      "x": 560,
+      "y": 860,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Carolyn Davidson. A graphic design student.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#d9b3ff",
+      "mood": "happy",
+      "prop": {
+       "emoji": "pencil",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "artist-palette",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "CAROLYN DAVIDSON"
+   }
+  },
+  {
+   "say": "She wanted to pay for oil painting classes.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#d9b3ff",
+      "thought": {
+       "emoji": "framed-picture"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "artist-palette",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "He offers her 2 dollars an hour.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 2,
+    "prefix": "$",
+    "suffix": "",
+    "label": "PER HOUR",
+    "emoji": "dollar-banknote",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "The job: a stripe for a new shoe.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 360,
+      "color": "#ffd9a0",
+      "talk": true
+     },
+     {
+      "pose": "hold",
+      "x": 770,
+      "color": "#d9b3ff",
+      "face": "left",
+      "prop": {
+       "emoji": "pencil",
+       "size": 170
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "running-shoe",
+      "x": 560,
+      "y": 1000,
+      "size": 220,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "She bills 17.5 hours. Total: 35 dollars.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 35,
+    "prefix": "$",
+    "suffix": "",
+    "label": "INVOICE: 17.5 HOURS",
+    "emoji": "receipt",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "Knight's reaction?",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 330,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "stand",
+      "x": 770,
+      "color": "#d9b3ff",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-question-mark",
+      "x": 550,
+      "y": 860,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "I don't love it, but maybe it will grow on me.",
+   "visual": {
+    "type": "document",
+    "title": "Phil Knight, 1971",
+    "text": "Well, I don't love it, but maybe it will grow on me.",
+    "highlight": [
+     "grow on me"
+    ],
+    "footer": "As quoted on Wikipedia, \"Swoosh\"",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "In 1983, Knight had a surprise for her.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "wrapped-gift",
+       "size": 190
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 770,
+      "color": "#d9b3ff",
+      "face": "left"
+     }
+    ],
+    "actors": [],
+    "callout": "1983",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "A gold swoosh ring with a diamond.",
+   "visual": {
+    "type": "actors",
+    "background": "warm",
+    "label": "GOLD RING + DIAMOND",
+    "actors": [
+     {
+      "emoji": "ring",
+      "x": 540,
+      "y": 1150,
+      "size": 400,
+      "enter": "pop",
+      "motion": "pulse"
+     },
+     {
+      "emoji": "sparkles",
+      "x": 820,
+      "y": 900,
+      "size": 180,
+      "enter": "pop",
+      "motion": "spin",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "And 500 shares of Nike stock.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 500,
+    "prefix": "",
+    "suffix": "",
+    "label": "NIKE SHARES",
+    "emoji": "chart-increasing",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "After stock splits, that's 32,000 shares.",
+   "visual": {
+    "type": "counter",
+    "from": 500,
+    "to": 32000,
+    "prefix": "",
+    "suffix": "",
+    "label": "SHARES AFTER SPLITS",
+    "emoji": "money-bag",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "My take? Pay small if you must.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "coin",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But go back and pay fair when you win.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Remember her next time you see it, because",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "running-shoe",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "dollar-banknote"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Nike paid $35 for its logo 👟",
+ "caption": "Nike paid $35 for its logo 👟\n\nIn 1971 Phil Knight, then teaching accounting at Portland State University, hired graphic design student Carolyn Davidson at $2 an hour to design a stripe for his company Blue Ribbon Sports. She was paid $35 for 17.5 billed hours (she says she worked more). Knight's reaction: \"I don't love it, but maybe it will grow on me.\" In September 1983 he gave her a gold Swoosh ring with a diamond and 500 shares of Nike stock, which have since split into 32,000 shares. Source: Wikipedia, \"Swoosh\".\n\nWas $35 a fair price? 👇",
+ "hashtags": [
+  "#business",
+  "#branding",
+  "#design"
+ ]
+}

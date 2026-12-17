@@ -1,0 +1,546 @@
+{
+ "pillar": "comparisons",
+ "topic": "China spans five geographical time zones but uses one, Beijing Time (UTC+8), since 1949; it had five zones from 1918; Xinjiang Time (UTC+6) is used unofficially; the 3.5-hour jump at the Afghan border is the largest at any land border",
+ "template": "T1",
+ "hook_type": "dato chocante",
+ "hook_text": "Five time zones? China uses *one*",
+ "scenes": [
+  {
+   "say": "China should have five time zones.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     104,
+     35
+    ],
+    "zoom": 2.4,
+    "countries": [
+     {
+      "name": "China",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       116.4,
+       39.9
+      ],
+      "emoji": "mantelpiece-clock",
+      "size": 230,
+      "delay": 0,
+      "label": "Beijing"
+     }
+    ],
+    "from": {
+     "center": [
+      104,
+      35
+     ],
+     "zoom": 1.1
+    },
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "It has exactly one.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 1,
+    "prefix": "",
+    "suffix": "",
+    "label": "official time zone",
+    "emoji": "mantelpiece-clock",
+    "background": "office"
+   }
+  },
+  {
+   "say": "It spans about sixty degrees of longitude.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 61,
+    "prefix": "",
+    "suffix": "°",
+    "label": "degrees of longitude, west to east",
+    "emoji": "left-right-arrow",
+    "background": "classroom"
+   }
+  },
+  {
+   "say": "That's five zones' worth of sunlight.",
+   "visual": {
+    "type": "actors",
+    "background": "sunset",
+    "actors": [
+     {
+      "emoji": "sun",
+      "x": 180,
+      "y": 1150,
+      "size": 170,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     },
+     {
+      "emoji": "sun",
+      "x": 360,
+      "y": 1060,
+      "size": 170,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 3
+     },
+     {
+      "emoji": "sun",
+      "x": 540,
+      "y": 970,
+      "size": 170,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 6
+     },
+     {
+      "emoji": "sun",
+      "x": 720,
+      "y": 1060,
+      "size": 170,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 9
+     },
+     {
+      "emoji": "sun",
+      "x": 900,
+      "y": 1150,
+      "size": 170,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 12
+     }
+    ],
+    "label": "5 ZONES"
+   }
+  },
+  {
+   "say": "But every clock is set to Beijing.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "alarm-clock",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "BEIJING TIME"
+   }
+  },
+  {
+   "say": "Officially, it's UTC plus eight everywhere.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "CHINA",
+    "sign": "One clock: UTC+8",
+    "stamp": "TRUE",
+    "background": "office"
+   }
+  },
+  {
+   "say": "So in the far west, the sun runs late.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     75.95,
+     39.15
+    ],
+    "zoom": 5,
+    "countries": [
+     {
+      "name": "China",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       75.95,
+       39.15
+      ],
+      "emoji": "sunrise",
+      "size": 240,
+      "delay": 0,
+      "label": "Akto, Xinjiang"
+     }
+    ],
+    "from": {
+     "center": [
+      104,
+      35
+     ],
+     "zoom": 2.4
+    }
+   }
+  },
+  {
+   "say": "In one western county, January sunrise comes after 10 a.m.",
+   "visual": {
+    "type": "stick",
+    "background": "night",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 330,
+      "color": "#9ad0ff",
+      "thought": {
+       "emoji": "sun"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "alarm-clock",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "10:16 AM"
+   }
+  },
+  {
+   "say": "And in July, sunset is after 10 p.m.",
+   "visual": {
+    "type": "stick",
+    "background": "sunset",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 330,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "sunset",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "10:26 PM"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "mood": "happy",
+      "char": "atlas",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "China used to have five time zones.",
+   "visual": {
+    "type": "actors",
+    "background": "classroom",
+    "actors": [
+     {
+      "emoji": "mantelpiece-clock",
+      "x": 180,
+      "y": 1150,
+      "size": 170,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 0
+     },
+     {
+      "emoji": "mantelpiece-clock",
+      "x": 360,
+      "y": 1150,
+      "size": 170,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 2
+     },
+     {
+      "emoji": "mantelpiece-clock",
+      "x": 540,
+      "y": 1150,
+      "size": 170,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 4
+     },
+     {
+      "emoji": "mantelpiece-clock",
+      "x": 720,
+      "y": 1150,
+      "size": 170,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 6
+     },
+     {
+      "emoji": "mantelpiece-clock",
+      "x": 900,
+      "y": 1150,
+      "size": 170,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 8
+     }
+    ],
+    "label": "5 TIME ZONES",
+    "sfx": "hit",
+    "impact": true
+   }
+  },
+  {
+   "say": "They were drawn up in 1918.",
+   "visual": {
+    "type": "document",
+    "title": "FIVE ZONES, 1918",
+    "text": "Kunlun, Sinkiang-Tibet, Kansu-Szechwan, Chungyuan and Changpai: from UTC+5:30 to UTC+8:30.",
+    "highlight": [
+     "UTC+5:30 to UTC+8:30"
+    ],
+    "footer": "Source: Wikipedia",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "After 1949, the new government kept just one.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "five-oclock",
+     "label": "Before: 5 zones"
+    },
+    "right": {
+     "emoji": "eight-oclock",
+     "label": "After: Beijing Time"
+    },
+    "background": "meeting"
+   }
+  },
+  {
+   "say": "Many people in Xinjiang still use their own.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#ffd23f",
+      "mood": "happy"
+     },
+     {
+      "pose": "stand",
+      "x": 760,
+      "color": "#9ad0ff",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "watch",
+      "x": 540,
+      "y": 950,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "XINJIANG TIME"
+   }
+  },
+  {
+   "say": "It runs two hours behind Beijing.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "eight-oclock",
+     "label": "Beijing: UTC+8"
+    },
+    "right": {
+     "emoji": "six-oclock",
+     "label": "Xinjiang: UTC+6 (unofficial)"
+    },
+    "background": "street"
+   }
+  },
+  {
+   "say": "At the Afghan border, it gets stranger.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     74.5,
+     37.1
+    ],
+    "zoom": 6,
+    "countries": [
+     {
+      "name": "China",
+      "color": "#ff6b4a"
+     },
+     {
+      "name": "Afghanistan",
+      "color": "#3ecf8e"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       74.5,
+       37.1
+      ],
+      "emoji": "snow-capped-mountain",
+      "size": 230,
+      "delay": 0,
+      "label": "Wakhjir Pass"
+     }
+    ],
+    "from": {
+     "center": [
+      75.95,
+      39.15
+     ],
+     "zoom": 5
+    },
+    "border": [
+     "China",
+     "Afghanistan"
+    ]
+   }
+  },
+  {
+   "say": "Step across, and clocks jump three and a half hours.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 3.5,
+    "prefix": "",
+    "suffix": " h",
+    "label": "hours between China and Afghanistan",
+    "emoji": "hourglass-not-done",
+    "background": "nature"
+   }
+  },
+  {
+   "say": "That's the biggest jump at any land border.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "CHINA / AFGHANISTAN",
+    "sign": "UTC+8 meets UTC+4:30",
+    "stamp": "RECORD",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "My take? I'd never know when lunch is.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bento-box",
+      "x": 820,
+      "y": 1150,
+      "size": 290,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "All because, on paper,",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     104,
+     35
+    ],
+    "zoom": 1.2,
+    "countries": [
+     {
+      "name": "China",
+      "color": "#ff6b4a"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       116.4,
+       39.9
+      ],
+      "emoji": "mantelpiece-clock",
+      "size": 230,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      104,
+      35
+     ],
+     "zoom": 2.4
+    },
+    "instant": true
+   }
+  }
+ ],
+ "title": "Why China has only one time zone 🕗",
+ "caption": "Why China has only one time zone 🕗\n\nChina spans about 61° of longitude, five geographical time zones, but officially runs on a single one: Beijing Time, UTC+8. Five zones (UTC+5:30 to UTC+8:30) were drawn up in 1918 and dropped after the People's Republic was founded in 1949. In the far west the sun runs late: in Akto, Xinjiang, daylight on 1 January 2010 lasted from 10:16 to 19:44, and on 1 July from 07:34 to 22:26. Many people in Xinjiang use an unofficial Xinjiang Time, two hours behind. At the Wakhjir Pass (a remote mountain pass with no road crossing), the border with Afghanistan (UTC+4:30) has a 3.5-hour jump, the largest official change at any international land border. Source: Wikipedia, \"Time in China\"; timeanddate.com.\n\nOne clock or five: which would you pick? 👇",
+ "hashtags": [
+  "#geography",
+  "#timezones",
+  "#china"
+ ]
+}

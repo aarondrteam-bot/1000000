@@ -1,0 +1,527 @@
+{
+ "pillar": "must_know",
+ "topic": "Tupperware: Earl Tupper (company founded 1938) designed an airtight lid inspired by paint cans; in stores from 1948 with disappointing sales; Brownie Wise sold it at home parties (her team sold over $150,000 in 1949); in 1951 she became vice president and Tupperware left stores for parties only; first woman on Business Week's cover, 1954",
+ "template": "T4",
+ "hook_type": "contraintuitivo",
+ "hook_text": "Tupperware *quit* stores on purpose",
+ "scenes": [
+  {
+   "say": "Tupperware pulled itself out of stores.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 300,
+      "color": "#ffd9a0",
+      "walk_to": 520,
+      "prop": {
+       "emoji": "package",
+       "size": 220
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 800,
+      "color": "#9fe0c8",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "door",
+      "x": 900,
+      "y": 1050,
+      "size": 240,
+      "enter": "pop",
+      "motion": "none",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Earl Tupper founded his plastics company in 1938.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "factory",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "EARL TUPPER, 1938"
+   }
+  },
+  {
+   "say": "His big idea: an airtight lid.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "light-bulb"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "jar",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "AIRTIGHT"
+   }
+  },
+  {
+   "say": "Inspired by the seal on paint cans.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "artist-palette",
+     "label": "PAINT CAN LID"
+    },
+    "right": {
+     "emoji": "jar",
+     "label": "TUPPERWARE LID"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "By 1948, it sat in department stores.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 380,
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "department-store",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "1948"
+   }
+  },
+  {
+   "say": "And sales were disappointing.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chart-decreasing",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Shoppers didn't understand how the lid worked.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 330,
+      "color": "#9fe0c8"
+     },
+     {
+      "pose": "shrug",
+      "x": 770,
+      "color": "#d9b3ff",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-question-mark",
+      "x": 550,
+      "y": 860,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Then came Brownie Wise.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 200,
+      "color": "#d9b3ff",
+      "walk_to": 540,
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "glowing-star",
+      "x": 820,
+      "y": 1000,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "BROWNIE WISE"
+   }
+  },
+  {
+   "say": "She sold it at parties in people's homes.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 300,
+      "color": "#d9b3ff",
+      "talk": true
+     },
+     {
+      "pose": "sit",
+      "x": 640,
+      "color": "#9fe0c8",
+      "face": "left",
+      "mood": "happy"
+     },
+     {
+      "pose": "sit",
+      "x": 860,
+      "color": "#ffd9a0",
+      "face": "left",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "jar",
+      "x": 470,
+      "y": 1080,
+      "size": 180,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "HOME PARTIES"
+   }
+  },
+  {
+   "say": "And showed the seal in person.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#d9b3ff",
+      "mood": "happy",
+      "prop": {
+       "emoji": "jar",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "eyes",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 1949, her team sold over 150,000 dollars.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 150000,
+    "prefix": "$",
+    "suffix": "+",
+    "label": "SOLD BY HER TEAM, 1949",
+    "emoji": "money-bag",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "More than any store.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "department-store",
+     "label": "STORES"
+    },
+    "right": {
+     "emoji": "house",
+     "label": "HOME PARTIES"
+    },
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "In 1951, Tupper made her vice president.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 330,
+      "color": "#ffd9a0",
+      "talk": true
+     },
+     {
+      "pose": "celebrate",
+      "x": 770,
+      "color": "#d9b3ff",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 550,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "VICE PRESIDENT, 1951",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "And pulled Tupperware out of every store.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "TUPPERWARE",
+    "sign": "Sold in retail stores",
+    "stamp": "REMOVED",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Parties only.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 330,
+      "color": "#d9b3ff"
+     },
+     {
+      "pose": "celebrate",
+      "x": 770,
+      "color": "#9fe0c8",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "party-popper",
+      "x": 550,
+      "y": 880,
+      "size": 220,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 1954, she was the first woman on Business Week's cover.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#d9b3ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "newspaper",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "BUSINESS WEEK, 1954"
+   }
+  },
+  {
+   "say": "My take? Some products need a demo, not a shelf.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "eyes",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Find where yours makes sense.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 400,
+      "char": "nova",
+      "mood": "happy",
+      "prop": {
+       "emoji": "jar",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "round-pushpin",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "That's exactly why",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "jar",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "door"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Why Tupperware left the stores 🥣",
+ "caption": "Why Tupperware left the stores 🥣\n\nEarl Tupper founded his plastics company in 1938 and gave his containers an airtight lid inspired by paint can lids. They reached hardware and department stores in 1948, but retail sales disappointed; biographer Bob Kealing says people didn't understand how to use them. Brownie Wise sold them through home demonstrations, and in 1949 her team sold over $150,000, more than any store. In 1951 Tupper made her vice president of Tupperware Home Parties and took the product out of stores. In 1954 she became the first woman on the cover of Business Week; Tupper forced her out in 1958. Source: Wikipedia, \"Brownie Wise\" and \"Earl Tupper\"; Marketplace (2014).\n\nEver been to a Tupperware party? 👇",
+ "hashtags": [
+  "#business",
+  "#marketing",
+  "#sales"
+ ]
+}

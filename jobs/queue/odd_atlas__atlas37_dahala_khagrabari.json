@@ -1,0 +1,542 @@
+{
+ "pillar": "borders",
+ "topic": "Dahala Khagrabari: the world's only third-order enclave (India inside Bangladesh inside India inside Bangladesh), a ~7,000 m² farm field owned by a Bangladeshi farmer; ceded to Bangladesh on 1 Aug 2015 when the two countries swapped 162 enclaves",
+ "template": "T2",
+ "hook_type": "look at the map",
+ "hook_text": "India, *inside* Bangladesh, *inside* India",
+ "scenes": [
+  {
+   "say": "India, inside Bangladesh, inside India, inside Bangladesh.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     88.76,
+     26.15
+    ],
+    "zoom": 40,
+    "countries": [
+     {
+      "name": "India",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Bangladesh",
+      "color": "#3ecf8e"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       88.76,
+       26.15
+      ],
+      "emoji": "round-pushpin",
+      "size": 250,
+      "delay": 0,
+      "label": "Dahala Khagrabari"
+     }
+    ],
+    "from": {
+     "center": [
+      88,
+      24
+     ],
+     "zoom": 4
+    },
+    "border": [
+     "India",
+     "Bangladesh"
+    ],
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "That was a real place until 2015.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "DAHALA KHAGRABARI",
+    "sign": "India, in Bangladesh, in India, in Bangladesh",
+    "stamp": "REAL",
+    "background": "sunset"
+   }
+  },
+  {
+   "say": "It was called Dahala Khagrabari.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "sheaf-of-rice",
+      "x": 780,
+      "y": 1200,
+      "size": 320,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "DAHALA KHAGRABARI"
+   }
+  },
+  {
+   "say": "A patch of Indian farmland.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 240,
+      "color": "#ffd23f",
+      "walk_to": 460
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "tractor",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "right",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "seedling",
+      "x": 800,
+      "y": 800,
+      "size": 180,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 6
+     }
+    ],
+    "callout": "INDIA"
+   }
+  },
+  {
+   "say": "About the size of a football field.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 7000,
+    "prefix": "",
+    "suffix": " m²",
+    "label": "square meters (about 1.7 acres)",
+    "emoji": "soccer-ball",
+    "background": "nature"
+   }
+  },
+  {
+   "say": "Around it sat a Bangladeshi village.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#3ecf8e",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "houses",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "BANGLADESH"
+   }
+  },
+  {
+   "say": "Around that, a bigger Indian village.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#ffd23f",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "houses",
+      "x": 800,
+      "y": 1150,
+      "size": 340,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "nesting-dolls",
+      "x": 800,
+      "y": 780,
+      "size": 190,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ],
+    "callout": "INDIA AGAIN"
+   }
+  },
+  {
+   "say": "And around all of it, Bangladesh.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     88.76,
+     26.15
+    ],
+    "zoom": 14,
+    "countries": [
+     {
+      "name": "India",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Bangladesh",
+      "color": "#3ecf8e"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       88.76,
+       26.15
+      ],
+      "emoji": "round-pushpin",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      88.76,
+      26.15
+     ],
+     "zoom": 40
+    },
+    "border": [
+     "India",
+     "Bangladesh"
+    ]
+   }
+  },
+  {
+   "say": "Geographers call it a third-order enclave.",
+   "visual": {
+    "type": "list",
+    "title": "Third order",
+    "items": [
+     {
+      "emoji": "green-circle",
+      "text": "Bangladesh"
+     },
+     {
+      "emoji": "yellow-circle",
+      "text": "India"
+     },
+     {
+      "emoji": "green-circle",
+      "text": "Bangladesh"
+     },
+     {
+      "emoji": "yellow-circle",
+      "text": "India"
+     }
+    ],
+    "background": "classroom"
+   }
+  },
+  {
+   "say": "It was the only one on Earth.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 1,
+    "prefix": "",
+    "suffix": "",
+    "label": "third-order enclave in the world",
+    "emoji": "globe-showing-asia-australia",
+    "background": "space"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "mood": "happy",
+      "char": "atlas",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "Nobody from India even lived there.",
+   "visual": {
+    "type": "actors",
+    "background": "nature",
+    "actors": [
+     {
+      "emoji": "sheaf-of-rice",
+      "x": 540,
+      "y": 1150,
+      "size": 400,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "prohibited",
+      "x": 540,
+      "y": 1150,
+      "size": 300,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ],
+    "label": "0 RESIDENTS",
+    "sfx": "hit",
+    "impact": true
+   }
+  },
+  {
+   "say": "The field was owned by a Bangladeshi farmer.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 320,
+      "color": "#3ecf8e",
+      "prop": {
+       "emoji": "sheaf-of-rice",
+       "size": 150
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "tractor",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "right",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "HIS FIELD"
+   }
+  },
+  {
+   "say": "This border once had nearly 200 enclaves like it.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 198,
+    "prefix": "",
+    "suffix": "",
+    "label": "enclaves along the India-Bangladesh border",
+    "emoji": "puzzle-piece",
+    "background": "street"
+   }
+  },
+  {
+   "say": "Legend blames chess games between two rulers.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 300,
+      "color": "#ffd23f"
+     },
+     {
+      "pose": "stand",
+      "x": 780,
+      "color": "#3ecf8e",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "chess-pawn",
+      "x": 540,
+      "y": 1000,
+      "size": 260,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "LEGEND"
+   }
+  },
+  {
+   "say": "Historians point to a messy treaty from 1713.",
+   "visual": {
+    "type": "document",
+    "title": "TREATY OF 1713",
+    "text": "Koch Bihar and the Mughal Empire made peace, but left scattered lands on both sides.",
+    "highlight": [
+     "scattered lands"
+    ],
+    "footer": "1713 (paraphrased)",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "In 2015, India and Bangladesh swapped 162 of them.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#ffd23f",
+      "mood": "happy"
+     },
+     {
+      "pose": "stand",
+      "x": 760,
+      "color": "#3ecf8e",
+      "face": "left",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 540,
+      "y": 950,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "162 ENCLAVES"
+   }
+  },
+  {
+   "say": "The tiny field went to Bangladesh.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "DAHALA KHAGRABARI",
+    "sign": "Third-order enclave",
+    "stamp": "ENDED",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "My take? Imagine explaining that at customs.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "passport-control",
+      "x": 820,
+      "y": 1150,
+      "size": 290,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And that is how you got",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     88.76,
+     26.15
+    ],
+    "zoom": 8,
+    "countries": [
+     {
+      "name": "India",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Bangladesh",
+      "color": "#3ecf8e"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       88.76,
+       26.15
+      ],
+      "emoji": "round-pushpin",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      88.76,
+      26.15
+     ],
+     "zoom": 40
+    },
+    "border": [
+     "India",
+     "Bangladesh"
+    ],
+    "instant": true
+   }
+  }
+ ],
+ "title": "India inside Bangladesh inside India 🤯",
+ "caption": "India inside Bangladesh inside India 🤯\n\nDahala Khagrabari was the world's only third-order enclave: a piece of India, inside a Bangladeshi village (Upanchowki Bhajni), inside an Indian village (Balapara Khagrabari), inside Bangladesh. It covered about 7,000 m² (1.7 acres), was uninhabited farmland and was owned by a Bangladeshi farmer. The border had nearly 200 enclaves; a popular legend blames chess or card games between local rulers, while historians point to a 1713 treaty between Koch Bihar and the Mughal Empire. Under the Land Boundary Agreement the two countries exchanged 162 enclaves at midnight on 31 July 2015, and the field went to Bangladesh. Source: Wikipedia, \"Dahala Khagrabari\", \"India–Bangladesh enclaves\"; Atlas Obscura.\n\nCould you keep track of which country you were in? 👇",
+ "hashtags": [
+  "#geography",
+  "#borders",
+  "#india"
+ ]
+}

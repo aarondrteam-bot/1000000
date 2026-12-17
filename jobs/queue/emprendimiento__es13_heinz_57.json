@@ -1,0 +1,477 @@
+{
+ "pillar": "must_know",
+ "topic": "Heinz 57: Henry J. Heinz acuñó «57 variedades» en 1896 tras ver un anuncio de zapatos con «21 estilos» en un tren elevado de Nueva York; la empresa ya vendía más de 60 productos; el 5 y el 7 eran los números de la suerte de él y de su mujer",
+ "template": "T2",
+ "hook_type": "creencia rota",
+ "hook_text": "HEINZ NUNCA TUVO *57 VARIEDADES*",
+ "scenes": [
+  {
+   "say": "Heinz nunca tuvo 57 variedades.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "prop": {
+       "emoji": "jar",
+       "size": 240
+      }
+     },
+     {
+      "pose": "shock",
+      "x": 780,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "red-question-mark",
+      "x": 560,
+      "y": 860,
+      "size": 240,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Henry Heinz iba en un tren de Nueva York.",
+   "visual": {
+    "type": "map",
+    "country": "United States of America",
+    "label": "NUEVA YORK"
+   }
+  },
+  {
+   "say": "Vio el anuncio de una zapatería.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 360,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "mans-shoe",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "VISTO DESDE EL TREN"
+   }
+  },
+  {
+   "say": "Presumía de 21 estilos.",
+   "visual": {
+    "type": "document",
+    "title": "Visto desde el tren",
+    "text": "Anuncio de una zapatería que presumía de 21 estilos.",
+    "highlight": [
+     "21 estilos"
+    ],
+    "footer": "Tren elevado de Nueva York, década de 1890",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "Le encantó. Un número se queda grabado.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "mood": "happy",
+      "thought": {
+       "emoji": "light-bulb"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "input-numbers",
+      "x": 820,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Y quiso uno para su empresa.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "walk",
+      "x": 200,
+      "walk_to": 620,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "jar",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "factory",
+      "x": 850,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Heinz ya vendía más de 60 productos.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 60,
+    "prefix": "",
+    "suffix": "+",
+    "label": "PRODUCTOS HEINZ EN 1896",
+    "emoji": "jar",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "Pepinillos, rábano picante, vinagre, chucrut.",
+   "visual": {
+    "type": "list",
+    "title": "A la venta",
+    "items": [
+     {
+      "emoji": "cucumber",
+      "text": "Pepinillos"
+     },
+     {
+      "emoji": "jar",
+      "text": "Rábano picante"
+     },
+     {
+      "emoji": "droplet",
+      "text": "Vinagre"
+     },
+     {
+      "emoji": "leafy-green",
+      "text": "Chucrut"
+     }
+    ],
+    "background": "wood"
+   }
+  },
+  {
+   "say": "La cifra honesta era más de 60.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "LA CUENTA REAL",
+    "sign": "Más de 60 productos",
+    "stamp": "REAL",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Pero aquí viene el giro.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "Aun así, eligió el 57.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#ffd9a0",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "label",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "57 VARIEDADES, 1896",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "El cinco era su número de la suerte.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "four-leaf-clover",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "5 = ÉL"
+   }
+  },
+  {
+   "say": "El siete, el de su mujer.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 330,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "celebrate",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "four-leaf-clover",
+      "x": 550,
+      "y": 860,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "7 = ELLA"
+   }
+  },
+  {
+   "say": "No era una cuenta. Era un número que le gustaba.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "clipboard",
+     "label": "REAL: 60+"
+    },
+    "right": {
+     "emoji": "glowing-star",
+     "label": "ELEGIDO: 57"
+    },
+    "background": "wood"
+   }
+  },
+  {
+   "say": "¿El primer producto con ese lema? Rábano picante.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 330,
+      "color": "#ffd9a0",
+      "talk": true,
+      "prop": {
+       "emoji": "jar",
+       "size": 200
+      }
+     },
+     {
+      "pose": "think",
+      "x": 770,
+      "face": "left",
+      "color": "#9fe0c8",
+      "thought": {
+       "emoji": "red-question-mark"
+      }
+     }
+    ],
+    "actors": []
+   }
+  },
+  {
+   "say": "Hacia 1940, Heinz 57 ya era una salsa.",
+   "visual": {
+    "type": "document",
+    "title": "H. J. Heinz Company",
+    "text": "El lema se hizo tan famoso que acabó siendo el nombre de un producto: la salsa Heinz 57.",
+    "highlight": [
+     "Heinz 57"
+    ],
+    "footer": "Hacia 1940",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Hoy seguimos hablando del 57.",
+   "visual": {
+    "type": "stick",
+    "background": "cafe",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#9fe0c8",
+      "prop": {
+       "emoji": "tomato",
+       "size": 200
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "magnifying-glass-tilted-left",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "swing"
+     }
+    ],
+    "callout": "EL 57"
+   }
+  },
+  {
+   "say": "¿Mi opinión? Un número inventado ganó al real.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "input-numbers",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Lo concreto suena a verdad. Aunque no lo sea.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 400,
+      "char": "nova",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bullseye",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Cuéntalas tú mismo y verás por qué",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "jar",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "input-numbers"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Heinz nunca tuvo 57 variedades 🍅",
+ "caption": "Heinz nunca tuvo 57 variedades 🍅\n\nHenry J. Heinz estrenó el lema «57 variedades» en 1896. Contó que la idea le vino de un anuncio de una zapatería que presumía de «21 estilos», visto desde un tren elevado en Nueva York. Su empresa ya vendía más de 60 productos; dijo que eligió el 5 porque era su número de la suerte y el 7 porque era el de su mujer. El primer producto con ese lema fue el rábano picante preparado, y hacia 1940 «Heinz 57» ya era el nombre de una salsa para carne. Fuente: Wikipedia, «Heinz 57» y «Henry J. Heinz».\n\n¿Habría funcionado igual la cifra real? 👇",
+ "hashtags": [
+  "#emprendimiento",
+  "#marketing",
+  "#branding"
+ ]
+}

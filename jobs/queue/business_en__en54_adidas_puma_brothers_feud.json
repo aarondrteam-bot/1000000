@@ -1,0 +1,497 @@
+{
+ "pillar": "must_know",
+ "topic": "Adidas and Puma: brothers Adolf and Rudolf Dassler founded Geda in Herzogenaurach in 1919; Jesse Owens won gold in their shoes in 1936; split in 1948 into Puma (first 'Ruda', 1948) and Adidas (1949) on opposite sides of the river Aurach; 'town of bent necks'; buried at opposite ends of the cemetery; friendly match on Sept 21, 2009",
+ "template": "T2",
+ "hook_type": "dato chocante",
+ "hook_text": "Adidas and Puma were *one company*",
+ "scenes": [
+  {
+   "say": "Adidas and Puma began as one company.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 330,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "angry",
+      "x": 780,
+      "color": "#9fe0c8",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "running-shoe",
+      "x": 560,
+      "y": 860,
+      "size": 230,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "Germany, 1919. Two brothers start a shoe company.",
+   "visual": {
+    "type": "map",
+    "country": "Germany",
+    "label": "HERZOGENAURACH, 1919"
+   }
+  },
+  {
+   "say": "Adolf and Rudolf Dassler.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     },
+     {
+      "pose": "stand",
+      "x": 770,
+      "color": "#9fe0c8",
+      "face": "left",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 550,
+      "y": 880,
+      "size": 200,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "ADI & RUDI DASSLER"
+   }
+  },
+  {
+   "say": "In 1936, Jesse Owens won Olympic gold in their shoes.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "run",
+      "x": 380,
+      "color": "#d9b3ff",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "1st-place-medal",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "BERLIN, 1936"
+   }
+  },
+  {
+   "say": "But the brothers stopped getting along.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 330,
+      "color": "#ffd9a0",
+      "talk": true
+     },
+     {
+      "pose": "angry",
+      "x": 770,
+      "color": "#9fe0c8",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "collision",
+      "x": 550,
+      "y": 880,
+      "size": 220,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "Rudolf suspected Adi was behind his army call-up.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#9fe0c8",
+      "thought": {
+       "emoji": "military-helmet"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "envelope",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "shake"
+     }
+    ],
+    "callout": "SUSPICION"
+   }
+  },
+  {
+   "say": "In 1948, they shut the company and split.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "DASSLER BROTHERS SHOE FACTORY",
+    "sign": "Founded 1919",
+    "stamp": "CLOSED, 1948",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Rudolf founded Ruda, soon renamed Puma.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#9fe0c8"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "leopard",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "right",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "RUDA, THEN PUMA"
+   }
+  },
+  {
+   "say": "Adolf founded Adidas. Adi, Das.",
+   "visual": {
+    "type": "document",
+    "title": "Adidas, 1949",
+    "text": "Adi Dassler: Adi + Das.",
+    "highlight": [
+     "Adi + Das"
+    ],
+    "footer": "Named after its founder",
+    "style": "modern",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "Same small town. Opposite sides of a river.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "angry",
+      "x": 250,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "angry",
+      "x": 850,
+      "color": "#9fe0c8",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "water-wave",
+      "x": 550,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "THE RIVER AURACH",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "People checked your shoes before talking to you.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 330,
+      "color": "#d9b3ff"
+     },
+     {
+      "pose": "stand",
+      "x": 770,
+      "color": "#ffd9a0",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "down-arrow",
+      "x": 770,
+      "y": 820,
+      "size": 160,
+      "enter": "top",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "eyes",
+      "x": 550,
+      "y": 880,
+      "size": 180,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 4
+     }
+    ]
+   }
+  },
+  {
+   "say": "It was called the town of bent necks.",
+   "visual": {
+    "type": "stick",
+    "background": "street",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 330,
+      "color": "#9fe0c8"
+     },
+     {
+      "pose": "sad",
+      "x": 770,
+      "color": "#d9b3ff",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "running-shoe",
+      "x": 550,
+      "y": 1100,
+      "size": 200,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "TOWN OF BENT NECKS"
+   }
+  },
+  {
+   "say": "The brothers were buried at opposite ends of the cemetery.",
+   "visual": {
+    "type": "actors",
+    "background": "night",
+    "label": "OPPOSITE ENDS",
+    "actors": [
+     {
+      "emoji": "headstone",
+      "x": 250,
+      "y": 1150,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "headstone",
+      "x": 830,
+      "y": 1150,
+      "size": 280,
+      "enter": "pop",
+      "motion": "none",
+      "delay": 5
+     }
+    ]
+   }
+  },
+  {
+   "say": "In 2009, staff from both played a friendly football match.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "run",
+      "x": 330,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     },
+     {
+      "pose": "run",
+      "x": 780,
+      "color": "#9fe0c8",
+      "face": "left",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "soccer-ball",
+      "x": 550,
+      "y": 1100,
+      "size": 200,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "SEPTEMBER 21, 2009"
+   }
+  },
+  {
+   "say": "About sixty years after the split.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 60,
+    "prefix": "",
+    "suffix": "",
+    "label": "YEARS OF RIVALRY (ABOUT)",
+    "emoji": "calendar",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "My take? Rivalry can build two giants.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "trophy",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "But it costs a family.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "broken-heart",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Hard to imagine today, yet",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "running-shoe",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "people-hugging"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "Adidas and Puma were one company 👟",
+ "caption": "Adidas and Puma were one company 👟\n\nBrothers Adolf (\"Adi\") and Rudolf Dassler founded the shoe company Gebrüder Dassler Schuhfabrik in Herzogenaurach, Germany, in 1919; Jesse Owens wore their shoes when he won gold at the 1936 Olympics. Amid family tension and Rudolf's suspicion that Adi was behind his conscription, they closed it in 1948. Rudolf set up Puma (first named Ruda) in 1948 and Adolf set up Adidas in 1949, on opposite sides of the river Aurach, in what became known as \"the town of bent necks\". The brothers were buried at opposite ends of the town cemetery. On September 21, 2009 employees of both companies played a friendly football match. Source: Wikipedia, \"Dassler brothers feud\"; Puma newsroom (2009).\n\nTeam Adidas or team Puma? 👇",
+ "hashtags": [
+  "#business",
+  "#branding",
+  "#history"
+ ]
+}

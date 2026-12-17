@@ -1,0 +1,555 @@
+{
+ "pillar": "borders",
+ "topic": "Vennbahn: Prussian railway (1885-89) whose trackbed became Belgian territory after the Treaty of Versailles, creating six German exclaves (five remain); rails removed, now a 125 km cycle route, and the trackbed is still Belgian",
+ "template": "T2",
+ "hook_type": "look at the map",
+ "hook_text": "A bike path *cut up* Germany",
+ "scenes": [
+  {
+   "say": "A bike path cut Germany into pieces.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     6.22,
+     50.62
+    ],
+    "zoom": 40,
+    "countries": [
+     {
+      "name": "Belgium",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Germany",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       6.22,
+       50.62
+      ],
+      "emoji": "bicycle",
+      "size": 250,
+      "delay": 0,
+      "label": "Vennbahn"
+     }
+    ],
+    "from": {
+     "center": [
+      8,
+      50.5
+     ],
+     "zoom": 4
+    },
+    "border": [
+     "Belgium",
+     "Germany"
+    ],
+    "instant": true,
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 250,
+      "y": 1820,
+      "scale": 1.25
+     }
+    ]
+   }
+  },
+  {
+   "say": "It's called the Vennbahn.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 320,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bicycle",
+      "x": 780,
+      "y": 1200,
+      "size": 320,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "VENNBAHN"
+   }
+  },
+  {
+   "say": "It started as a Prussian railway in the 1880s.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#9ad0ff",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "locomotive",
+      "x": 780,
+      "y": 1150,
+      "size": 340,
+      "enter": "right",
+      "motion": "shake"
+     }
+    ],
+    "callout": "1885"
+   }
+  },
+  {
+   "say": "Back then, both sides were Germany.",
+   "visual": {
+    "type": "stamp",
+    "sign_title": "THE TRACK",
+    "sign": "Germany on both sides",
+    "stamp": "1885",
+    "background": "nature"
+   }
+  },
+  {
+   "say": "Then Germany lost World War One.",
+   "visual": {
+    "type": "stick",
+    "background": "night",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 330,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "scroll",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "float"
+     }
+    ],
+    "callout": "TREATY OF VERSAILLES"
+   }
+  },
+  {
+   "say": "And nearby land went to Belgium.",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     6.1,
+     50.5
+    ],
+    "zoom": 14,
+    "countries": [
+     {
+      "name": "Belgium",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Germany",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       6.03,
+       50.63
+      ],
+      "emoji": "round-pushpin",
+      "size": 220,
+      "delay": 0,
+      "label": "Eupen"
+     },
+     {
+      "at": [
+       6.03,
+       50.43
+      ],
+      "emoji": "round-pushpin",
+      "size": 220,
+      "delay": 0,
+      "label": "Malmedy"
+     }
+    ],
+    "from": {
+     "center": [
+      6.22,
+      50.62
+     ],
+     "zoom": 40
+    },
+    "border": [
+     "Belgium",
+     "Germany"
+    ]
+   }
+  },
+  {
+   "say": "The railway kept crossing the new border.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 330,
+      "color": "#ffd23f"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "railway-track",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "left-right-arrow",
+      "x": 800,
+      "y": 800,
+      "size": 180,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 6
+     }
+    ],
+    "callout": "IN AND OUT"
+   }
+  },
+  {
+   "say": "So the trackbed itself was handed to Belgium.",
+   "visual": {
+    "type": "document",
+    "title": "BORDER COMMISSION",
+    "text": "The railway line and its stations shall belong to the Belgian state.",
+    "highlight": [
+     "Belgian state"
+    ],
+    "footer": "1920 (paraphrased)",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "A strip of Belgium, running through Germany.",
+   "visual": {
+    "type": "compare",
+    "left": {
+     "emoji": "railway-track",
+     "label": "Trackbed: Belgium"
+    },
+    "right": {
+     "emoji": "houses",
+     "label": "Both sides: Germany"
+    },
+    "background": "nature"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "mood": "happy",
+      "char": "atlas",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "sfx": "riser",
+    "burst": "#ff2e4d"
+   }
+  },
+  {
+   "say": "Everything west of the track got cut off.",
+   "visual": {
+    "type": "actors",
+    "background": "nature",
+    "actors": [
+     {
+      "emoji": "railway-track",
+      "x": 620,
+      "y": 1150,
+      "size": 380,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "houses",
+      "x": 260,
+      "y": 1150,
+      "size": 280,
+      "enter": "left",
+      "motion": "shake",
+      "delay": 4
+     },
+     {
+      "emoji": "scissors",
+      "x": 620,
+      "y": 800,
+      "size": 220,
+      "enter": "drop",
+      "motion": "pulse",
+      "delay": 7
+     }
+    ],
+    "label": "CUT OFF",
+    "sfx": "hit",
+    "impact": true
+   }
+  },
+  {
+   "say": "It left six pockets of Germany stranded inside Belgium.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 6,
+    "prefix": "",
+    "suffix": "",
+    "label": "German exclaves created by the line",
+    "emoji": "puzzle-piece",
+    "background": "street"
+   }
+  },
+  {
+   "say": "Five of them still exist today.",
+   "visual": {
+    "type": "list",
+    "title": "Still there",
+    "items": [
+     {
+      "emoji": "house",
+      "text": "Münsterbildchen"
+     },
+     {
+      "emoji": "evergreen-tree",
+      "text": "Roetgener Wald"
+     },
+     {
+      "emoji": "house",
+      "text": "Rückschlag"
+     },
+     {
+      "emoji": "houses",
+      "text": "Mützenich"
+     }
+    ],
+    "background": "nature"
+   }
+  },
+  {
+   "say": "The smallest is about one and a half hectares.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 1.5,
+    "prefix": "",
+    "suffix": " ha",
+    "label": "hectares: Rückschlag (about 3.7 acres)",
+    "emoji": "house-with-garden",
+    "background": "nature"
+   }
+  },
+  {
+   "say": "The last tourist trains stopped in 2001.",
+   "visual": {
+    "type": "stick",
+    "background": "sunset",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 330,
+      "color": "#9ad0ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "locomotive",
+      "x": 800,
+      "y": 1150,
+      "size": 320,
+      "enter": "pop",
+      "motion": "none"
+     },
+     {
+      "emoji": "stop-sign",
+      "x": 800,
+      "y": 800,
+      "size": 190,
+      "enter": "drop",
+      "motion": "shake",
+      "delay": 6
+     }
+    ],
+    "callout": "2001"
+   }
+  },
+  {
+   "say": "The rails came up, and it became a cycle route.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 320,
+      "color": "#3ecf8e"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "person-biking",
+      "x": 780,
+      "y": 1150,
+      "size": 340,
+      "enter": "left",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "CYCLE ROUTE"
+   }
+  },
+  {
+   "say": "125 kilometers long.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 125,
+    "prefix": "",
+    "suffix": " km",
+    "label": "kilometers of cycle route (78 mi), opened 2013",
+    "emoji": "bicycle",
+    "background": "nature"
+   }
+  },
+  {
+   "say": "Both governments say the old trackbed stays Belgian.",
+   "visual": {
+    "type": "stick",
+    "background": "meeting",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 320,
+      "color": "#ffd23f",
+      "mood": "happy"
+     },
+     {
+      "pose": "stand",
+      "x": 760,
+      "color": "#9ad0ff",
+      "face": "left",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "handshake",
+      "x": 540,
+      "y": 950,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "STILL BELGIUM"
+   }
+  },
+  {
+   "say": "My take? Cyclists cross borders without even noticing.",
+   "visual": {
+    "type": "stick",
+    "background": "nature",
+    "figures": [
+     {
+      "pose": "shrug",
+      "x": 380,
+      "char": "atlas"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "bicycle",
+      "x": 820,
+      "y": 1150,
+      "size": 290,
+      "enter": "pop",
+      "motion": "bounce"
+     }
+    ]
+   }
+  },
+  {
+   "say": "And that's the story of how",
+   "visual": {
+    "type": "geomap",
+    "center": [
+     6.22,
+     50.62
+    ],
+    "zoom": 8,
+    "countries": [
+     {
+      "name": "Belgium",
+      "color": "#ffd23f"
+     },
+     {
+      "name": "Germany",
+      "color": "#9ad0ff"
+     }
+    ],
+    "markers": [
+     {
+      "at": [
+       6.22,
+       50.62
+      ],
+      "emoji": "bicycle",
+      "size": 240,
+      "delay": 0
+     }
+    ],
+    "from": {
+     "center": [
+      6.22,
+      50.62
+     ],
+     "zoom": 40
+    },
+    "border": [
+     "Belgium",
+     "Germany"
+    ],
+    "instant": true
+   }
+  }
+ ],
+ "title": "The bike path that split Germany 🚲",
+ "caption": "The bike path that split Germany 🚲\n\nThe Vennbahn was built by the Prussian state railways (sections opened 1885-1889) to carry coal and iron south from Aachen. After World War I, Eupen and Malmedy went to Belgium, and under the Treaty of Versailles settlement the trackbed and stations became Belgian territory too. Because the line weaves along the border, it left six German exclaves on its western side, five of which remain: Münsterbildchen, Roetgener Wald, Rückschlag (the smallest, about 1.5 ha), Mützenich and Ruitzhof. Tourist trains ran until 2001; the rails were lifted and a 125 km cycle route opened in 2013. Germany and Belgium have confirmed the trackbed stays Belgian. Source: Wikipedia, \"Vennbahn\"; Atlas Obscura, \"Vennbahn Cycleway\".\n\nWould you cycle through two countries in one afternoon? 👇",
+ "hashtags": [
+  "#geography",
+  "#borders",
+  "#germany"
+ ]
+}

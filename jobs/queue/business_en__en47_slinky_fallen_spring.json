@@ -1,0 +1,451 @@
+{
+ "pillar": "must_know",
+ "topic": "Slinky: naval engineer Richard James saw a dropped spring 'walk' in 1943; wife Betty named it; first 400 units sold out in 90 minutes at Gimbels Philadelphia (Nov 1945) only after a ramp demo; about 300 million sold in 60 years",
+ "template": "T2",
+ "hook_type": "dato chocante",
+ "hook_text": "A *dropped spring* became a toy",
+ "scenes": [
+  {
+   "say": "A dropped spring became a famous toy.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 330,
+      "color": "#ffd9a0"
+     },
+     {
+      "pose": "celebrate",
+      "x": 780,
+      "color": "#9fe0c8",
+      "face": "left"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "glowing-star",
+      "x": 560,
+      "y": 860,
+      "size": 220,
+      "enter": "drop",
+      "motion": "bounce",
+      "delay": 0
+     }
+    ],
+    "instant": true
+   }
+  },
+  {
+   "say": "1943. Richard James is a naval engineer.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "stand",
+      "x": 380,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "ship",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "left",
+      "motion": "float"
+     }
+    ],
+    "callout": "RICHARD JAMES, 1943"
+   }
+  },
+  {
+   "say": "He's testing springs to steady ship instruments.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "hold",
+      "x": 380,
+      "color": "#ffd9a0",
+      "prop": {
+       "emoji": "wrench",
+       "size": 190
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "gear",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  },
+  {
+   "say": "He knocks one off a shelf.",
+   "visual": {
+    "type": "stick",
+    "background": "factory",
+    "figures": [
+     {
+      "pose": "shock",
+      "x": 360,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "collision",
+      "x": 820,
+      "y": 1050,
+      "size": 280,
+      "enter": "drop",
+      "motion": "shake"
+     }
+    ],
+    "sfx": "whoosh"
+   }
+  },
+  {
+   "say": "It doesn't just drop. It walks.",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 360,
+      "color": "#ffd9a0",
+      "mood": "happy"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "down-arrow",
+      "x": 760,
+      "y": 900,
+      "size": 180,
+      "enter": "top",
+      "motion": "bounce"
+     },
+     {
+      "emoji": "eyes",
+      "x": 860,
+      "y": 1100,
+      "size": 220,
+      "enter": "pop",
+      "motion": "pulse",
+      "delay": 5
+     }
+    ],
+    "callout": "IT WALKS"
+   }
+  },
+  {
+   "say": "He wonders: could this be a toy?",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "color": "#ffd9a0",
+      "thought": {
+       "emoji": "teddy-bear"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "light-bulb",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "He tests steel wire for a year.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 1,
+    "prefix": "",
+    "suffix": "",
+    "label": "YEAR OF EXPERIMENTS",
+    "emoji": "test-tube",
+    "background": "bokeh"
+   }
+  },
+  {
+   "say": "Betty finds the name in a dictionary: Slinky.",
+   "visual": {
+    "type": "document",
+    "title": "The name",
+    "text": "Slinky: a word Betty James found in the dictionary.",
+    "highlight": [
+     "Slinky"
+    ],
+    "footer": "Named by Betty James, 1944",
+    "style": "old",
+    "background": "wood"
+   }
+  },
+  {
+   "say": "They make 400 and get them into Gimbels.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 400,
+    "prefix": "",
+    "suffix": "",
+    "label": "FIRST PRODUCTION RUN",
+    "emoji": "package",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "Christmas 1945, Philadelphia. Nobody buys one.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "sad",
+      "x": 380,
+      "color": "#ffd9a0"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "department-store",
+      "x": 820,
+      "y": 1050,
+      "size": 300,
+      "enter": "pop",
+      "motion": "none"
+     }
+    ],
+    "callout": "GIMBELS, 1945"
+   }
+  },
+  {
+   "say": "But here's the twist.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 540,
+      "char": "nova",
+      "mood": "happy",
+      "scale": 2.1
+     }
+    ],
+    "actors": [],
+    "burst": true,
+    "sfx": "riser"
+   }
+  },
+  {
+   "say": "Richard sets up a ramp and lets one walk.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 360,
+      "color": "#ffd9a0",
+      "talk": true
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "down-arrow",
+      "x": 820,
+      "y": 1000,
+      "size": 260,
+      "enter": "top",
+      "motion": "bounce"
+     }
+    ],
+    "callout": "LIVE DEMO",
+    "burst": true,
+    "sfx": "hit"
+   }
+  },
+  {
+   "say": "All 400 sell out in 90 minutes.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 90,
+    "prefix": "",
+    "suffix": "",
+    "label": "MINUTES TO SELL OUT",
+    "emoji": "stopwatch",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "One dollar each.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 1,
+    "prefix": "$",
+    "suffix": "",
+    "label": "PRICE IN 1945",
+    "emoji": "dollar-banknote",
+    "background": "warm"
+   }
+  },
+  {
+   "say": "In 1960, Richard leaves for Bolivia.",
+   "visual": {
+    "type": "map",
+    "country": "Bolivia",
+    "label": "BOLIVIA, 1960"
+   }
+  },
+  {
+   "say": "Betty takes over and runs it for decades.",
+   "visual": {
+    "type": "stick",
+    "background": "office",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 380,
+      "color": "#d9b3ff"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "briefcase",
+      "x": 820,
+      "y": 1050,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ],
+    "callout": "BETTY JAMES, PRESIDENT"
+   }
+  },
+  {
+   "say": "About 300 million sold in 60 years.",
+   "visual": {
+    "type": "counter",
+    "from": 0,
+    "to": 300,
+    "prefix": "",
+    "suffix": "M",
+    "label": "SLINKYS SOLD",
+    "emoji": "trophy",
+    "background": "bank"
+   }
+  },
+  {
+   "say": "My take? A product on a shelf is silent.",
+   "visual": {
+    "type": "stick",
+    "background": "classroom",
+    "figures": [
+     {
+      "pose": "point",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "light-bulb",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Show it moving and it sells itself.",
+   "visual": {
+    "type": "stick",
+    "background": "shop",
+    "figures": [
+     {
+      "pose": "celebrate",
+      "x": 400,
+      "char": "nova"
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "eyes",
+      "x": 820,
+      "y": 1030,
+      "size": 260,
+      "enter": "pop",
+      "motion": "pulse"
+     }
+    ]
+   }
+  },
+  {
+   "say": "Not bad, considering that",
+   "visual": {
+    "type": "stick",
+    "background": "home",
+    "figures": [
+     {
+      "pose": "think",
+      "x": 400,
+      "prop": {
+       "emoji": "teddy-bear",
+       "size": 200
+      },
+      "thought": {
+       "emoji": "gear"
+      }
+     }
+    ],
+    "actors": [
+     {
+      "emoji": "hourglass-done",
+      "x": 830,
+      "y": 1080,
+      "size": 260,
+      "enter": "pop",
+      "motion": "spin"
+     }
+    ]
+   }
+  }
+ ],
+ "title": "A fallen spring sold 300 million 🌀",
+ "caption": "A fallen spring sold 300 million 🌀\n\nIn 1943 naval engineer Richard T. James was working on springs to steady sensitive shipboard instruments when one fell and seemed to \"walk\". He experimented with steel wire for about a year, and his wife Betty picked the name Slinky from a dictionary. The first 400 units sat unsold at Gimbels in Philadelphia in late 1945 until James demonstrated one on a ramp; they sold out in 90 minutes at $1 each. He left for Bolivia in 1960 and Betty James ran the company until 1998. About 300 million were sold in the first 60 years. Source: Wikipedia, \"Slinky\" and \"Richard T. James\".\n\nDid you have a Slinky? 👇",
+ "hashtags": [
+  "#business",
+  "#marketing",
+  "#invention"
+ ]
+}
